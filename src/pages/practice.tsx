@@ -523,7 +523,7 @@ export function PracticeSessionPage() {
               {chapter ? <span className="text-caption-1-medium text-text-tertiary">{chapter.title}</span> : null}
               {question.score ? <span className="text-caption-1-medium text-text-tertiary">· {question.score}</span> : null}
             </div>
-            <h1 className="text-title-2-semibold leading-relaxed text-text-primary sm:text-title-1-semibold">
+            <h1 className="whitespace-pre-wrap text-title-2-semibold leading-relaxed text-text-primary sm:text-title-1-semibold">
               {question.stem}
             </h1>
 
@@ -545,7 +545,7 @@ export function PracticeSessionPage() {
                     >
                       <span className="flex w-full items-start gap-3">
                         <OptionBadge label={option.label} selected={isSelected} revealed={revealed} correct={isAnswer} />
-                        <span className="pt-0.5 text-body-regular text-text-primary">{option.text}</span>
+                        <span className="whitespace-pre-wrap pt-0.5 text-body-regular text-text-primary">{option.text}</span>
                       </span>
                     </Checkbox>
                   );
@@ -573,7 +573,7 @@ export function PracticeSessionPage() {
                       <Radio value={option.id} isDisabled={locked} className="w-full">
                         <span className="flex w-full items-start gap-3">
                           <OptionBadge label={option.label} selected={isSelected} revealed={revealed} correct={isAnswer} />
-                          <span className="pt-0.5 text-body-regular text-text-primary">{option.text}</span>
+                          <span className="whitespace-pre-wrap pt-0.5 text-body-regular text-text-primary">{option.text}</span>
                         </span>
                       </Radio>
                     </div>

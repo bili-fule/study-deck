@@ -24,6 +24,16 @@ function normalize(text) {
   return text.replace(/\u00a0/g, " ").replace(/\s+/g, " ").trim();
 }
 
+function normalizeMultiline(text) {
+  return String(text ?? "")
+    .replace(/\r\n?/g, "\n")
+    .replace(/\u00a0/g, " ")
+    .split("\n")
+    .map((line) => line.replace(/[ \t]+$/g, ""))
+    .join("\n")
+    .trim();
+}
+
 function sha1(text) {
   return createHash("sha1").update(text, "utf8").digest("hex");
 }
@@ -51,14 +61,14 @@ function splitSourcePrefix(raw) {
   return { source: "", stem: text };
 }
 
-function parseOptions(rawOptions) {
+function parseOptions(rawOptions, norm = normalize) {
   return rawOptions.map((raw, index) => {
-    const match = /^([A-Z])\s*[.．、:：]\s*(.*)$/.exec(normalize(raw));
+    const match = /^([A-Z])\s*[.．、:：]\s*([\s\S]*)$/.exec(norm(raw));
     if (!match) {
       fail(`Cannot parse option label: ${raw}`);
-      return { label: String.fromCharCode(65 + index), text: normalize(raw) };
+      return { label: String.fromCharCode(65 + index), text: norm(raw) };
     }
-    return { label: match[1], text: normalize(match[2]) };
+    return { label: match[1], text: norm(match[2]) };
   });
 }
 
@@ -100,12 +110,13 @@ function buildBank(entry) {
   const questions = [];
   const seenIds = new Map();
 
+  const norm = entry.preserveLineBreaks ? normalizeMultiline : normalize;
   for (const [index, raw] of source.questions.entries()) {
     const hasExplicitMetadata = Boolean(
       raw.sourceTitle || raw.source || raw.chapter || raw.chapterId,
     );
     const split = hasExplicitMetadata
-      ? { source: "", stem: normalize(raw.question ?? "") }
+      ? { source: "", stem: norm(raw.question ?? "") }
       : splitSourcePrefix(raw.question ?? "");
     const explicitChapter = typeof raw.chapter === "string" ? normalize(raw.chapter) : "";
     const explicitSource = raw.sourceTitle ?? raw.source;
@@ -126,7 +137,7 @@ function buildBank(entry) {
       fail(`${entry.file} #${index + 1}: invalid explicit type ${raw.type}`);
     }
 
-    const parsedOptions = parseOptions(raw.options ?? []);
+    const parsedOptions = parseOptions(raw.options ?? [], norm);
     if (parsedOptions.length < 2) fail(`${entry.file} #${index + 1}: fewer than 2 options`);
     const optionTexts = parsedOptions.map((option) => option.text);
     if (new Set(optionTexts).size !== optionTexts.length) {
@@ -175,7 +186,7 @@ function buildBank(entry) {
       answerKey.push(option.id);
     }
 
-    const answerText = (raw.answerText ?? []).map(normalize);
+    const answerText = (raw.answerText ?? []).map(norm);
     const answerTextSet = [...new Set(answerText)].sort();
     const keyTextSet = answerKey
       .map((id) => options.find((option) => option.id === id)?.text ?? "")

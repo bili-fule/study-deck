@@ -250,7 +250,7 @@ export function MockSessionPage() {
             </Chip>
             <span className="text-caption-1-medium text-text-tertiary">答案在交卷前不会显示</span>
           </div>
-          <h1 className="text-title-2-semibold leading-relaxed text-text-primary sm:text-title-1-semibold">{question.stem}</h1>
+          <h1 className="whitespace-pre-wrap text-title-2-semibold leading-relaxed text-text-primary sm:text-title-1-semibold">{question.stem}</h1>
           <div className="mt-6">
             {question.type === "multiple" ? (
               <div className="flex flex-col gap-2.5">
@@ -268,7 +268,7 @@ export function MockSessionPage() {
                   >
                     <span className="flex items-start gap-3">
                       <LetterBadge label={option.label} selected={selected.includes(option.id)} />
-                      <span className="pt-0.5 text-body-regular text-text-primary">{option.text}</span>
+                      <span className="whitespace-pre-wrap pt-0.5 text-body-regular text-text-primary">{option.text}</span>
                     </span>
                   </Checkbox>
                 ))}
@@ -288,7 +288,7 @@ export function MockSessionPage() {
                   >
                     <span className="flex items-start gap-3">
                       <LetterBadge label={option.label} selected={selected.includes(option.id)} />
-                      <span className="pt-0.5 text-body-regular text-text-primary">{option.text}</span>
+                      <span className="whitespace-pre-wrap pt-0.5 text-body-regular text-text-primary">{option.text}</span>
                     </span>
                   </Radio>
                 ))}

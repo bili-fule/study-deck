@@ -28,6 +28,17 @@
       "sourceUrl": "https://www.chaoxing.com/",
       "expectedTotal": 536,
       "coverageNote": "两套已提交模拟考试分别显示 380 题和 156 题，合计 536 题，已全部采集；来源为学习通安卓客户端，链接指向平台首页。"
+    },
+    {
+      "file": "c-language.json",
+      "bankId": "bank_python123_c_choice",
+      "title": "C 语言选择题题库 · python123",
+      "shortTitle": "C 语言",
+      "description": "python123 C 语言程序设计单项选择题库，共 375 题（含教师端最新修订）。",
+      "sourceUrl": "https://python123.io/",
+      "expectedTotal": 375,
+      "coverageNote": "python123 C 语言选择题题库共 375 题（单项选择题），已全部收录。",
+      "preserveLineBreaks": true
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-15T15:38:00.635Z",
+  "generatedAt": "2026-12-18T09:14:07.340Z",
   "banks": [
     {
       "bankId": "bank_yooc_610277",
@@ -16,6 +16,11 @@
       "bankId": "bank_chaoxing_military_theory",
       "title": "军事理论 · 学习通模拟题库",
       "questionCount": 536
+    },
+    {
+      "bankId": "bank_python123_c_choice",
+      "title": "C 语言选择题题库 · python123",
+      "questionCount": 375
     }
   ],
   "chapters": [
@@ -288,6 +293,12 @@
       "chapterId": "military-theory-judgment",
       "title": "军事理论 · 判断题",
       "category": "军事理论"
+    },
+    {
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "title": "C 语言程序设计 · 单选题",
+      "category": "C语言"
     }
   ],
   "questions": [
@@ -16942,6 +16953,5631 @@
       ],
       "answerKey": [
         "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_527a0bc6c33f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b6589fc6ab",
+        "o_1b390cd54a",
+        "o_356a192b79",
+        "o_da4b9237ba"
+      ],
+      "answerKey": [
+        "o_b6589fc6ab"
+      ]
+    },
+    {
+      "questionId": "q_d989287c6d72",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_525ae5968e",
+        "o_0b877acaf3",
+        "o_bd7a21279c",
+        "o_8b305dfcb4"
+      ],
+      "answerKey": [
+        "o_8b305dfcb4"
+      ]
+    },
+    {
+      "questionId": "q_8eb9bdbca68d",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8743d14a40",
+        "o_3987cd2230",
+        "o_88eee45509",
+        "o_12a2463a73"
+      ],
+      "answerKey": [
+        "o_88eee45509"
+      ]
+    },
+    {
+      "questionId": "q_ef66c2931bd8",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_43e19446d1",
+        "o_029359b5a7",
+        "o_97cd9bd949",
+        "o_e1644209db"
+      ],
+      "answerKey": [
+        "o_97cd9bd949"
+      ]
+    },
+    {
+      "questionId": "q_3c212027b6b8",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fbb5661c58",
+        "o_46cd285cce",
+        "o_fb4ca4cbb3",
+        "o_9d82cb7ec2"
+      ],
+      "answerKey": [
+        "o_fb4ca4cbb3"
+      ]
+    },
+    {
+      "questionId": "q_f11f70fb04f9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a5cb90fd99",
+        "o_e34d3249b3",
+        "o_4663333c66",
+        "o_94d41b54bf"
+      ],
+      "answerKey": [
+        "o_a5cb90fd99"
+      ]
+    },
+    {
+      "questionId": "q_85fe7a12c1cf",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_49a1006a93",
+        "o_8158159704",
+        "o_ef19d16c1e",
+        "o_21978f9906"
+      ],
+      "answerKey": [
+        "o_ef19d16c1e"
+      ]
+    },
+    {
+      "questionId": "q_18a9f4bf2a4c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_bd3027fa56",
+        "o_210719cb7b",
+        "o_062bda9a7b",
+        "o_17cbbc0b89"
+      ],
+      "answerKey": [
+        "o_210719cb7b"
+      ]
+    },
+    {
+      "questionId": "q_5249c6acd418",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_77f7073809",
+        "o_6caa5f3820",
+        "o_f48b2193d3",
+        "o_81cdb4151f"
+      ],
+      "answerKey": [
+        "o_77f7073809"
+      ]
+    },
+    {
+      "questionId": "q_bafc37499662",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ccb58e266c",
+        "o_613e84a362",
+        "o_a79b74eaa3",
+        "o_c2cb105e3f"
+      ],
+      "answerKey": [
+        "o_c2cb105e3f"
+      ]
+    },
+    {
+      "questionId": "q_6a889b7f0c15",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_53cdeec46a",
+        "o_ad2e0d8b77",
+        "o_1e6d0ce189",
+        "o_ec5baa1975"
+      ],
+      "answerKey": [
+        "o_ec5baa1975"
+      ]
+    },
+    {
+      "questionId": "q_28ee865e698c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_4345cb1fa2",
+        "o_08534f33c2",
+        "o_a610ab036d",
+        "o_bc2f74c22f"
+      ],
+      "answerKey": [
+        "o_4345cb1fa2"
+      ]
+    },
+    {
+      "questionId": "q_6a1c658138f1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fd4ec280bb",
+        "o_4a79224cde",
+        "o_babf1bbf28",
+        "o_12a53a5b80"
+      ],
+      "answerKey": [
+        "o_12a53a5b80"
+      ]
+    },
+    {
+      "questionId": "q_9369fdcc0658",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1dfd96eea",
+        "o_77de68daec",
+        "o_1b930b4a16",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_1b930b4a16"
+      ]
+    },
+    {
+      "questionId": "q_16ac9f7e7c97",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_23a03ef33e",
+        "o_622145a759",
+        "o_1c3f96b31d",
+        "o_cb3ec3bc75"
+      ],
+      "answerKey": [
+        "o_cb3ec3bc75"
+      ]
+    },
+    {
+      "questionId": "q_706d797c10f9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_31fd9aa6d0",
+        "o_18331c3681",
+        "o_de724a5fdf",
+        "o_1fb5e495ef"
+      ],
+      "answerKey": [
+        "o_1fb5e495ef"
+      ]
+    },
+    {
+      "questionId": "q_a17258ffb205",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_58b89319b0",
+        "o_b9a7451f47",
+        "o_df578a89cd",
+        "o_c723e09fb5"
+      ],
+      "answerKey": [
+        "o_c723e09fb5"
+      ]
+    },
+    {
+      "questionId": "q_f454ee228707",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e5c33b7c8f",
+        "o_8aafad82a5",
+        "o_45c4bd75a8",
+        "o_8fba5fe5fe"
+      ],
+      "answerKey": [
+        "o_45c4bd75a8"
+      ]
+    },
+    {
+      "questionId": "q_bda6bf67c5ba",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_20b9cd15ef",
+        "o_f90f327291",
+        "o_63dfbfe6ef",
+        "o_d06cfd4268"
+      ],
+      "answerKey": [
+        "o_63dfbfe6ef"
+      ]
+    },
+    {
+      "questionId": "q_544fca916248",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ea964ac992",
+        "o_a645d4b792",
+        "o_a6e7bba447",
+        "o_c08590bf7a"
+      ],
+      "answerKey": [
+        "o_a6e7bba447"
+      ]
+    },
+    {
+      "questionId": "q_d20bee830bca",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_800f3a9853",
+        "o_89330e93a2",
+        "o_ae1f63d476",
+        "o_a373b2a9c2"
+      ],
+      "answerKey": [
+        "o_ae1f63d476"
+      ]
+    },
+    {
+      "questionId": "q_b89c8dfb0b29",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c876aabd95",
+        "o_b0cf9fb9f8",
+        "o_2fb5d56207",
+        "o_559983a2db"
+      ],
+      "answerKey": [
+        "o_559983a2db"
+      ]
+    },
+    {
+      "questionId": "q_100587ac7a7d",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1d86e9956",
+        "o_c4a2d99bc2",
+        "o_898d9fcc82",
+        "o_775bc5c30e"
+      ],
+      "answerKey": [
+        "o_c1d86e9956"
+      ]
+    },
+    {
+      "questionId": "q_50a12b58bf3c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b1d5781111",
+        "o_3d81ef27eb",
+        "o_30a9640853",
+        "o_b7a473697b"
+      ],
+      "answerKey": [
+        "o_30a9640853"
+      ]
+    },
+    {
+      "questionId": "q_782d5aa2eb24",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_9d479adb6c",
+        "o_894ae3ef9d",
+        "o_94958b9508",
+        "o_821e749103"
+      ],
+      "answerKey": [
+        "o_94958b9508"
+      ]
+    },
+    {
+      "questionId": "q_ea54b4cb529b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_79816ecb0a",
+        "o_6e21fce62b",
+        "o_95e815d154",
+        "o_81c6921288"
+      ],
+      "answerKey": [
+        "o_6e21fce62b"
+      ]
+    },
+    {
+      "questionId": "q_df4ca1bf96e1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cc63e28f87",
+        "o_f6bf683bb2",
+        "o_88eee45509",
+        "o_12a2463a73"
+      ],
+      "answerKey": [
+        "o_88eee45509"
+      ]
+    },
+    {
+      "questionId": "q_a1552feed5e3",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_49a1006a93",
+        "o_8158159704",
+        "o_ef19d16c1e",
+        "o_21978f9906"
+      ],
+      "answerKey": [
+        "o_ef19d16c1e"
+      ]
+    },
+    {
+      "questionId": "q_c497fdcb2a3b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_154546d472",
+        "o_2698dcc71c",
+        "o_cc28b769e1",
+        "o_d23a7f652c"
+      ],
+      "answerKey": [
+        "o_cc28b769e1"
+      ]
+    },
+    {
+      "questionId": "q_6d690230e235",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_9d479adb6c",
+        "o_894ae3ef9d",
+        "o_94958b9508",
+        "o_821e749103"
+      ],
+      "answerKey": [
+        "o_94958b9508"
+      ]
+    },
+    {
+      "questionId": "q_b8ca9faa6dff",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fa59294616",
+        "o_6beb236b57",
+        "o_5f084ec06b",
+        "o_7e8110337b"
+      ],
+      "answerKey": [
+        "o_7e8110337b"
+      ]
+    },
+    {
+      "questionId": "q_7b875178ca37",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_32af3babd8",
+        "o_e9117fe738",
+        "o_d56da033c4",
+        "o_8d2d197571"
+      ],
+      "answerKey": [
+        "o_32af3babd8"
+      ]
+    },
+    {
+      "questionId": "q_8e240ab48ae2",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_bf175c285b",
+        "o_ab4e7991b1",
+        "o_8702f2625a",
+        "o_2d0ebe6110"
+      ],
+      "answerKey": [
+        "o_8702f2625a"
+      ]
+    },
+    {
+      "questionId": "q_f72955f465ab",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6f530a2fdb",
+        "o_ffaff60272",
+        "o_f7d31b52b3",
+        "o_43d16e757c"
+      ],
+      "answerKey": [
+        "o_43d16e757c"
+      ]
+    },
+    {
+      "questionId": "q_0b83287418c4",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_0ade7c2cf9",
+        "o_c1dfd96eea",
+        "o_fc074d5013",
+        "o_9e6a55b6b4"
+      ],
+      "answerKey": [
+        "o_fc074d5013"
+      ]
+    },
+    {
+      "questionId": "q_bdb740d2c6d6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7e2a3f75c6",
+        "o_d489e96611",
+        "o_93fcadf7a2",
+        "o_19bb7d492a"
+      ],
+      "answerKey": [
+        "o_7e2a3f75c6"
+      ]
+    },
+    {
+      "questionId": "q_4b0cecbe8a79",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7b52009b64",
+        "o_fa35e19212",
+        "o_7110eda4d0",
+        "o_7c4a8d09ca"
+      ],
+      "answerKey": [
+        "o_7c4a8d09ca"
+      ]
+    },
+    {
+      "questionId": "q_684eb59ea97c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a76d0b3031",
+        "o_0c11fb1732",
+        "o_25e7ae11b9",
+        "o_7dadb4fce6"
+      ],
+      "answerKey": [
+        "o_a76d0b3031"
+      ]
+    },
+    {
+      "questionId": "q_99ff1ae02133",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_800f3a9853",
+        "o_89330e93a2",
+        "o_ae1f63d476",
+        "o_a373b2a9c2"
+      ],
+      "answerKey": [
+        "o_ae1f63d476"
+      ]
+    },
+    {
+      "questionId": "q_9eda39b5cac5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1d86e9956",
+        "o_c4a2d99bc2",
+        "o_898d9fcc82",
+        "o_775bc5c30e"
+      ],
+      "answerKey": [
+        "o_c1d86e9956"
+      ]
+    },
+    {
+      "questionId": "q_a7bdc3a1f7f4",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e7960ffc1e",
+        "o_dc7a56424f",
+        "o_2ca30d96f7",
+        "o_38018bd678"
+      ],
+      "answerKey": [
+        "o_e7960ffc1e"
+      ]
+    },
+    {
+      "questionId": "q_d5222e7bcaf3",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2a3b1f6536",
+        "o_d7512f4400",
+        "o_39a8300928",
+        "o_cc9c56803d"
+      ],
+      "answerKey": [
+        "o_cc9c56803d"
+      ]
+    },
+    {
+      "questionId": "q_79431227850f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f11defa4f5",
+        "o_00f7d7a4fd",
+        "o_be9683aca6",
+        "o_3c99b77189"
+      ],
+      "answerKey": [
+        "o_be9683aca6"
+      ]
+    },
+    {
+      "questionId": "q_875627920f30",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_773396c8b2",
+        "o_be8badae46",
+        "o_47bd3254cf",
+        "o_b9a536d67a"
+      ],
+      "answerKey": [
+        "o_47bd3254cf"
+      ]
+    },
+    {
+      "questionId": "q_ad109fb812e6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_63dac6609e",
+        "o_70ed6bc64e",
+        "o_29a2893df6",
+        "o_e4fb5c2c02"
+      ],
+      "answerKey": [
+        "o_e4fb5c2c02"
+      ]
+    },
+    {
+      "questionId": "q_c732fee5315b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_752749c159",
+        "o_1b4492ebbd",
+        "o_b30308f0af",
+        "o_1091a2d19d"
+      ],
+      "answerKey": [
+        "o_1b4492ebbd"
+      ]
+    },
+    {
+      "questionId": "q_95fa04f25333",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cda4aab5bc",
+        "o_7984b0a0e1",
+        "o_7f7651acda",
+        "o_eef19c5430"
+      ],
+      "answerKey": [
+        "o_7f7651acda"
+      ]
+    },
+    {
+      "questionId": "q_10ff495115d5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2abd5199e3",
+        "o_534251edf7",
+        "o_03be2b190f",
+        "o_9bc18ae51e"
+      ],
+      "answerKey": [
+        "o_534251edf7"
+      ]
+    },
+    {
+      "questionId": "q_e0b244c2d99c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e50c1bcafc",
+        "o_0311e5df21",
+        "o_9e67da1194",
+        "o_79cca5721a"
+      ],
+      "answerKey": [
+        "o_9e67da1194"
+      ]
+    },
+    {
+      "questionId": "q_d144cc569a70",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fd4ec280bb",
+        "o_4a79224cde",
+        "o_babf1bbf28",
+        "o_12a53a5b80"
+      ],
+      "answerKey": [
+        "o_12a53a5b80"
+      ]
+    },
+    {
+      "questionId": "q_36ecc98331e6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b6589fc6ab",
+        "o_1b390cd54a",
+        "o_356a192b79",
+        "o_da4b9237ba"
+      ],
+      "answerKey": [
+        "o_b6589fc6ab"
+      ]
+    },
+    {
+      "questionId": "q_781373eaedb7",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_31fd9aa6d0",
+        "o_18331c3681",
+        "o_de724a5fdf",
+        "o_1fb5e495ef"
+      ],
+      "answerKey": [
+        "o_1fb5e495ef"
+      ]
+    },
+    {
+      "questionId": "q_01c598f523ac",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cc8e8e81bb",
+        "o_dfdc9a494b",
+        "o_8301684809",
+        "o_f4f4e92b18"
+      ],
+      "answerKey": [
+        "o_dfdc9a494b"
+      ]
+    },
+    {
+      "questionId": "q_4c5ed245416e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a3a1de3901",
+        "o_68f327834c",
+        "o_9561465b01",
+        "o_7de342b932"
+      ],
+      "answerKey": [
+        "o_a3a1de3901"
+      ]
+    },
+    {
+      "questionId": "q_a257a8d0b299",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c3a7c91919",
+        "o_78970da001",
+        "o_525d578051",
+        "o_5c4e1dfba2"
+      ],
+      "answerKey": [
+        "o_525d578051"
+      ]
+    },
+    {
+      "questionId": "q_21e0c724215a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_19d76f4764",
+        "o_89edcd3be1",
+        "o_d597e42dc4",
+        "o_2d3dcceaeb"
+      ],
+      "answerKey": [
+        "o_2d3dcceaeb"
+      ]
+    },
+    {
+      "questionId": "q_9531b726ec90",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_07ad4d4aa4",
+        "o_1476f0111e",
+        "o_34009c7e5e",
+        "o_598636e887"
+      ],
+      "answerKey": [
+        "o_1476f0111e"
+      ]
+    },
+    {
+      "questionId": "q_b8b5e6365f84",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cc63e28f87",
+        "o_f6bf683bb2",
+        "o_88eee45509",
+        "o_12a2463a73"
+      ],
+      "answerKey": [
+        "o_88eee45509"
+      ]
+    },
+    {
+      "questionId": "q_af08b17d3860",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1dfd96eea",
+        "o_77de68daec",
+        "o_1b930b4a16",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_1b930b4a16"
+      ]
+    },
+    {
+      "questionId": "q_82bfeebcde25",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8a681a2f04",
+        "o_21606782c6",
+        "o_4345cb1fa2",
+        "o_436f27a6cc"
+      ],
+      "answerKey": [
+        "o_4345cb1fa2"
+      ]
+    },
+    {
+      "questionId": "q_3ba80c2d653f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_936554dc87",
+        "o_326b170180",
+        "o_47b1f73dd9",
+        "o_0617b6d9d0"
+      ],
+      "answerKey": [
+        "o_326b170180"
+      ]
+    },
+    {
+      "questionId": "q_c52441b0c362",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6111c1ceb2",
+        "o_f128968456",
+        "o_0a751e10a0",
+        "o_62a569799e"
+      ],
+      "answerKey": [
+        "o_62a569799e"
+      ]
+    },
+    {
+      "questionId": "q_0b3106668e5b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f8776c595e",
+        "o_c167f6fe8e",
+        "o_a1f418f12d",
+        "o_df374f41c5"
+      ],
+      "answerKey": [
+        "o_df374f41c5"
+      ]
+    },
+    {
+      "questionId": "q_514f5d3d0db2",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1dd7574d0d",
+        "o_9e6c9b1a6d",
+        "o_f388dc973a",
+        "o_9401fe8de1"
+      ],
+      "answerKey": [
+        "o_f388dc973a"
+      ]
+    },
+    {
+      "questionId": "q_56a05b195d27",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f53c31dded",
+        "o_e78e3185ba",
+        "o_b1a4ff5309",
+        "o_1830a758cf"
+      ],
+      "answerKey": [
+        "o_1830a758cf"
+      ]
+    },
+    {
+      "questionId": "q_685c7a99e4dd",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_146d8c1b8c",
+        "o_66712ed46d",
+        "o_e38569a6fa",
+        "o_08c15dd125"
+      ],
+      "answerKey": [
+        "o_66712ed46d"
+      ]
+    },
+    {
+      "questionId": "q_1fab30606515",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6d9c17d2f4",
+        "o_bbb475de44",
+        "o_18bfad3762",
+        "o_5fd52488c8"
+      ],
+      "answerKey": [
+        "o_5fd52488c8"
+      ]
+    },
+    {
+      "questionId": "q_aea847022635",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_49a1006a93",
+        "o_8158159704",
+        "o_ef19d16c1e",
+        "o_21978f9906"
+      ],
+      "answerKey": [
+        "o_ef19d16c1e"
+      ]
+    },
+    {
+      "questionId": "q_48d761242d1d",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_154546d472",
+        "o_2698dcc71c",
+        "o_cc28b769e1",
+        "o_d23a7f652c"
+      ],
+      "answerKey": [
+        "o_cc28b769e1"
+      ]
+    },
+    {
+      "questionId": "q_bf04632c0107",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_9d479adb6c",
+        "o_894ae3ef9d",
+        "o_94958b9508",
+        "o_821e749103"
+      ],
+      "answerKey": [
+        "o_94958b9508"
+      ]
+    },
+    {
+      "questionId": "q_5eff744c0209",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fa59294616",
+        "o_6beb236b57",
+        "o_5f084ec06b",
+        "o_7e8110337b"
+      ],
+      "answerKey": [
+        "o_7e8110337b"
+      ]
+    },
+    {
+      "questionId": "q_7505cf043b72",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_32af3babd8",
+        "o_e9117fe738",
+        "o_d56da033c4",
+        "o_8d2d197571"
+      ],
+      "answerKey": [
+        "o_32af3babd8"
+      ]
+    },
+    {
+      "questionId": "q_8d71c79d6397",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_bf175c285b",
+        "o_ab4e7991b1",
+        "o_8702f2625a",
+        "o_2d0ebe6110"
+      ],
+      "answerKey": [
+        "o_8702f2625a"
+      ]
+    },
+    {
+      "questionId": "q_4f14b9c925d8",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6f530a2fdb",
+        "o_ffaff60272",
+        "o_f7d31b52b3",
+        "o_43d16e757c"
+      ],
+      "answerKey": [
+        "o_43d16e757c"
+      ]
+    },
+    {
+      "questionId": "q_fce39b9d3429",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_0ade7c2cf9",
+        "o_c1dfd96eea",
+        "o_fc074d5013",
+        "o_9e6a55b6b4"
+      ],
+      "answerKey": [
+        "o_fc074d5013"
+      ]
+    },
+    {
+      "questionId": "q_b8ec27fddac1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7e2a3f75c6",
+        "o_d489e96611",
+        "o_93fcadf7a2",
+        "o_19bb7d492a"
+      ],
+      "answerKey": [
+        "o_7e2a3f75c6"
+      ]
+    },
+    {
+      "questionId": "q_5e32c44e8178",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7b52009b64",
+        "o_fa35e19212",
+        "o_7110eda4d0",
+        "o_7c4a8d09ca"
+      ],
+      "answerKey": [
+        "o_7c4a8d09ca"
+      ]
+    },
+    {
+      "questionId": "q_cbea3d864029",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a76d0b3031",
+        "o_0c11fb1732",
+        "o_25e7ae11b9",
+        "o_7dadb4fce6"
+      ],
+      "answerKey": [
+        "o_a76d0b3031"
+      ]
+    },
+    {
+      "questionId": "q_33ceeec90b77",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_800f3a9853",
+        "o_2322f28b06",
+        "o_07a045c0ac",
+        "o_a373b2a9c2"
+      ],
+      "answerKey": [
+        "o_07a045c0ac"
+      ]
+    },
+    {
+      "questionId": "q_561d431f019e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1d86e9956",
+        "o_c4a2d99bc2",
+        "o_898d9fcc82",
+        "o_775bc5c30e"
+      ],
+      "answerKey": [
+        "o_c1d86e9956"
+      ]
+    },
+    {
+      "questionId": "q_65c54f29da63",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e7960ffc1e",
+        "o_dc7a56424f",
+        "o_2ca30d96f7",
+        "o_38018bd678"
+      ],
+      "answerKey": [
+        "o_e7960ffc1e"
+      ]
+    },
+    {
+      "questionId": "q_6f4d1dad240b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2a3b1f6536",
+        "o_d7512f4400",
+        "o_39a8300928",
+        "o_cc9c56803d"
+      ],
+      "answerKey": [
+        "o_cc9c56803d"
+      ]
+    },
+    {
+      "questionId": "q_28657cd18f2c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f11defa4f5",
+        "o_00f7d7a4fd",
+        "o_be9683aca6",
+        "o_3c99b77189"
+      ],
+      "answerKey": [
+        "o_be9683aca6"
+      ]
+    },
+    {
+      "questionId": "q_fecfdf48d9f6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_773396c8b2",
+        "o_be8badae46",
+        "o_47bd3254cf",
+        "o_b9a536d67a"
+      ],
+      "answerKey": [
+        "o_47bd3254cf"
+      ]
+    },
+    {
+      "questionId": "q_33f4ee471bef",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_63dac6609e",
+        "o_70ed6bc64e",
+        "o_29a2893df6",
+        "o_e4fb5c2c02"
+      ],
+      "answerKey": [
+        "o_e4fb5c2c02"
+      ]
+    },
+    {
+      "questionId": "q_c3acc5f7c860",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_752749c159",
+        "o_1b4492ebbd",
+        "o_b30308f0af",
+        "o_1091a2d19d"
+      ],
+      "answerKey": [
+        "o_1b4492ebbd"
+      ]
+    },
+    {
+      "questionId": "q_2fc5fe52b9c1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cda4aab5bc",
+        "o_7984b0a0e1",
+        "o_7f7651acda",
+        "o_eef19c5430"
+      ],
+      "answerKey": [
+        "o_7f7651acda"
+      ]
+    },
+    {
+      "questionId": "q_5f175dea300e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2abd5199e3",
+        "o_534251edf7",
+        "o_03be2b190f",
+        "o_9bc18ae51e"
+      ],
+      "answerKey": [
+        "o_534251edf7"
+      ]
+    },
+    {
+      "questionId": "q_f01740bcdc49",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e50c1bcafc",
+        "o_0311e5df21",
+        "o_9e67da1194",
+        "o_79cca5721a"
+      ],
+      "answerKey": [
+        "o_9e67da1194"
+      ]
+    },
+    {
+      "questionId": "q_761be0d37d12",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fd4ec280bb",
+        "o_4a79224cde",
+        "o_babf1bbf28",
+        "o_12a53a5b80"
+      ],
+      "answerKey": [
+        "o_12a53a5b80"
+      ]
+    },
+    {
+      "questionId": "q_7f688f8870a9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b6589fc6ab",
+        "o_1b390cd54a",
+        "o_356a192b79",
+        "o_da4b9237ba"
+      ],
+      "answerKey": [
+        "o_b6589fc6ab"
+      ]
+    },
+    {
+      "questionId": "q_accb8ba3cfbd",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_31fd9aa6d0",
+        "o_18331c3681",
+        "o_de724a5fdf",
+        "o_1fb5e495ef"
+      ],
+      "answerKey": [
+        "o_1fb5e495ef"
+      ]
+    },
+    {
+      "questionId": "q_7d8b5d25c930",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cc8e8e81bb",
+        "o_dfdc9a494b",
+        "o_8301684809",
+        "o_f4f4e92b18"
+      ],
+      "answerKey": [
+        "o_dfdc9a494b"
+      ]
+    },
+    {
+      "questionId": "q_efab817613d3",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a3a1de3901",
+        "o_68f327834c",
+        "o_9561465b01",
+        "o_7de342b932"
+      ],
+      "answerKey": [
+        "o_a3a1de3901"
+      ]
+    },
+    {
+      "questionId": "q_787496b0586e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c3a7c91919",
+        "o_78970da001",
+        "o_525d578051",
+        "o_5c4e1dfba2"
+      ],
+      "answerKey": [
+        "o_525d578051"
+      ]
+    },
+    {
+      "questionId": "q_4e83441eee7b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_19d76f4764",
+        "o_89edcd3be1",
+        "o_d597e42dc4",
+        "o_2d3dcceaeb"
+      ],
+      "answerKey": [
+        "o_2d3dcceaeb"
+      ]
+    },
+    {
+      "questionId": "q_f665ce6f27be",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_07ad4d4aa4",
+        "o_1476f0111e",
+        "o_34009c7e5e",
+        "o_598636e887"
+      ],
+      "answerKey": [
+        "o_1476f0111e"
+      ]
+    },
+    {
+      "questionId": "q_f946ced3163e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cc63e28f87",
+        "o_f6bf683bb2",
+        "o_88eee45509",
+        "o_12a2463a73"
+      ],
+      "answerKey": [
+        "o_88eee45509"
+      ]
+    },
+    {
+      "questionId": "q_28fa26cc3202",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1dfd96eea",
+        "o_77de68daec",
+        "o_1b930b4a16",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_1b930b4a16"
+      ]
+    },
+    {
+      "questionId": "q_7c4b19d715b6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8a681a2f04",
+        "o_21606782c6",
+        "o_4345cb1fa2",
+        "o_436f27a6cc"
+      ],
+      "answerKey": [
+        "o_4345cb1fa2"
+      ]
+    },
+    {
+      "questionId": "q_07c80ac9c7a8",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_936554dc87",
+        "o_326b170180",
+        "o_47b1f73dd9",
+        "o_0617b6d9d0"
+      ],
+      "answerKey": [
+        "o_326b170180"
+      ]
+    },
+    {
+      "questionId": "q_9287a965d149",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6111c1ceb2",
+        "o_f128968456",
+        "o_0a751e10a0",
+        "o_62a569799e"
+      ],
+      "answerKey": [
+        "o_62a569799e"
+      ]
+    },
+    {
+      "questionId": "q_29e96e52384f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f8776c595e",
+        "o_c167f6fe8e",
+        "o_a1f418f12d",
+        "o_df374f41c5"
+      ],
+      "answerKey": [
+        "o_df374f41c5"
+      ]
+    },
+    {
+      "questionId": "q_5f642207c606",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1dd7574d0d",
+        "o_9e6c9b1a6d",
+        "o_f388dc973a",
+        "o_9401fe8de1"
+      ],
+      "answerKey": [
+        "o_f388dc973a"
+      ]
+    },
+    {
+      "questionId": "q_6eb16a2a2305",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f53c31dded",
+        "o_e78e3185ba",
+        "o_b1a4ff5309",
+        "o_1830a758cf"
+      ],
+      "answerKey": [
+        "o_1830a758cf"
+      ]
+    },
+    {
+      "questionId": "q_2b91f6df9f25",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_146d8c1b8c",
+        "o_66712ed46d",
+        "o_e38569a6fa",
+        "o_08c15dd125"
+      ],
+      "answerKey": [
+        "o_66712ed46d"
+      ]
+    },
+    {
+      "questionId": "q_a0e81f05d9f9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6d9c17d2f4",
+        "o_bbb475de44",
+        "o_18bfad3762",
+        "o_5fd52488c8"
+      ],
+      "answerKey": [
+        "o_5fd52488c8"
+      ]
+    },
+    {
+      "questionId": "q_3a23979c7ee5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_bbb442b401",
+        "o_537d16bca3",
+        "o_fb45d8a0f7",
+        "o_beb8c2c2a0"
+      ],
+      "answerKey": [
+        "o_fb45d8a0f7"
+      ]
+    },
+    {
+      "questionId": "q_64d9a49aeede",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ac3478d69a",
+        "o_c1dfd96eea",
+        "o_902ba3cda1",
+        "o_fe5dbbcea5"
+      ],
+      "answerKey": [
+        "o_ac3478d69a"
+      ]
+    },
+    {
+      "questionId": "q_35e5a1d9a58e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2d4469bf98",
+        "o_1dd5524156",
+        "o_9cea8e74f5",
+        "o_2e8ef1d6c8"
+      ],
+      "answerKey": [
+        "o_2d4469bf98"
+      ]
+    },
+    {
+      "questionId": "q_a3596ffc0713",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_59f168cd01",
+        "o_5e10dcfee2",
+        "o_d28c9ac985",
+        "o_c9c1f72d36"
+      ],
+      "answerKey": [
+        "o_59f168cd01"
+      ]
+    },
+    {
+      "questionId": "q_ddf84500ab8a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_26c8aacdf1",
+        "o_af0e7a6d17",
+        "o_73796a687b",
+        "o_a7b859a4d5"
+      ],
+      "answerKey": [
+        "o_26c8aacdf1"
+      ]
+    },
+    {
+      "questionId": "q_9dda96885279",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_44df649524",
+        "o_b6692ea5df",
+        "o_22d200f867",
+        "o_b1d5781111"
+      ],
+      "answerKey": [
+        "o_44df649524"
+      ]
+    },
+    {
+      "questionId": "q_124b60c1e4cf",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_005771ed1d",
+        "o_15766aa48e",
+        "o_f2803f3001",
+        "o_d93c81d84d"
+      ],
+      "answerKey": [
+        "o_d93c81d84d"
+      ]
+    },
+    {
+      "questionId": "q_5a579a5a1efa",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_752749c159",
+        "o_1b4492ebbd",
+        "o_b30308f0af",
+        "o_1091a2d19d"
+      ],
+      "answerKey": [
+        "o_1b4492ebbd"
+      ]
+    },
+    {
+      "questionId": "q_351beefcad41",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_79f7f5ce2b",
+        "o_4affe732b5",
+        "o_64ea94aceb",
+        "o_12290e193b"
+      ],
+      "answerKey": [
+        "o_12290e193b"
+      ]
+    },
+    {
+      "questionId": "q_79de27345ad2",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b73d924694",
+        "o_d8f458c752",
+        "o_edc2b77c0c",
+        "o_d8903b0a09"
+      ],
+      "answerKey": [
+        "o_edc2b77c0c"
+      ]
+    },
+    {
+      "questionId": "q_718ece8af770",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cc63e28f87",
+        "o_f6bf683bb2",
+        "o_be5322aae3",
+        "o_12a2463a73"
+      ],
+      "answerKey": [
+        "o_be5322aae3"
+      ]
+    },
+    {
+      "questionId": "q_9d2964cf56d4",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1dfd96eea",
+        "o_77de68daec",
+        "o_1b930b4a16",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_1b930b4a16"
+      ]
+    },
+    {
+      "questionId": "q_fc3133af0b93",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8a681a2f04",
+        "o_21606782c6",
+        "o_4345cb1fa2",
+        "o_436f27a6cc"
+      ],
+      "answerKey": [
+        "o_4345cb1fa2"
+      ]
+    },
+    {
+      "questionId": "q_beb2db2e4a4b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_936554dc87",
+        "o_326b170180",
+        "o_47b1f73dd9",
+        "o_0617b6d9d0"
+      ],
+      "answerKey": [
+        "o_326b170180"
+      ]
+    },
+    {
+      "questionId": "q_df43e46dc1a1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6111c1ceb2",
+        "o_f128968456",
+        "o_0a751e10a0",
+        "o_62a569799e"
+      ],
+      "answerKey": [
+        "o_62a569799e"
+      ]
+    },
+    {
+      "questionId": "q_b43c5c91d955",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f8776c595e",
+        "o_c167f6fe8e",
+        "o_a1f418f12d",
+        "o_df374f41c5"
+      ],
+      "answerKey": [
+        "o_df374f41c5"
+      ]
+    },
+    {
+      "questionId": "q_8a2e5128f20e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1dd7574d0d",
+        "o_9e6c9b1a6d",
+        "o_f388dc973a",
+        "o_9401fe8de1"
+      ],
+      "answerKey": [
+        "o_f388dc973a"
+      ]
+    },
+    {
+      "questionId": "q_d78bc604865e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f53c31dded",
+        "o_e78e3185ba",
+        "o_b1a4ff5309",
+        "o_1830a758cf"
+      ],
+      "answerKey": [
+        "o_1830a758cf"
+      ]
+    },
+    {
+      "questionId": "q_3f54a9a483af",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_146d8c1b8c",
+        "o_66712ed46d",
+        "o_e38569a6fa",
+        "o_08c15dd125"
+      ],
+      "answerKey": [
+        "o_66712ed46d"
+      ]
+    },
+    {
+      "questionId": "q_18bb69fead0a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6d9c17d2f4",
+        "o_bbb475de44",
+        "o_18bfad3762",
+        "o_5fd52488c8"
+      ],
+      "answerKey": [
+        "o_5fd52488c8"
+      ]
+    },
+    {
+      "questionId": "q_42444069cfc9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_bbb442b401",
+        "o_537d16bca3",
+        "o_fb45d8a0f7",
+        "o_beb8c2c2a0"
+      ],
+      "answerKey": [
+        "o_fb45d8a0f7"
+      ]
+    },
+    {
+      "questionId": "q_a863bb0efb39",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ac3478d69a",
+        "o_c1dfd96eea",
+        "o_902ba3cda1",
+        "o_fe5dbbcea5"
+      ],
+      "answerKey": [
+        "o_ac3478d69a"
+      ]
+    },
+    {
+      "questionId": "q_d684dc396eca",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2d4469bf98",
+        "o_1dd5524156",
+        "o_9cea8e74f5",
+        "o_2e8ef1d6c8"
+      ],
+      "answerKey": [
+        "o_2d4469bf98"
+      ]
+    },
+    {
+      "questionId": "q_e65d0ab288c3",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_59f168cd01",
+        "o_5e10dcfee2",
+        "o_d28c9ac985",
+        "o_c9c1f72d36"
+      ],
+      "answerKey": [
+        "o_59f168cd01"
+      ]
+    },
+    {
+      "questionId": "q_56bc91e4e640",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_26c8aacdf1",
+        "o_af0e7a6d17",
+        "o_73796a687b",
+        "o_a7b859a4d5"
+      ],
+      "answerKey": [
+        "o_26c8aacdf1"
+      ]
+    },
+    {
+      "questionId": "q_903adbe5dea3",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_44df649524",
+        "o_b6692ea5df",
+        "o_22d200f867",
+        "o_b1d5781111"
+      ],
+      "answerKey": [
+        "o_44df649524"
+      ]
+    },
+    {
+      "questionId": "q_79b267ccdee6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_005771ed1d",
+        "o_15766aa48e",
+        "o_f2803f3001",
+        "o_d93c81d84d"
+      ],
+      "answerKey": [
+        "o_d93c81d84d"
+      ]
+    },
+    {
+      "questionId": "q_64e4e7d4634b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_752749c159",
+        "o_1b4492ebbd",
+        "o_b30308f0af",
+        "o_1091a2d19d"
+      ],
+      "answerKey": [
+        "o_1b4492ebbd"
+      ]
+    },
+    {
+      "questionId": "q_fc5ac2eed81e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_3e632aa37e",
+        "o_2114150db1",
+        "o_28d56431e0",
+        "o_ab76491ac6"
+      ],
+      "answerKey": [
+        "o_3e632aa37e"
+      ]
+    },
+    {
+      "questionId": "q_caa77dbbb1a1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b73d924694",
+        "o_d8f458c752",
+        "o_edc2b77c0c",
+        "o_d8903b0a09"
+      ],
+      "answerKey": [
+        "o_edc2b77c0c"
+      ]
+    },
+    {
+      "questionId": "q_395d4cebab70",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2abd5199e3",
+        "o_534251edf7",
+        "o_03be2b190f",
+        "o_9bc18ae51e"
+      ],
+      "answerKey": [
+        "o_534251edf7"
+      ]
+    },
+    {
+      "questionId": "q_07a527e20150",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e50c1bcafc",
+        "o_0311e5df21",
+        "o_9e67da1194",
+        "o_79cca5721a"
+      ],
+      "answerKey": [
+        "o_9e67da1194"
+      ]
+    },
+    {
+      "questionId": "q_1986a39593c5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fd4ec280bb",
+        "o_4a79224cde",
+        "o_babf1bbf28",
+        "o_12a53a5b80"
+      ],
+      "answerKey": [
+        "o_12a53a5b80"
+      ]
+    },
+    {
+      "questionId": "q_3b1478aad486",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b6589fc6ab",
+        "o_1b390cd54a",
+        "o_356a192b79",
+        "o_da4b9237ba"
+      ],
+      "answerKey": [
+        "o_b6589fc6ab"
+      ]
+    },
+    {
+      "questionId": "q_2987caf5a508",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_31fd9aa6d0",
+        "o_18331c3681",
+        "o_de724a5fdf",
+        "o_1fb5e495ef"
+      ],
+      "answerKey": [
+        "o_1fb5e495ef"
+      ]
+    },
+    {
+      "questionId": "q_4ddabafb2753",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cc8e8e81bb",
+        "o_dfdc9a494b",
+        "o_8301684809",
+        "o_f4f4e92b18"
+      ],
+      "answerKey": [
+        "o_dfdc9a494b"
+      ]
+    },
+    {
+      "questionId": "q_f5d06e9272c0",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a3a1de3901",
+        "o_68f327834c",
+        "o_9561465b01",
+        "o_7de342b932"
+      ],
+      "answerKey": [
+        "o_a3a1de3901"
+      ]
+    },
+    {
+      "questionId": "q_aab577dc872f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c3a7c91919",
+        "o_78970da001",
+        "o_525d578051",
+        "o_5c4e1dfba2"
+      ],
+      "answerKey": [
+        "o_525d578051"
+      ]
+    },
+    {
+      "questionId": "q_7fb848cfc368",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a9f1d7d689",
+        "o_19d76f4764",
+        "o_5269e31dc9",
+        "o_b78d8915a6"
+      ],
+      "answerKey": [
+        "o_b78d8915a6"
+      ]
+    },
+    {
+      "questionId": "q_8798db71d2f5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_07ad4d4aa4",
+        "o_1476f0111e",
+        "o_34009c7e5e",
+        "o_598636e887"
+      ],
+      "answerKey": [
+        "o_1476f0111e"
+      ]
+    },
+    {
+      "questionId": "q_1d9fb5e6f2b9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_aa8f289ebe",
+        "o_356a192b79",
+        "o_da4b9237ba",
+        "o_e8dc057d33"
+      ],
+      "answerKey": [
+        "o_356a192b79"
+      ]
+    },
+    {
+      "questionId": "q_7d14312511b7",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_5587027eed",
+        "o_46f8ab7c0c",
+        "o_e9dff3557d",
+        "o_f29bc91bbd"
+      ],
+      "answerKey": [
+        "o_46f8ab7c0c"
+      ]
+    },
+    {
+      "questionId": "q_4ddb9a347ec1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_da4b9237ba",
+        "o_356a192b79",
+        "o_555a5c5c92",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_356a192b79"
+      ]
+    },
+    {
+      "questionId": "q_727257bedba6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1b64538924",
+        "o_ac3478d69a",
+        "o_c1dfd96eea",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_ac3478d69a"
+      ]
+    },
+    {
+      "questionId": "q_4e4fd63e3d2b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8bf81043e2",
+        "o_ef7e6794ca",
+        "o_5d2dedb7d7",
+        "o_9e94758983"
+      ],
+      "answerKey": [
+        "o_ef7e6794ca"
+      ]
+    },
+    {
+      "questionId": "q_bc82d7fdd67f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b6589fc6ab",
+        "o_77de68daec",
+        "o_dc56b382da",
+        "o_356a192b79"
+      ],
+      "answerKey": [
+        "o_b6589fc6ab"
+      ]
+    },
+    {
+      "questionId": "q_e1e92fa74944",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d8d6f8290f",
+        "o_102be3c89c",
+        "o_e1f4af5edb",
+        "o_6226bfb423"
+      ],
+      "answerKey": [
+        "o_102be3c89c"
+      ]
+    },
+    {
+      "questionId": "q_5743cda455c9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6c0c0f6a99",
+        "o_1eeae8cac6",
+        "o_143c7afcc2",
+        "o_f40006e7be"
+      ],
+      "answerKey": [
+        "o_143c7afcc2"
+      ]
+    },
+    {
+      "questionId": "q_cbac2bc29630",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_77de68daec",
+        "o_ac3478d69a",
+        "o_b1d5781111",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_ac3478d69a"
+      ]
+    },
+    {
+      "questionId": "q_a9afacee5070",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_88e62b8eef",
+        "o_b196b440f8",
+        "o_3f018c5941",
+        "o_05500ed6f0"
+      ],
+      "answerKey": [
+        "o_b196b440f8"
+      ]
+    },
+    {
+      "questionId": "q_e754a78e24d8",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cc63e28f87",
+        "o_21c06bca06",
+        "o_a67bb8eaef",
+        "o_37f8d1c15d"
+      ],
+      "answerKey": [
+        "o_a67bb8eaef"
+      ]
+    },
+    {
+      "questionId": "q_bf97da02b95a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8a681a2f04",
+        "o_21606782c6",
+        "o_4345cb1fa2",
+        "o_436f27a6cc"
+      ],
+      "answerKey": [
+        "o_4345cb1fa2"
+      ]
+    },
+    {
+      "questionId": "q_40758604dd41",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6111c1ceb2",
+        "o_f128968456",
+        "o_0a751e10a0",
+        "o_62a569799e"
+      ],
+      "answerKey": [
+        "o_62a569799e"
+      ]
+    },
+    {
+      "questionId": "q_5cf8c6affaff",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f8776c595e",
+        "o_c167f6fe8e",
+        "o_a1f418f12d",
+        "o_df374f41c5"
+      ],
+      "answerKey": [
+        "o_df374f41c5"
+      ]
+    },
+    {
+      "questionId": "q_2894d25f471b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1dd7574d0d",
+        "o_9e6c9b1a6d",
+        "o_f388dc973a",
+        "o_9401fe8de1"
+      ],
+      "answerKey": [
+        "o_f388dc973a"
+      ]
+    },
+    {
+      "questionId": "q_823d61bd95e3",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f53c31dded",
+        "o_e78e3185ba",
+        "o_b1a4ff5309",
+        "o_1830a758cf"
+      ],
+      "answerKey": [
+        "o_1830a758cf"
+      ]
+    },
+    {
+      "questionId": "q_0477a7566f18",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_146d8c1b8c",
+        "o_66712ed46d",
+        "o_e38569a6fa",
+        "o_08c15dd125"
+      ],
+      "answerKey": [
+        "o_66712ed46d"
+      ]
+    },
+    {
+      "questionId": "q_a373b7669983",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cc8e8e81bb",
+        "o_dfdc9a494b",
+        "o_8301684809",
+        "o_f4f4e92b18"
+      ],
+      "answerKey": [
+        "o_dfdc9a494b"
+      ]
+    },
+    {
+      "questionId": "q_25e88ab011b3",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1012478c03",
+        "o_75a1567641",
+        "o_39a6bd435e",
+        "o_dbb238c726"
+      ],
+      "answerKey": [
+        "o_75a1567641"
+      ]
+    },
+    {
+      "questionId": "q_503e0d8e49d4",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_25dc83cbb6",
+        "o_a664b130a8",
+        "o_88eba6d290",
+        "o_e69f83c464"
+      ],
+      "answerKey": [
+        "o_25dc83cbb6"
+      ]
+    },
+    {
+      "questionId": "q_8b4e4b045f8b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_4474c173fb",
+        "o_0494a0e3d5",
+        "o_a0112bb897",
+        "o_9e1650f0f4"
+      ],
+      "answerKey": [
+        "o_a0112bb897"
+      ]
+    },
+    {
+      "questionId": "q_74b9ecc98425",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e595ead3b5",
+        "o_49cd0448f7",
+        "o_849a2d6d72",
+        "o_a792075841"
+      ],
+      "answerKey": [
+        "o_849a2d6d72"
+      ]
+    },
+    {
+      "questionId": "q_5c2116d72ca5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_32af3babd8",
+        "o_1e47683eee",
+        "o_d56da033c4",
+        "o_807771e8d1"
+      ],
+      "answerKey": [
+        "o_32af3babd8"
+      ]
+    },
+    {
+      "questionId": "q_47bf3b584fe7",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e45a0bd15b",
+        "o_3688ae1576",
+        "o_1661b93cbf",
+        "o_d677f98149"
+      ],
+      "answerKey": [
+        "o_3688ae1576"
+      ]
+    },
+    {
+      "questionId": "q_535b519b14f4",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_3e5a487d9f",
+        "o_293aff1a67",
+        "o_f388dc973a",
+        "o_9401fe8de1"
+      ],
+      "answerKey": [
+        "o_f388dc973a"
+      ]
+    },
+    {
+      "questionId": "q_645d7be38d26",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_146d8c1b8c",
+        "o_77e9fda8fc",
+        "o_8c04d1cf91",
+        "o_08c15dd125"
+      ],
+      "answerKey": [
+        "o_77e9fda8fc"
+      ]
+    },
+    {
+      "questionId": "q_e6e78ab7e8e5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6b9074a7fc",
+        "o_0decd72009",
+        "o_69b70cc2dc",
+        "o_7bd70b2e9c"
+      ],
+      "answerKey": [
+        "o_0decd72009"
+      ]
+    },
+    {
+      "questionId": "q_4c00ad06ab9e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ce1b881ea7",
+        "o_0494a0e3d5",
+        "o_a0112bb897",
+        "o_9e1650f0f4"
+      ],
+      "answerKey": [
+        "o_a0112bb897"
+      ]
+    },
+    {
+      "questionId": "q_562b147201a7",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ed5c96ca76",
+        "o_d6475710f2",
+        "o_1b930b4a16",
+        "o_df6db9908f"
+      ],
+      "answerKey": [
+        "o_1b930b4a16"
+      ]
+    },
+    {
+      "questionId": "q_dafa7a2eee86",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6947818ac4",
+        "o_21606782c6",
+        "o_4345cb1fa2",
+        "o_c65f37b2cb"
+      ],
+      "answerKey": [
+        "o_4345cb1fa2"
+      ]
+    },
+    {
+      "questionId": "q_27824603b1b8",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_62046bc69c",
+        "o_5498e0ef7d",
+        "o_1c50c6861d",
+        "o_acdc9afa05"
+      ],
+      "answerKey": [
+        "o_62046bc69c"
+      ]
+    },
+    {
+      "questionId": "q_de6681d478c2",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a4bc26926a",
+        "o_5af9563cfe",
+        "o_7eca5b3582",
+        "o_94c0afc7e0"
+      ],
+      "answerKey": [
+        "o_5af9563cfe"
+      ]
+    },
+    {
+      "questionId": "q_0a49243fc509",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8a637d2cb8",
+        "o_480739bcbe",
+        "o_5e7a1648c2",
+        "o_1a98aaa111"
+      ],
+      "answerKey": [
+        "o_480739bcbe"
+      ]
+    },
+    {
+      "questionId": "q_6683e58e4958",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d524813a1d",
+        "o_fcc63f7390",
+        "o_1acbdb106d",
+        "o_312e239c90"
+      ],
+      "answerKey": [
+        "o_d524813a1d"
+      ]
+    },
+    {
+      "questionId": "q_298add7e5fdc",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_102d8f753d",
+        "o_a8dce0dd5d",
+        "o_bf86e61d46",
+        "o_3b4b375bec"
+      ],
+      "answerKey": [
+        "o_102d8f753d"
+      ]
+    },
+    {
+      "questionId": "q_270ebe4d8e01",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b5bf99060f",
+        "o_6544428fde",
+        "o_a1f418f12d",
+        "o_df374f41c5"
+      ],
+      "answerKey": [
+        "o_df374f41c5"
+      ]
+    },
+    {
+      "questionId": "q_357f1e00e7f4",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d8d6f8290f",
+        "o_102be3c89c",
+        "o_6226bfb423",
+        "o_63c80b4427"
+      ],
+      "answerKey": [
+        "o_102be3c89c"
+      ]
+    },
+    {
+      "questionId": "q_3524061c528b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6783be7395",
+        "o_8a60deb73b",
+        "o_f388dc973a",
+        "o_9401fe8de1"
+      ],
+      "answerKey": [
+        "o_f388dc973a"
+      ]
+    },
+    {
+      "questionId": "q_7ea699e36ae7",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e78e3185ba",
+        "o_b1a4ff5309",
+        "o_1830a758cf",
+        "o_a54bae9c6b"
+      ],
+      "answerKey": [
+        "o_a54bae9c6b"
+      ]
+    },
+    {
+      "questionId": "q_c71ff7a77f21",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7984b0a0e1",
+        "o_ac3478d69a",
+        "o_b1d5781111",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_b1d5781111"
+      ]
+    },
+    {
+      "questionId": "q_974847071629",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c04aa88cfc",
+        "o_af6aefdad9",
+        "o_cbd6d786f4",
+        "o_e7f299a557"
+      ],
+      "answerKey": [
+        "o_af6aefdad9"
+      ]
+    },
+    {
+      "questionId": "q_afd552d920be",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_3d28e748a5",
+        "o_849a2d6d72",
+        "o_4360670d91",
+        "o_752ac1f684"
+      ],
+      "answerKey": [
+        "o_849a2d6d72"
+      ]
+    },
+    {
+      "questionId": "q_8c295d84956c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_637d792620",
+        "o_d1eb6aacc3",
+        "o_86125f0842",
+        "o_f9a5fb4b47"
+      ],
+      "answerKey": [
+        "o_d1eb6aacc3"
+      ]
+    },
+    {
+      "questionId": "q_1225e2e06d92",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1dd7574d0d",
+        "o_9e6c9b1a6d",
+        "o_f388dc973a",
+        "o_9401fe8de1"
+      ],
+      "answerKey": [
+        "o_f388dc973a"
+      ]
+    },
+    {
+      "questionId": "q_fc9c7a496944",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_9e6a55b6b4",
+        "o_b3f0c7f6bb",
+        "o_91032ad7bb",
+        "o_472b07b9fc"
+      ],
+      "answerKey": [
+        "o_9e6a55b6b4"
+      ]
+    },
+    {
+      "questionId": "q_c0db263759f2",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_da4b9237ba",
+        "o_1b64538924",
+        "o_c1dfd96eea",
+        "o_fe5dbbcea5"
+      ],
+      "answerKey": [
+        "o_c1dfd96eea"
+      ]
+    },
+    {
+      "questionId": "q_368235ebdf6a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e9cede9b80",
+        "o_bdb36bb22d",
+        "o_71fafc4e2f",
+        "o_46f8ab7c0c"
+      ],
+      "answerKey": [
+        "o_46f8ab7c0c"
+      ]
+    },
+    {
+      "questionId": "q_5c652da05f5b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ac3478d69a",
+        "o_c1dfd96eea",
+        "o_902ba3cda1",
+        "o_fe5dbbcea5"
+      ],
+      "answerKey": [
+        "o_ac3478d69a"
+      ]
+    },
+    {
+      "questionId": "q_8d73659443e0",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_77de68daec",
+        "o_c1dfd96eea",
+        "o_b1d5781111",
+        "o_91032ad7bb"
+      ],
+      "answerKey": [
+        "o_91032ad7bb"
+      ]
+    },
+    {
+      "questionId": "q_d1c2f8b84c1f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a09de81786",
+        "o_1bbb847354",
+        "o_0888c71eb2",
+        "o_abe856ce3d"
+      ],
+      "answerKey": [
+        "o_abe856ce3d"
+      ]
+    },
+    {
+      "questionId": "q_eda821f5edf1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b3f0c7f6bb",
+        "o_91032ad7bb",
+        "o_472b07b9fc",
+        "o_12c6fc06c9"
+      ],
+      "answerKey": [
+        "o_b3f0c7f6bb"
+      ]
+    },
+    {
+      "questionId": "q_9e2a89a8d256",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_78bd738d06",
+        "o_f208468f32",
+        "o_913fa8f6d8",
+        "o_ba32b8e585"
+      ],
+      "answerKey": [
+        "o_913fa8f6d8"
+      ]
+    },
+    {
+      "questionId": "q_c44d7d9f4160",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1b64538924",
+        "o_77de68daec",
+        "o_da4b9237ba",
+        "o_356a192b79"
+      ],
+      "answerKey": [
+        "o_356a192b79"
+      ]
+    },
+    {
+      "questionId": "q_b44a12e05361",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_194eb6f687",
+        "o_8cc7fe709f",
+        "o_a5f24186e5",
+        "o_ce503a5cc2"
+      ],
+      "answerKey": [
+        "o_ce503a5cc2"
+      ]
+    },
+    {
+      "questionId": "q_2e4cf7e0a8e2",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_5d7c998241",
+        "o_b48633b483",
+        "o_c83f91dfd8",
+        "o_fd5e902323"
+      ],
+      "answerKey": [
+        "o_5d7c998241"
+      ]
+    },
+    {
+      "questionId": "q_8394c490458a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b6589fc6ab",
+        "o_356a192b79",
+        "o_da4b9237ba",
+        "o_10e7be2db9"
+      ],
+      "answerKey": [
+        "o_356a192b79"
+      ]
+    },
+    {
+      "questionId": "q_e637d7527f13",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_44df649524",
+        "o_b6692ea5df",
+        "o_22d200f867",
+        "o_b1d5781111"
+      ],
+      "answerKey": [
+        "o_44df649524"
+      ]
+    },
+    {
+      "questionId": "q_85b9d57bd37b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a09de81786",
+        "o_1bbb847354",
+        "o_0888c71eb2",
+        "o_abe856ce3d"
+      ],
+      "answerKey": [
+        "o_abe856ce3d"
+      ]
+    },
+    {
+      "questionId": "q_a5e36348b1c0",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1024277be0",
+        "o_7d09b31513",
+        "o_05b1683320",
+        "o_4bb9f117ef"
+      ],
+      "answerKey": [
+        "o_1024277be0"
+      ]
+    },
+    {
+      "questionId": "q_2f56ebc7cb29",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1dfd96eea",
+        "o_77de68daec",
+        "o_da4b9237ba",
+        "o_356a192b79"
+      ],
+      "answerKey": [
+        "o_c1dfd96eea"
+      ]
+    },
+    {
+      "questionId": "q_f4acfacebc5d",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_61e6c2f648",
+        "o_2136d4369f",
+        "o_97d4099d43",
+        "o_0a8e5baa99"
+      ],
+      "answerKey": [
+        "o_2136d4369f"
+      ]
+    },
+    {
+      "questionId": "q_d9f8dc9127f1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_59f168cd01",
+        "o_5e10dcfee2",
+        "o_d28c9ac985",
+        "o_c9c1f72d36"
+      ],
+      "answerKey": [
+        "o_59f168cd01"
+      ]
+    },
+    {
+      "questionId": "q_6fc76c8ebb16",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2b76b53cd6",
+        "o_5c89edcac2",
+        "o_e91c2ed07d",
+        "o_eb2980a5a2"
+      ],
+      "answerKey": [
+        "o_e91c2ed07d"
+      ]
+    },
+    {
+      "questionId": "q_3b2f84e22d4e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_4997c1fe84",
+        "o_ff08be3b2b",
+        "o_e21caef7d8",
+        "o_9d2b61f1a8"
+      ],
+      "answerKey": [
+        "o_e21caef7d8"
+      ]
+    },
+    {
+      "questionId": "q_ab7227325248",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c730d84b68",
+        "o_634fcb5759",
+        "o_d854f33bc2",
+        "o_e5a1095f07"
+      ],
+      "answerKey": [
+        "o_e5a1095f07"
+      ]
+    },
+    {
+      "questionId": "q_8d708c788c8a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_4345cb1fa2",
+        "o_42099b4af0",
+        "o_df58248c41",
+        "o_a979ef10cc"
+      ],
+      "answerKey": [
+        "o_4345cb1fa2"
+      ]
+    },
+    {
+      "questionId": "q_fc1e0b1d0b34",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c3a7c91919",
+        "o_78970da001",
+        "o_525d578051",
+        "o_5c4e1dfba2"
+      ],
+      "answerKey": [
+        "o_525d578051"
+      ]
+    },
+    {
+      "questionId": "q_708342decf54",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c04aa88cfc",
+        "o_af6aefdad9",
+        "o_cbd6d786f4",
+        "o_e7f299a557"
+      ],
+      "answerKey": [
+        "o_af6aefdad9"
+      ]
+    },
+    {
+      "questionId": "q_1aebde81ecb6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_bd3027fa56",
+        "o_210719cb7b",
+        "o_062bda9a7b",
+        "o_17cbbc0b89"
+      ],
+      "answerKey": [
+        "o_210719cb7b"
+      ]
+    },
+    {
+      "questionId": "q_f38329554042",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1dfd96eea",
+        "o_77de68daec",
+        "o_1b930b4a16",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_1b930b4a16"
+      ]
+    },
+    {
+      "questionId": "q_544ebb4774ce",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_9109c85a45",
+        "o_4acb2ced16",
+        "o_3cbcdae6fa",
+        "o_1b930b4a16"
+      ],
+      "answerKey": [
+        "o_4acb2ced16"
+      ]
+    },
+    {
+      "questionId": "q_92c2cb42d700",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_58b89319b0",
+        "o_b9a7451f47",
+        "o_df578a89cd",
+        "o_c723e09fb5"
+      ],
+      "answerKey": [
+        "o_c723e09fb5"
+      ]
+    },
+    {
+      "questionId": "q_a3408ff92296",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_44df649524",
+        "o_b6692ea5df",
+        "o_22d200f867",
+        "o_b1d5781111"
+      ],
+      "answerKey": [
+        "o_44df649524"
+      ]
+    },
+    {
+      "questionId": "q_c8a7ae5ac7f4",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1024277be0",
+        "o_7d09b31513",
+        "o_05b1683320",
+        "o_4bb9f117ef"
+      ],
+      "answerKey": [
+        "o_1024277be0"
+      ]
+    },
+    {
+      "questionId": "q_d92c65a48eed",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f3fc81782e",
+        "o_d237d899ee",
+        "o_7fa9d3c345",
+        "o_60e380fa7f"
+      ],
+      "answerKey": [
+        "o_7fa9d3c345"
+      ]
+    },
+    {
+      "questionId": "q_acd085a86492",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_bc45716c88",
+        "o_0790883b16",
+        "o_474c502dbc",
+        "o_c0c5d2c669"
+      ],
+      "answerKey": [
+        "o_c0c5d2c669"
+      ]
+    },
+    {
+      "questionId": "q_932ea0f4b8f7",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e9cede9b80",
+        "o_46f8ab7c0c",
+        "o_685e803661",
+        "o_bdb36bb22d"
+      ],
+      "answerKey": [
+        "o_46f8ab7c0c"
+      ]
+    },
+    {
+      "questionId": "q_1cfa6002f2ba",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b6589fc6ab",
+        "o_1b390cd54a",
+        "o_356a192b79",
+        "o_da4b9237ba"
+      ],
+      "answerKey": [
+        "o_b6589fc6ab"
+      ]
+    },
+    {
+      "questionId": "q_5e7d18920426",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_800f3a9853",
+        "o_89330e93a2",
+        "o_ae1f63d476",
+        "o_a373b2a9c2"
+      ],
+      "answerKey": [
+        "o_ae1f63d476"
+      ]
+    },
+    {
+      "questionId": "q_0218d778507f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8abcda2dba",
+        "o_f2edcbe307",
+        "o_73aaafce75",
+        "o_75d4c9b024"
+      ],
+      "answerKey": [
+        "o_f2edcbe307"
+      ]
+    },
+    {
+      "questionId": "q_e1944a6104bb",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_154546d472",
+        "o_2698dcc71c",
+        "o_cc28b769e1",
+        "o_d23a7f652c"
+      ],
+      "answerKey": [
+        "o_cc28b769e1"
+      ]
+    },
+    {
+      "questionId": "q_7cf40a5da604",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_9d479adb6c",
+        "o_894ae3ef9d",
+        "o_94958b9508",
+        "o_821e749103"
+      ],
+      "answerKey": [
+        "o_94958b9508"
+      ]
+    },
+    {
+      "questionId": "q_817c68e05fa5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fa59294616",
+        "o_6beb236b57",
+        "o_5f084ec06b",
+        "o_7e8110337b"
+      ],
+      "answerKey": [
+        "o_7e8110337b"
+      ]
+    },
+    {
+      "questionId": "q_cb731e7b3788",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_32af3babd8",
+        "o_e9117fe738",
+        "o_d56da033c4",
+        "o_8d2d197571"
+      ],
+      "answerKey": [
+        "o_32af3babd8"
+      ]
+    },
+    {
+      "questionId": "q_c0768dbf2bab",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6f530a2fdb",
+        "o_ffaff60272",
+        "o_f7d31b52b3",
+        "o_43d16e757c"
+      ],
+      "answerKey": [
+        "o_43d16e757c"
+      ]
+    },
+    {
+      "questionId": "q_5de15c98a511",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_0ade7c2cf9",
+        "o_c1dfd96eea",
+        "o_fc074d5013",
+        "o_9e6a55b6b4"
+      ],
+      "answerKey": [
+        "o_fc074d5013"
+      ]
+    },
+    {
+      "questionId": "q_b51a85b47c4e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7e2a3f75c6",
+        "o_d489e96611",
+        "o_93fcadf7a2",
+        "o_19bb7d492a"
+      ],
+      "answerKey": [
+        "o_7e2a3f75c6"
+      ]
+    },
+    {
+      "questionId": "q_c945534fd802",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7b52009b64",
+        "o_fa35e19212",
+        "o_7110eda4d0",
+        "o_7c4a8d09ca"
+      ],
+      "answerKey": [
+        "o_7c4a8d09ca"
+      ]
+    },
+    {
+      "questionId": "q_78a20996d4bb",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a76d0b3031",
+        "o_0c11fb1732",
+        "o_25e7ae11b9",
+        "o_7dadb4fce6"
+      ],
+      "answerKey": [
+        "o_a76d0b3031"
+      ]
+    },
+    {
+      "questionId": "q_9f5cbd3cb6b8",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1d86e9956",
+        "o_c4a2d99bc2",
+        "o_898d9fcc82",
+        "o_775bc5c30e"
+      ],
+      "answerKey": [
+        "o_c1d86e9956"
+      ]
+    },
+    {
+      "questionId": "q_a9621cc11d3e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e7960ffc1e",
+        "o_dc7a56424f",
+        "o_2ca30d96f7",
+        "o_38018bd678"
+      ],
+      "answerKey": [
+        "o_e7960ffc1e"
+      ]
+    },
+    {
+      "questionId": "q_d1dce733e157",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2a3b1f6536",
+        "o_d7512f4400",
+        "o_39a8300928",
+        "o_cc9c56803d"
+      ],
+      "answerKey": [
+        "o_cc9c56803d"
+      ]
+    },
+    {
+      "questionId": "q_f4e8208ef3cf",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f11defa4f5",
+        "o_00f7d7a4fd",
+        "o_be9683aca6",
+        "o_3c99b77189"
+      ],
+      "answerKey": [
+        "o_be9683aca6"
+      ]
+    },
+    {
+      "questionId": "q_35820033b79b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_773396c8b2",
+        "o_be8badae46",
+        "o_47bd3254cf",
+        "o_b9a536d67a"
+      ],
+      "answerKey": [
+        "o_47bd3254cf"
+      ]
+    },
+    {
+      "questionId": "q_2bb83434bd2c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_63dac6609e",
+        "o_70ed6bc64e",
+        "o_29a2893df6",
+        "o_e4fb5c2c02"
+      ],
+      "answerKey": [
+        "o_e4fb5c2c02"
+      ]
+    },
+    {
+      "questionId": "q_a8dfc57a7063",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_752749c159",
+        "o_1b4492ebbd",
+        "o_b30308f0af",
+        "o_1091a2d19d"
+      ],
+      "answerKey": [
+        "o_1b4492ebbd"
+      ]
+    },
+    {
+      "questionId": "q_14819339e5ad",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_cda4aab5bc",
+        "o_7984b0a0e1",
+        "o_7f7651acda",
+        "o_eef19c5430"
+      ],
+      "answerKey": [
+        "o_7f7651acda"
+      ]
+    },
+    {
+      "questionId": "q_0388738a3bb6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2abd5199e3",
+        "o_534251edf7",
+        "o_03be2b190f",
+        "o_9bc18ae51e"
+      ],
+      "answerKey": [
+        "o_534251edf7"
+      ]
+    },
+    {
+      "questionId": "q_4994c8217920",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e50c1bcafc",
+        "o_0311e5df21",
+        "o_9e67da1194",
+        "o_79cca5721a"
+      ],
+      "answerKey": [
+        "o_9e67da1194"
+      ]
+    },
+    {
+      "questionId": "q_6cc7029ef0a6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fd4ec280bb",
+        "o_4a79224cde",
+        "o_babf1bbf28",
+        "o_12a53a5b80"
+      ],
+      "answerKey": [
+        "o_12a53a5b80"
+      ]
+    },
+    {
+      "questionId": "q_95684cbd22e8",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a3a1de3901",
+        "o_68f327834c",
+        "o_9561465b01",
+        "o_7de342b932"
+      ],
+      "answerKey": [
+        "o_a3a1de3901"
+      ]
+    },
+    {
+      "questionId": "q_451ff7c13afb",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_19d76f4764",
+        "o_89edcd3be1",
+        "o_d597e42dc4",
+        "o_2d3dcceaeb"
+      ],
+      "answerKey": [
+        "o_2d3dcceaeb"
+      ]
+    },
+    {
+      "questionId": "q_9b655089133d",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_07ad4d4aa4",
+        "o_1476f0111e",
+        "o_34009c7e5e",
+        "o_598636e887"
+      ],
+      "answerKey": [
+        "o_1476f0111e"
+      ]
+    },
+    {
+      "questionId": "q_623c8bb259de",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_936554dc87",
+        "o_326b170180",
+        "o_47b1f73dd9",
+        "o_0617b6d9d0"
+      ],
+      "answerKey": [
+        "o_326b170180"
+      ]
+    },
+    {
+      "questionId": "q_d62033a10718",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6d9c17d2f4",
+        "o_bbb475de44",
+        "o_18bfad3762",
+        "o_5fd52488c8"
+      ],
+      "answerKey": [
+        "o_5fd52488c8"
+      ]
+    },
+    {
+      "questionId": "q_b9b48ae46550",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_bbb442b401",
+        "o_537d16bca3",
+        "o_fb45d8a0f7",
+        "o_beb8c2c2a0"
+      ],
+      "answerKey": [
+        "o_fb45d8a0f7"
+      ]
+    },
+    {
+      "questionId": "q_5838e15d3662",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ac3478d69a",
+        "o_c1dfd96eea",
+        "o_902ba3cda1",
+        "o_fe5dbbcea5"
+      ],
+      "answerKey": [
+        "o_ac3478d69a"
+      ]
+    },
+    {
+      "questionId": "q_100ea030e36c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2d4469bf98",
+        "o_1dd5524156",
+        "o_9cea8e74f5",
+        "o_2e8ef1d6c8"
+      ],
+      "answerKey": [
+        "o_2d4469bf98"
+      ]
+    },
+    {
+      "questionId": "q_70f59d60da20",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_26c8aacdf1",
+        "o_af0e7a6d17",
+        "o_73796a687b",
+        "o_a7b859a4d5"
+      ],
+      "answerKey": [
+        "o_26c8aacdf1"
+      ]
+    },
+    {
+      "questionId": "q_2d33951300b6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_005771ed1d",
+        "o_15766aa48e",
+        "o_f2803f3001",
+        "o_d93c81d84d"
+      ],
+      "answerKey": [
+        "o_d93c81d84d"
+      ]
+    },
+    {
+      "questionId": "q_00ec8f905882",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_79f7f5ce2b",
+        "o_4affe732b5",
+        "o_64ea94aceb",
+        "o_12290e193b"
+      ],
+      "answerKey": [
+        "o_12290e193b"
+      ]
+    },
+    {
+      "questionId": "q_53651260a3e7",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b73d924694",
+        "o_d8f458c752",
+        "o_edc2b77c0c",
+        "o_d8903b0a09"
+      ],
+      "answerKey": [
+        "o_edc2b77c0c"
+      ]
+    },
+    {
+      "questionId": "q_c933896a8934",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_555a5c5c92",
+        "o_368ca55f0f",
+        "o_c3e66c1668",
+        "o_f5b7c2ab60"
+      ],
+      "answerKey": [
+        "o_555a5c5c92"
+      ]
+    },
+    {
+      "questionId": "q_b7a65deb658d",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b1d5781111",
+        "o_c1dfd96eea",
+        "o_77de68daec",
+        "o_356a192b79"
+      ],
+      "answerKey": [
+        "o_c1dfd96eea"
+      ]
+    },
+    {
+      "questionId": "q_2e6dc57d4223",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d5893832db",
+        "o_f5f9514177",
+        "o_659cc8c23e",
+        "o_a14ca21da3"
+      ],
+      "answerKey": [
+        "o_f5f9514177"
+      ]
+    },
+    {
+      "questionId": "q_a1106413aa8a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b6589fc6ab",
+        "o_356a192b79",
+        "o_da4b9237ba",
+        "o_77de68daec"
+      ],
+      "answerKey": [
+        "o_da4b9237ba"
+      ]
+    },
+    {
+      "questionId": "q_241a3127a85f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_77f7073809",
+        "o_6caa5f3820",
+        "o_48800a63a2",
+        "o_81cdb4151f"
+      ],
+      "answerKey": [
+        "o_77f7073809"
+      ]
+    },
+    {
+      "questionId": "q_f7d706abedba",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_28fa295d8f",
+        "o_f1bceb0a1c",
+        "o_811ba766e3",
+        "o_40d10436a4"
+      ],
+      "answerKey": [
+        "o_40d10436a4"
+      ]
+    },
+    {
+      "questionId": "q_756da6641d5a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_17ba079149",
+        "o_b3f0c7f6bb",
+        "o_bd307a3ec3",
+        "o_91032ad7bb"
+      ],
+      "answerKey": [
+        "o_b3f0c7f6bb"
+      ]
+    },
+    {
+      "questionId": "q_e57afd42f359",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_81c672cbfb",
+        "o_0b67594353",
+        "o_002d212eac",
+        "o_5e49227d62"
+      ],
+      "answerKey": [
+        "o_002d212eac"
+      ]
+    },
+    {
+      "questionId": "q_25ca2a5f52fe",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_483bac1d7b",
+        "o_ce74aaf4ef",
+        "o_bc395283f6",
+        "o_0bc2e2d640"
+      ],
+      "answerKey": [
+        "o_483bac1d7b"
+      ]
+    },
+    {
+      "questionId": "q_0867f59fa54d",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_194eb6f687",
+        "o_8cc7fe709f",
+        "o_a5f24186e5",
+        "o_ce503a5cc2"
+      ],
+      "answerKey": [
+        "o_ce503a5cc2"
+      ]
+    },
+    {
+      "questionId": "q_685612feedd2",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f0aa2e43c8",
+        "o_080e4b8467",
+        "o_ba3cdc09db",
+        "o_bc900eecf8"
+      ],
+      "answerKey": [
+        "o_ba3cdc09db"
+      ]
+    },
+    {
+      "questionId": "q_35f3c8af1703",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_044245a67b",
+        "o_6b253236b2",
+        "o_e124a93138",
+        "o_8caf4289ea"
+      ],
+      "answerKey": [
+        "o_6b253236b2"
+      ]
+    },
+    {
+      "questionId": "q_08f2ed6ce53f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2a0f768ece",
+        "o_90d01a5bf4",
+        "o_77997f43a4",
+        "o_ebe466ac20"
+      ],
+      "answerKey": [
+        "o_90d01a5bf4"
+      ]
+    },
+    {
+      "questionId": "q_62bc885c25f9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7b52009b64",
+        "o_2219fecb86",
+        "o_ced15b7fc7",
+        "o_d292f6a1bc"
+      ],
+      "answerKey": [
+        "o_d292f6a1bc"
+      ]
+    },
+    {
+      "questionId": "q_c34f9967fce4",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_da4b9237ba",
+        "o_0ade7c2cf9",
+        "o_b1d5781111",
+        "o_17ba079149"
+      ],
+      "answerKey": [
+        "o_17ba079149"
+      ]
+    },
+    {
+      "questionId": "q_a9dc9665da21",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_773523e2e2",
+        "o_005771ed1d",
+        "o_8cc00d0d24",
+        "o_3fbf65adee"
+      ],
+      "answerKey": [
+        "o_773523e2e2"
+      ]
+    },
+    {
+      "questionId": "q_ecf3c46035c4",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_45e91a08ff",
+        "o_27ca793115",
+        "o_0d7fefab43",
+        "o_fcb60001e0"
+      ],
+      "answerKey": [
+        "o_27ca793115"
+      ]
+    },
+    {
+      "questionId": "q_3d116c4b675c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f60790928a",
+        "o_ae34a17314",
+        "o_22d200f867",
+        "o_d66349f612"
+      ],
+      "answerKey": [
+        "o_ae34a17314"
+      ]
+    },
+    {
+      "questionId": "q_e2468eada927",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_91dfde1d6e",
+        "o_1a7c0e11c4",
+        "o_e0183700a2",
+        "o_8685ab1ba4"
+      ],
+      "answerKey": [
+        "o_8685ab1ba4"
+      ]
+    },
+    {
+      "questionId": "q_ea0bd20d5169",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1b64538924",
+        "o_77de68daec",
+        "o_da4b9237ba",
+        "o_356a192b79"
+      ],
+      "answerKey": [
+        "o_356a192b79"
+      ]
+    },
+    {
+      "questionId": "q_5cb857871d78",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2e504ef84a",
+        "o_bdf10b9ba5",
+        "o_472a514b45",
+        "o_b1dc6f132f"
+      ],
+      "answerKey": [
+        "o_472a514b45"
+      ]
+    },
+    {
+      "questionId": "q_c747490c0887",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2b894a44e3",
+        "o_c121bc34b7",
+        "o_174131ecb2",
+        "o_0254e5b54a"
+      ],
+      "answerKey": [
+        "o_c121bc34b7"
+      ]
+    },
+    {
+      "questionId": "q_24d591f09050",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_53cdeec46a",
+        "o_ad2e0d8b77",
+        "o_1e6d0ce189",
+        "o_ec5baa1975"
+      ],
+      "answerKey": [
+        "o_ec5baa1975"
+      ]
+    },
+    {
+      "questionId": "q_a32db94bb68e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b6589fc6ab",
+        "o_1b390cd54a",
+        "o_356a192b79",
+        "o_da4b9237ba"
+      ],
+      "answerKey": [
+        "o_b6589fc6ab"
+      ]
+    },
+    {
+      "questionId": "q_f5858b193941",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_23a03ef33e",
+        "o_622145a759",
+        "o_1c3f96b31d",
+        "o_cb3ec3bc75"
+      ],
+      "answerKey": [
+        "o_cb3ec3bc75"
+      ]
+    },
+    {
+      "questionId": "q_e1f23aafe2a6",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e5c33b7c8f",
+        "o_8aafad82a5",
+        "o_45c4bd75a8",
+        "o_8fba5fe5fe"
+      ],
+      "answerKey": [
+        "o_8fba5fe5fe"
+      ]
+    },
+    {
+      "questionId": "q_f7ce6ae3bc65",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ea964ac992",
+        "o_a645d4b792",
+        "o_a6e7bba447",
+        "o_c08590bf7a"
+      ],
+      "answerKey": [
+        "o_a6e7bba447"
+      ]
+    },
+    {
+      "questionId": "q_3dd5783f0cd4",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c876aabd95",
+        "o_b42e7186d9",
+        "o_1372a8bf61",
+        "o_559983a2db"
+      ],
+      "answerKey": [
+        "o_559983a2db"
+      ]
+    },
+    {
+      "questionId": "q_99b2c1a8d661",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b1d5781111",
+        "o_3d81ef27eb",
+        "o_30a9640853",
+        "o_b7a473697b"
+      ],
+      "answerKey": [
+        "o_30a9640853"
+      ]
+    },
+    {
+      "questionId": "q_fbd16d18b100",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e0264f1c5e",
+        "o_0891e9e4e8",
+        "o_eb59918111",
+        "o_02bd391311"
+      ],
+      "answerKey": [
+        "o_eb59918111"
+      ]
+    },
+    {
+      "questionId": "q_a5da7adc69ea",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7984b0a0e1",
+        "o_b6589fc6ab",
+        "o_356a192b79",
+        "o_ba7072bba0"
+      ],
+      "answerKey": [
+        "o_7984b0a0e1"
+      ]
+    },
+    {
+      "questionId": "q_06e53ade3c94",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7984b0a0e1",
+        "o_1b64538924",
+        "o_972a67c481",
+        "o_77de68daec"
+      ],
+      "answerKey": [
+        "o_1b64538924"
+      ]
+    },
+    {
+      "questionId": "q_26b13438a561",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fa94b4cb14",
+        "o_63db4a96c9",
+        "o_c24bfa053b",
+        "o_45f1db5e8e"
+      ],
+      "answerKey": [
+        "o_63db4a96c9"
+      ]
+    },
+    {
+      "questionId": "q_b5b4ec957bde",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1574bddb75",
+        "o_7b52009b64",
+        "o_0a57cb53ba",
+        "o_472b07b9fc"
+      ],
+      "answerKey": [
+        "o_1574bddb75"
+      ]
+    },
+    {
+      "questionId": "q_eb001ab65e7f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7984b0a0e1",
+        "o_def03a29bf",
+        "o_740f5849a5",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_def03a29bf"
+      ]
+    },
+    {
+      "questionId": "q_f73d5ae9b770",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_6edcfdd45f",
+        "o_216fa5f3c3",
+        "o_a100cbc286",
+        "o_8dcfd89046"
+      ],
+      "answerKey": [
+        "o_a100cbc286"
+      ]
+    },
+    {
+      "questionId": "q_941ac85bbe74",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c549a7ea35",
+        "o_06fecd63ee",
+        "o_e5d69b4e84",
+        "o_adc76e5b5e"
+      ],
+      "answerKey": [
+        "o_adc76e5b5e"
+      ]
+    },
+    {
+      "questionId": "q_43946ea529b5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_327c29bc63",
+        "o_fea8b972d1",
+        "o_390d5c067b",
+        "o_cfc15e8a72"
+      ],
+      "answerKey": [
+        "o_327c29bc63"
+      ]
+    },
+    {
+      "questionId": "q_857d4fe1fb12",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_91032ad7bb",
+        "o_f6e1126ced",
+        "o_4d134bc072",
+        "o_22d200f867"
+      ],
+      "answerKey": [
+        "o_91032ad7bb"
+      ]
+    },
+    {
+      "questionId": "q_44f8d41a82b2",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_17ba079149",
+        "o_b1d5781111",
+        "o_0ade7c2cf9",
+        "o_75ef3f0586"
+      ],
+      "answerKey": [
+        "o_b1d5781111"
+      ]
+    },
+    {
+      "questionId": "q_1bf84f185226",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_5f6955d227",
+        "o_d435a6cdd7",
+        "o_12c6fc06c9",
+        "o_1b930b4a16"
+      ],
+      "answerKey": [
+        "o_d435a6cdd7"
+      ]
+    },
+    {
+      "questionId": "q_fbf2782f15e1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1b7ece4723",
+        "o_c120e1ec5b",
+        "o_5c70e6c0a8",
+        "o_8d0c9e68e3"
+      ],
+      "answerKey": [
+        "o_1b7ece4723"
+      ]
+    },
+    {
+      "questionId": "q_21067e4f0b54",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_bed315e854",
+        "o_7b3b03cf49",
+        "o_60dabab7bf",
+        "o_3ebdc28104"
+      ],
+      "answerKey": [
+        "o_bed315e854"
+      ]
+    },
+    {
+      "questionId": "q_8b3d0f7dd024",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ff2235fb9d",
+        "o_5855ecb42f",
+        "o_442bd2a3a0",
+        "o_eb563649c6"
+      ],
+      "answerKey": [
+        "o_5855ecb42f"
+      ]
+    },
+    {
+      "questionId": "q_feae97d9f091",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8cb2237d06",
+        "o_f0483f255e",
+        "o_0aeee979a6",
+        "o_348162101f"
+      ],
+      "answerKey": [
+        "o_348162101f"
+      ]
+    },
+    {
+      "questionId": "q_9ee742f08a5a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_77de68daec",
+        "o_1b64538924",
+        "o_c1dfd96eea",
+        "o_0ade7c2cf9"
+      ],
+      "answerKey": [
+        "o_c1dfd96eea"
+      ]
+    },
+    {
+      "questionId": "q_6d97a648d7d9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e76907716d",
+        "o_eba7b7624e",
+        "o_b2ce1aa5d0",
+        "o_afc39ad139"
+      ],
+      "answerKey": [
+        "o_e76907716d"
+      ]
+    },
+    {
+      "questionId": "q_eace706b8cad",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_5ec04d7bb4",
+        "o_6b9e30993f",
+        "o_a3a751da96",
+        "o_a2bf6fa86e"
+      ],
+      "answerKey": [
+        "o_6b9e30993f"
+      ]
+    },
+    {
+      "questionId": "q_eaa04a950f14",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_39fb17f6b6",
+        "o_262af98320",
+        "o_753d153b7a",
+        "o_aed14e0242"
+      ],
+      "answerKey": [
+        "o_262af98320"
+      ]
+    },
+    {
+      "questionId": "q_7f7a44d3d6d0",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b85e2d4914",
+        "o_cdc2aaa798",
+        "o_1a7c0e11c4",
+        "o_40ffb3d799"
+      ],
+      "answerKey": [
+        "o_1a7c0e11c4"
+      ]
+    },
+    {
+      "questionId": "q_31d496e2d361",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_77de68daec",
+        "o_b6589fc6ab",
+        "o_ac3478d69a",
+        "o_1b64538924"
+      ],
+      "answerKey": [
+        "o_1b64538924"
+      ]
+    },
+    {
+      "questionId": "q_f116a993c308",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d84255cec4",
+        "o_f3426cdd9e",
+        "o_2e22811926",
+        "o_c3d76d02f3"
+      ],
+      "answerKey": [
+        "o_f3426cdd9e"
+      ]
+    },
+    {
+      "questionId": "q_04b342468c8d",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8f5fc8d7d2",
+        "o_515636e0ed",
+        "o_1449b10322",
+        "o_1e887ac235"
+      ],
+      "answerKey": [
+        "o_1e887ac235"
+      ]
+    },
+    {
+      "questionId": "q_ee7d1ca7571c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_356a192b79",
+        "o_da4b9237ba",
+        "o_77de68daec",
+        "o_b6589fc6ab"
+      ],
+      "answerKey": [
+        "o_da4b9237ba"
+      ]
+    },
+    {
+      "questionId": "q_8180248520d2",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_9265eff512",
+        "o_bf12d26b07",
+        "o_c5159406f8",
+        "o_48c97adbe3"
+      ],
+      "answerKey": [
+        "o_c5159406f8"
+      ]
+    },
+    {
+      "questionId": "q_5fea6fd173d1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c9e883428e",
+        "o_871af4cbae",
+        "o_248b297f64",
+        "o_7797dab132"
+      ],
+      "answerKey": [
+        "o_7797dab132"
+      ]
+    },
+    {
+      "questionId": "q_1c0f43b413aa",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_023cd7d847",
+        "o_6aaf67fd6f",
+        "o_83f55fbeec",
+        "o_77d8c559ae"
+      ],
+      "answerKey": [
+        "o_83f55fbeec"
+      ]
+    },
+    {
+      "questionId": "q_ed5878108c68",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c1dfd96eea",
+        "o_b6589fc6ab",
+        "o_da4b9237ba",
+        "o_356a192b79"
+      ],
+      "answerKey": [
+        "o_356a192b79"
+      ]
+    },
+    {
+      "questionId": "q_733bc9d3c2e1",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2fde561449",
+        "o_9ac501e641",
+        "o_02ba8edf85",
+        "o_8740086ae5"
+      ],
+      "answerKey": [
+        "o_02ba8edf85"
+      ]
+    },
+    {
+      "questionId": "q_5e9437e425f7",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d02f04274b",
+        "o_ff9b619936",
+        "o_6f078c0055",
+        "o_a41d7b3412"
+      ],
+      "answerKey": [
+        "o_ff9b619936"
+      ]
+    },
+    {
+      "questionId": "q_06c80caf6747",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_685e803661",
+        "o_46f8ab7c0c",
+        "o_71fafc4e2f",
+        "o_bdb36bb22d"
+      ],
+      "answerKey": [
+        "o_bdb36bb22d"
+      ]
+    },
+    {
+      "questionId": "q_62c578af5de3",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8eacbcfcd5",
+        "o_67e301a08c",
+        "o_f9ae08386c",
+        "o_19fbaae8af"
+      ],
+      "answerKey": [
+        "o_8eacbcfcd5"
+      ]
+    },
+    {
+      "questionId": "q_49c6e50bee6f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c0ee6dad3d",
+        "o_f376299a28",
+        "o_ea7ab6add8",
+        "o_c109eb2785"
+      ],
+      "answerKey": [
+        "o_c0ee6dad3d"
+      ]
+    },
+    {
+      "questionId": "q_10ab2dee0123",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_77de68daec",
+        "o_c1dfd96eea",
+        "o_b1d5781111",
+        "o_91032ad7bb"
+      ],
+      "answerKey": [
+        "o_91032ad7bb"
+      ]
+    },
+    {
+      "questionId": "q_84eb0a7b540b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_93e29dc1b6",
+        "o_95d41f6b18",
+        "o_017091e45d",
+        "o_228144ceb3"
+      ],
+      "answerKey": [
+        "o_017091e45d"
+      ]
+    },
+    {
+      "questionId": "q_aeae3651a041",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_10ee4cbc26",
+        "o_067666fdc3",
+        "o_30e6386874",
+        "o_cd37cc6b91"
+      ],
+      "answerKey": [
+        "o_cd37cc6b91"
+      ]
+    },
+    {
+      "questionId": "q_a8b93a665afe",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_da4b9237ba",
+        "o_356a192b79",
+        "o_b6589fc6ab",
+        "o_77de68daec"
+      ],
+      "answerKey": [
+        "o_77de68daec"
+      ]
+    },
+    {
+      "questionId": "q_8ddb7e12188d",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_51eac6b471",
+        "o_982fd8b711",
+        "o_5e06d22c88",
+        "o_927e6129da"
+      ],
+      "answerKey": [
+        "o_5e06d22c88"
+      ]
+    },
+    {
+      "questionId": "q_fe118c076f79",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a1b547edbb",
+        "o_58901edd5e",
+        "o_3d7be4e70d",
+        "o_f0d4a50be5"
+      ],
+      "answerKey": [
+        "o_f0d4a50be5"
+      ]
+    },
+    {
+      "questionId": "q_b2a0d3cf5a32",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_92cfceb39d",
+        "o_fb64435156",
+        "o_54ceb91256",
+        "o_e6c3dd6304"
+      ],
+      "answerKey": [
+        "o_fb64435156"
+      ]
+    },
+    {
+      "questionId": "q_fc1e5c9c00c7",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_0ca99571cb",
+        "o_c4b5168df7",
+        "o_671d597d79",
+        "o_24a3aa2eac"
+      ],
+      "answerKey": [
+        "o_c4b5168df7"
+      ]
+    },
+    {
+      "questionId": "q_30ae9127988e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_77de68daec",
+        "o_c1dfd96eea",
+        "o_902ba3cda1",
+        "o_fa35e19212"
+      ],
+      "answerKey": [
+        "o_c1dfd96eea"
+      ]
+    },
+    {
+      "questionId": "q_fde6c9765724",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d0d19dd94c",
+        "o_f4d36c4a2b",
+        "o_b186734609",
+        "o_12089551c6"
+      ],
+      "answerKey": [
+        "o_b186734609"
+      ]
+    },
+    {
+      "questionId": "q_8b4be5169f4c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ac3478d69a",
+        "o_c1dfd96eea",
+        "o_fe5dbbcea5",
+        "o_0ade7c2cf9"
+      ],
+      "answerKey": [
+        "o_0ade7c2cf9"
+      ]
+    },
+    {
+      "questionId": "q_0ac3464b8933",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1574bddb75",
+        "o_b1d5781111",
+        "o_fe5dbbcea5",
+        "o_c1dfd96eea"
+      ],
+      "answerKey": [
+        "o_b1d5781111"
+      ]
+    },
+    {
+      "questionId": "q_0d4446482955",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_9e2553b472",
+        "o_618dcdfb0c",
+        "o_7110eda4d0",
+        "o_612d9ec34b"
+      ],
+      "answerKey": [
+        "o_9e2553b472"
+      ]
+    },
+    {
+      "questionId": "q_3dab68b851c2",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1f43cf7be9",
+        "o_e0c9035898",
+        "o_2c419ecc92",
+        "o_ecefd9afc5"
+      ],
+      "answerKey": [
+        "o_1f43cf7be9"
+      ]
+    },
+    {
+      "questionId": "q_eed1b90fd303",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f46414e85e",
+        "o_f6ab77075e",
+        "o_557088804d",
+        "o_69238e9fdd"
+      ],
+      "answerKey": [
+        "o_f6ab77075e"
+      ]
+    },
+    {
+      "questionId": "q_d7fbfc40f1b9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_a46cba5890",
+        "o_9da52410c0",
+        "o_d2c5378d0a",
+        "o_5f02d5a750"
+      ],
+      "answerKey": [
+        "o_9da52410c0"
+      ]
+    },
+    {
+      "questionId": "q_8b972d1a30ba",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d2d359e4ae",
+        "o_f84de6b071",
+        "o_1758356db2",
+        "o_72b6ef4744"
+      ],
+      "answerKey": [
+        "o_72b6ef4744"
+      ]
+    },
+    {
+      "questionId": "q_ebffcf401273",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d804892a5a",
+        "o_43d025bc79",
+        "o_455ff33d5f",
+        "o_4d10f174e7"
+      ],
+      "answerKey": [
+        "o_455ff33d5f"
+      ]
+    },
+    {
+      "questionId": "q_d9c0774d6fbb",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ed3fb1fffd",
+        "o_3547ceb7ab",
+        "o_b8353fdd56",
+        "o_30e042ec8e"
+      ],
+      "answerKey": [
+        "o_ed3fb1fffd"
+      ]
+    },
+    {
+      "questionId": "q_5222389a4d23",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_0ade7c2cf9",
+        "o_a4561c31ea",
+        "o_6c1e671f9a",
+        "o_ac3478d69a"
+      ],
+      "answerKey": [
+        "o_6c1e671f9a"
+      ]
+    },
+    {
+      "questionId": "q_3409f3a53453",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8cb90bb8b3",
+        "o_15195041e6",
+        "o_7b4d4d058a",
+        "o_372c121250"
+      ],
+      "answerKey": [
+        "o_372c121250"
+      ]
+    },
+    {
+      "questionId": "q_ad9948191c6f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2ec2d42c7e",
+        "o_680fb8eb8a",
+        "o_22cdb2e83e",
+        "o_561acf28ea"
+      ],
+      "answerKey": [
+        "o_2ec2d42c7e"
+      ]
+    },
+    {
+      "questionId": "q_a0a9611dc592",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_3b4f3eb940",
+        "o_823c74c78a",
+        "o_02c6ff3ea1",
+        "o_690d033346"
+      ],
+      "answerKey": [
+        "o_3b4f3eb940"
+      ]
+    },
+    {
+      "questionId": "q_90cb2a01bcad",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_f536ebe8ca",
+        "o_3b4cee0caf",
+        "o_d20844f7be",
+        "o_4aa4c9f5e5"
+      ],
+      "answerKey": [
+        "o_f536ebe8ca"
+      ]
+    },
+    {
+      "questionId": "q_16fd12d026f8",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_e438580043",
+        "o_f9d848ee09",
+        "o_a96c0e1e4b",
+        "o_9e6a55b6b4"
+      ],
+      "answerKey": [
+        "o_f9d848ee09"
+      ]
+    },
+    {
+      "questionId": "q_dc0740149eff",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_48b9d6e161",
+        "o_281c334f28",
+        "o_f853e7fc6b",
+        "o_a8ddd5bbd9"
+      ],
+      "answerKey": [
+        "o_281c334f28"
+      ]
+    },
+    {
+      "questionId": "q_0f1be7807c95",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b498f49a66",
+        "o_08c136564e",
+        "o_1d3e8a28a2",
+        "o_045623d30b"
+      ],
+      "answerKey": [
+        "o_b498f49a66"
+      ]
+    },
+    {
+      "questionId": "q_270491726684",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_705157553a",
+        "o_0f0a701096",
+        "o_e8886f521f",
+        "o_4082973960"
+      ],
+      "answerKey": [
+        "o_705157553a"
+      ]
+    },
+    {
+      "questionId": "q_cde1247c46c7",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_2ce1cda237",
+        "o_f33eaa7ec6",
+        "o_d2e6c96bb3",
+        "o_7d01e3bff5"
+      ],
+      "answerKey": [
+        "o_2ce1cda237"
+      ]
+    },
+    {
+      "questionId": "q_3fce14ab90e0",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_1b4d9d6427",
+        "o_bf0f71e09e",
+        "o_81601bbe95",
+        "o_4d65114bd2"
+      ],
+      "answerKey": [
+        "o_4d65114bd2"
+      ]
+    },
+    {
+      "questionId": "q_0d82adc071a0",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_be461a0cd1",
+        "o_6fb84aed32",
+        "o_215bb47da8",
+        "o_1352246e33"
+      ],
+      "answerKey": [
+        "o_be461a0cd1"
+      ]
+    },
+    {
+      "questionId": "q_e9a7bf7c2b12",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_726d7c3be0",
+        "o_06d06bb31b",
+        "o_ab19f95e37",
+        "o_04916498ea"
+      ],
+      "answerKey": [
+        "o_06d06bb31b"
+      ]
+    },
+    {
+      "questionId": "q_b9312a8d297f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_da4b9237ba",
+        "o_77de68daec",
+        "o_1b64538924",
+        "o_ac3478d69a"
+      ],
+      "answerKey": [
+        "o_77de68daec"
+      ]
+    },
+    {
+      "questionId": "q_6b0ed1b1f7c3",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b3f0c7f6bb",
+        "o_0716d9708d",
+        "o_f1abd67035",
+        "o_7b52009b64"
+      ],
+      "answerKey": [
+        "o_7b52009b64"
+      ]
+    },
+    {
+      "questionId": "q_c2213b50b77b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_77de68daec",
+        "o_c1dfd96eea",
+        "o_fe5dbbcea5",
+        "o_7b52009b64"
+      ],
+      "answerKey": [
+        "o_c1dfd96eea"
+      ]
+    },
+    {
+      "questionId": "q_2c7567a4189c",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_356a192b79",
+        "o_da4b9237ba",
+        "o_77de68daec",
+        "o_1b64538924"
+      ],
+      "answerKey": [
+        "o_da4b9237ba"
+      ]
+    },
+    {
+      "questionId": "q_0eb61ea9b70e",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d873cf1a83",
+        "o_6329acc1a2",
+        "o_870cfe0198",
+        "o_0147c5bcb4"
+      ],
+      "answerKey": [
+        "o_6329acc1a2"
+      ]
+    },
+    {
+      "questionId": "q_eead5b2dddeb",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_d8253ac4ca",
+        "o_e55ad83ae8",
+        "o_a0d0fdeb5b",
+        "o_4a7e4ef0dd"
+      ],
+      "answerKey": [
+        "o_a0d0fdeb5b"
+      ]
+    },
+    {
+      "questionId": "q_9a19e894230b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fcc5c6fd29",
+        "o_061c181404",
+        "o_2a9e31bf22",
+        "o_fb31b94fbf"
+      ],
+      "answerKey": [
+        "o_2a9e31bf22"
+      ]
+    },
+    {
+      "questionId": "q_6f4724bdc818",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_db4a5dc28b",
+        "o_0dd0bfd7cc",
+        "o_2a8874aa94",
+        "o_eb836cf04b"
+      ],
+      "answerKey": [
+        "o_db4a5dc28b"
+      ]
+    },
+    {
+      "questionId": "q_c3910f0572ee",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_972a67c481",
+        "o_cb7a1d775e",
+        "o_ca3512f4df",
+        "o_3d0caa6371"
+      ],
+      "answerKey": [
+        "o_ca3512f4df"
+      ]
+    },
+    {
+      "questionId": "q_7744ba3205e3",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7b52009b64",
+        "o_d435a6cdd7",
+        "o_fa35e19212",
+        "o_cb4e5208b4"
+      ],
+      "answerKey": [
+        "o_7b52009b64"
+      ]
+    },
+    {
+      "questionId": "q_d0af72ea6c9a",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_b1d5781111",
+        "o_91032ad7bb",
+        "o_22d200f867",
+        "o_af3e133428"
+      ],
+      "answerKey": [
+        "o_af3e133428"
+      ]
+    },
+    {
+      "questionId": "q_c46913f94a25",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_5cec7982cc",
+        "o_2c9e1e9292",
+        "o_a6ddfa47f0",
+        "o_a9a205e81d"
+      ],
+      "answerKey": [
+        "o_5cec7982cc"
+      ]
+    },
+    {
+      "questionId": "q_54d3b555837b",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_8753ee6728",
+        "o_206895854e",
+        "o_77fdfdf11d",
+        "o_a25e1785a5"
+      ],
+      "answerKey": [
+        "o_8753ee6728"
+      ]
+    },
+    {
+      "questionId": "q_2f15524a1773",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_73d6f4f676",
+        "o_dd2ebef79d",
+        "o_c6db9847a8",
+        "o_ec4c5441c4"
+      ],
+      "answerKey": [
+        "o_ec4c5441c4"
+      ]
+    },
+    {
+      "questionId": "q_b2f76c0500c9",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_ea7476705e",
+        "o_b41947ee5c",
+        "o_df7230a55e",
+        "o_003f0e5158"
+      ],
+      "answerKey": [
+        "o_ea7476705e"
+      ]
+    },
+    {
+      "questionId": "q_eff9679bcdc5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_0572c3bd02",
+        "o_befda63d0a",
+        "o_ba17fb74da",
+        "o_dd323d9cd6"
+      ],
+      "answerKey": [
+        "o_ba17fb74da"
+      ]
+    },
+    {
+      "questionId": "q_5b7ad8daf699",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_7fcca96d23",
+        "o_cb9b29471b",
+        "o_f375128e71",
+        "o_a31b18596e"
+      ],
+      "answerKey": [
+        "o_cb9b29471b"
+      ]
+    },
+    {
+      "questionId": "q_34fe544b03c5",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_60a9f5298c",
+        "o_3bb6984eb4",
+        "o_2c0aa72ba4",
+        "o_5287e02c15"
+      ],
+      "answerKey": [
+        "o_60a9f5298c"
+      ]
+    },
+    {
+      "questionId": "q_81023f89afca",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_c40dab3c6e",
+        "o_5ebc311328",
+        "o_bacb38f5ba",
+        "o_912153d22a"
+      ],
+      "answerKey": [
+        "o_5ebc311328"
+      ]
+    },
+    {
+      "questionId": "q_c23c3a31a1eb",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_9f6ad5bba9",
+        "o_f7e940d48f",
+        "o_14b45df171",
+        "o_d007160435"
+      ],
+      "answerKey": [
+        "o_d007160435"
+      ]
+    },
+    {
+      "questionId": "q_91c09f37101f",
+      "bankId": "bank_python123_c_choice",
+      "chapterId": "c-lang-single",
+      "type": "single",
+      "optionKeys": [
+        "o_fb96549631",
+        "o_8cb2237d06",
+        "o_fa35e19212",
+        "o_7c4a8d09ca"
+      ],
+      "answerKey": [
+        "o_8cb2237d06"
       ]
     }
   ]
