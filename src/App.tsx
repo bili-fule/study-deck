@@ -1,11 +1,11 @@
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { RiCloudOffLine, RiRefreshLine } from "@remixicon/react";
 import { Button } from "@/components/base/buttons/button";
 import { Modal, ModalBody, ModalFooter, ModalHeader } from "@/components/base/modal/modal";
 import { toast } from "@/components/base/toast/toast";
 import { AppShell } from "@/ui/app-shell";
 import { Panel } from "@/ui/common";
-import { navigate, routePath, useRoute } from "@/lib/router";
+import { navigate, routePath, routeTitle, useRoute } from "@/lib/router";
 import { useStore } from "@/store/app-store";
 import { DashboardPage } from "@/pages/dashboard";
 import { PracticeSessionPage, PracticeSetupPage, QuestionListPage } from "@/pages/practice";
@@ -15,11 +15,20 @@ import { ProgressPage } from "@/pages/progress";
 import { SettingsPage } from "@/pages/settings";
 import { CloudPage } from "@/pages/cloud";
 import { AdminPage } from "@/pages/admin";
+import { CramPage } from "@/pages/cram";
 
 export default function App() {
   const route = useRoute();
   const path = routePath(route);
-  const { storageError, sync, auth, actions } = useStore();
+  const { storageError, sync, auth, actions, activeBank } = useStore();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [path]);
+
+  useEffect(() => {
+    document.title = `${routeTitle(path)} · ${activeBank.shortTitle} · 砺知`;
+  }, [activeBank.shortTitle, path]);
 
   let page: ReactNode;
   switch (path) {
@@ -42,6 +51,7 @@ export default function App() {
       page = <ResultPage />;
       break;
     case "/mistakes":
+    case "/review":
       page = <QuestionListPage kind="mistakes" />;
       break;
     case "/favorites":
@@ -52,6 +62,9 @@ export default function App() {
       break;
     case "/cards":
       page = <CardsPage />;
+      break;
+    case "/cram":
+      page = <CramPage />;
       break;
     case "/progress":
       page = <ProgressPage />;
@@ -67,7 +80,7 @@ export default function App() {
       page = <AdminPage />;
       break;
     default:
-      page = <NotFound />;
+      page = path.startsWith("/result/") ? <ResultPage /> : <NotFound />;
   }
 
   return (

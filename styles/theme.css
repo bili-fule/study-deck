@@ -183,6 +183,7 @@
   --color-text-placeholder:     var(--color-neutral-400);
   --color-text-error-primary:   var(--color-red-500);
   --color-text-destructive: color-mix(in srgb, var(--color-red-700) 80%, var(--color-neutral-600));
+  --color-text-accent:          var(--color-accent-600);
   --color-input-disabled-text:  var(--color-neutral-300);
   --color-text-white:           var(--color-white);
 
@@ -216,6 +217,7 @@
   --color-background-tertiary-default:  var(--color-neutral-200);
   --color-background-tertiary-hover:    var(--color-neutral-300);
   --color-background-tertiary-error:    var(--color-red-100);
+  --color-background-accent-subtle:     var(--color-accent-50);
   --color-background-recent-hire-role:  var(--color-neutral-100);
   --color-avatar-neutral-background:    var(--color-neutral-300);
   /* Figma background/quaternary/default — first used by the Storage
@@ -232,9 +234,11 @@
   --color-border-button-hover:     var(--color-neutral-300);
   --color-border-button-active:    var(--color-neutral-400);
   --color-border-button-white:     var(--color-white);
+  --color-border-input-default:    var(--color-neutral-300);
   /* The system had no red border. Matches text/error/primary so an invalid
      field's edge and its message are the same red. */
   --color-border-error-default:    var(--color-red-500);
+  --color-border-accent-subtle:    var(--color-accent-200);
   --color-border-checkbox-default: var(--color-neutral-300);
   --color-border-checkbox-hover:   var(--color-neutral-400);
   --color-border-checkbox-active:  var(--color-neutral-400);
@@ -430,7 +434,8 @@
   --color-foreground-icon-primary:    var(--color-neutral-50);
   --color-foreground-icon-hover:      var(--color-white);
   --color-foreground-icon-error:      var(--color-red-400);
-  --color-foreground-icon-tertiary:   var(--color-neutral-600);
+  --color-foreground-icon-secondary:  var(--color-neutral-400);
+  --color-foreground-icon-tertiary:   var(--color-neutral-400);
   --color-foreground-icon-quaternary: var(--color-neutral-700);
   --color-foreground-icon-disabled:   var(--color-neutral-800);
   --color-foreground-disabled:        var(--color-neutral-700);
@@ -440,9 +445,12 @@
   --color-button-primary-disabled-foreground: var(--color-neutral-500);
 
   /* Text */
-  --color-text-primary:  var(--color-neutral-50);
-  --color-text-tertiary: var(--color-neutral-600);
-  --color-text-disabled: var(--color-neutral-800);
+  --color-text-primary:     var(--color-neutral-50);
+  --color-text-secondary:   var(--color-neutral-300);
+  --color-text-tertiary:    var(--color-neutral-400);
+  --color-text-placeholder: var(--color-neutral-400);
+  --color-text-accent:      var(--color-accent-400);
+  --color-text-disabled:    var(--color-neutral-800);
   --color-text-error-primary: var(--color-red-400);
   --color-text-destructive: color-mix(in srgb, var(--color-red-500) 80%, var(--color-neutral-500));
   --color-input-disabled-text: color-mix(in srgb, var(--color-neutral-500) 40%, transparent);
@@ -473,9 +481,10 @@
   --color-switch-off-chip-end:          var(--color-background-tertiary-default);
   --color-background-secondary-default: var(--color-neutral-900);
   --color-background-secondary-hover:   var(--color-neutral-800);
-  --color-background-tertiary-default:  var(--color-neutral-800);
-  --color-background-tertiary-hover:    var(--color-neutral-700);
+  --color-background-tertiary-default:  var(--color-neutral-700);
+  --color-background-tertiary-hover:    var(--color-neutral-600);
   --color-background-tertiary-error:    color-mix(in srgb, var(--color-red-950) 60%, transparent);
+  --color-background-accent-subtle:     color-mix(in srgb, var(--color-accent-500) 16%, transparent);
   --color-background-quaternary-default: var(--color-neutral-700);
   --color-background-quaternary-hover:   var(--color-neutral-600);
   --color-background-recent-hire-role:  color-mix(in srgb, var(--color-neutral-900) 60%, transparent);
@@ -562,7 +571,9 @@
   --color-border-button-hover:     var(--color-neutral-500);
   --color-border-button-active:    var(--color-neutral-600);
   --color-border-button-white:     var(--color-zinc-800);
+  --color-border-input-default:    var(--color-neutral-600);
   --color-border-error-default:    var(--color-red-400);
+  --color-border-accent-subtle:    color-mix(in srgb, var(--color-accent-400) 32%, transparent);
   --color-border-checkbox-default: var(--color-neutral-700);
   --color-border-checkbox-hover:   var(--color-neutral-500);
   --color-border-checkbox-active:  var(--color-neutral-500);
@@ -629,8 +640,8 @@
   );
 
   /* Neutral graph structure; categorical and status colors stay unchanged. */
-  --color-chart-track:   var(--color-neutral-800);
-  --color-chart-cursor:  var(--color-neutral-700);
+  --color-chart-track:   var(--color-neutral-700);
+  --color-chart-cursor:  var(--color-neutral-600);
   --color-chart-neutral: var(--color-neutral-800);
   --color-chart-agents-bar:        var(--color-purple-500);
   --color-chart-agents-bar-active: var(--color-purple-600);
@@ -669,6 +680,7 @@
   --color-text-placeholder:     var(--color-text-placeholder);
   --color-text-error-primary:   var(--color-text-error-primary);
   --color-text-destructive: var(--color-text-destructive);
+  --color-text-accent:          var(--color-text-accent);
   --color-input-disabled-text:  var(--color-input-disabled-text);
   --color-text-white:           var(--color-text-white);
 
@@ -694,6 +706,7 @@
   --color-background-tertiary-default:  var(--color-background-tertiary-default);
   --color-background-tertiary-hover:    var(--color-background-tertiary-hover);
   --color-background-tertiary-error:    var(--color-background-tertiary-error);
+  --color-background-accent-subtle:     var(--color-background-accent-subtle);
   --color-background-recent-hire-role:  var(--color-background-recent-hire-role);
   --color-avatar-neutral-background:    var(--color-avatar-neutral-background);
   --color-background-quaternary-default: var(--color-background-quaternary-default);
@@ -707,7 +720,9 @@
   --color-border-button-hover:     var(--color-border-button-hover);
   --color-border-button-active:    var(--color-border-button-active);
   --color-border-button-white:     var(--color-border-button-white);
+  --color-border-input-default:    var(--color-border-input-default);
   --color-border-error-default:    var(--color-border-error-default);
+  --color-border-accent-subtle:    var(--color-border-accent-subtle);
   --color-border-checkbox-default: var(--color-border-checkbox-default);
   --color-border-checkbox-hover:   var(--color-border-checkbox-hover);
   --color-border-checkbox-active:  var(--color-border-checkbox-active);

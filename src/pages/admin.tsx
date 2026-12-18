@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { RiRefreshLine, RiShieldCheckLine } from "@remixicon/react";
 import { Button } from "@/components/base/buttons/button";
 import { Input } from "@/components/base/input/input";
@@ -29,33 +29,71 @@ export function AdminPage() {
   const [bankId, setBankId] = useState(banks[0]?.bankId ?? "");
   const [chapterId, setChapterId] = useState("");
   const [minSamples, setMinSamples] = useState("20");
+  const [debouncedMinSamples, setDebouncedMinSamples] = useState("20");
   const [stats, setStats] = useState<AdminStatsResponse | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const abortRef = useRef<AbortController | null>(null);
 
   const selectedBank = getBank(bankId);
 
-  const load = useCallback(async () => {
-    if (auth.user?.role !== "admin") return;
-    setLoading(true);
-    setError(null);
-    try {
-      const response = await adminStats({
-        minSamples: Math.max(1, Number(minSamples) || 20),
-        bankId: bankId || undefined,
-        chapterId: chapterId || undefined,
-      });
-      setStats(response);
-    } catch (caught) {
-      setError(caught instanceof Error ? caught.message : "无法加载聚合统计。");
-    } finally {
-      setLoading(false);
-    }
-  }, [auth.user?.role, minSamples, bankId, chapterId]);
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      setDebouncedMinSamples(minSamples);
+    }, 300);
+    return () => window.clearTimeout(timer);
+  }, [minSamples]);
+
+  const load = useCallback(
+    async (overrideMinSamples?: string) => {
+      if (auth.loading || auth.user?.role !== "admin") return;
+      abortRef.current?.abort();
+      const controller = new AbortController();
+      abortRef.current = controller;
+      setLoading(true);
+      setError(null);
+      const rawSamples = overrideMinSamples ?? debouncedMinSamples;
+      try {
+        const response = await adminStats(
+          {
+            minSamples: Math.max(1, Number(rawSamples) || 20),
+            bankId: bankId || undefined,
+            chapterId: chapterId || undefined,
+          },
+          controller.signal,
+        );
+        if (controller.signal.aborted) return;
+        setStats(response);
+      } catch (caught) {
+        if (controller.signal.aborted || (caught instanceof DOMException && caught.name === "AbortError")) return;
+        setError(caught instanceof Error ? caught.message : "无法加载聚合统计。");
+      } finally {
+        if (abortRef.current === controller) {
+          setLoading(false);
+        }
+      }
+    },
+    [auth.loading, auth.user?.role, debouncedMinSamples, bankId, chapterId],
+  );
 
   useEffect(() => {
     void load();
+    return () => {
+      abortRef.current?.abort();
+    };
   }, [load]);
+
+  if (auth.loading) {
+    return (
+      <Panel className="mx-auto max-w-lg p-8">
+        <div className="flex flex-col items-center gap-3 animate-pulse">
+          <div className="size-10 rounded-full bg-background-secondary-default" />
+          <div className="h-5 w-36 rounded bg-background-secondary-default" />
+          <div className="h-4 w-56 rounded bg-background-secondary-default" />
+        </div>
+      </Panel>
+    );
+  }
 
   if (!auth.user) {
     return (
@@ -101,7 +139,7 @@ export function AdminPage() {
           <Button
             leadingIcon={RiRefreshLine}
             isDisabled={loading}
-            onClick={() => void load()}
+            onClick={() => void load(minSamples)}
           >
             {loading ? "加载中…" : "刷新"}
           </Button>
@@ -155,7 +193,7 @@ export function AdminPage() {
           size="small"
           variant="secondary"
           isDisabled={loading}
-          onClick={() => void load()}
+          onClick={() => void load(minSamples)}
         >
           应用筛选
         </Button>

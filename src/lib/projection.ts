@@ -1,6 +1,6 @@
 import { cardBelongsToBank, getQuestion, knowledgeCards } from "@/lib/bank";
 import { isCorrect } from "@/lib/scoring";
-import type { AppProjection, CardProjection, QuestionStat } from "@/lib/types";
+import type { ActiveSession, AppProjection, CardProjection, GlobalStats, QuestionStat } from "@/lib/types";
 import type { SyncEvent } from "@/shared/api";
 
 function dateKey(date: Date): string {
@@ -14,7 +14,57 @@ function sortedEvents(events: readonly SyncEvent[]): SyncEvent[] {
   return [...events].sort((a, b) => a.at.localeCompare(b.at) || a.id.localeCompare(b.id));
 }
 
-export function projectEvents(events: readonly SyncEvent[], bankId?: string): AppProjection {
+export function computeGlobalStats(events: readonly SyncEvent[]): GlobalStats {
+  const today = dateKey(new Date());
+  const dailyMap = new Map<string, number>();
+  for (let offset = 6; offset >= 0; offset -= 1) {
+    const date = new Date();
+    date.setDate(date.getDate() - offset);
+    dailyMap.set(dateKey(date), 0);
+  }
+  const attemptDays = new Set<string>();
+  for (const event of events) {
+    if (event.type !== "attempt.record") continue;
+    if (!getQuestion(event.payload.questionId)) continue;
+    const key = dateKey(new Date(event.at));
+    attemptDays.add(key);
+    const current = dailyMap.get(key);
+    if (current !== undefined) {
+      dailyMap.set(key, current + 1);
+    }
+  }
+  let streakDays = 0;
+  const cursor = new Date();
+  if (!attemptDays.has(dateKey(cursor))) cursor.setDate(cursor.getDate() - 1);
+  while (attemptDays.has(dateKey(cursor))) {
+    streakDays += 1;
+    cursor.setDate(cursor.getDate() - 1);
+  }
+  const daily = [...dailyMap.entries()].map(([date, count]) => ({
+    date,
+    label: new Intl.DateTimeFormat("zh-CN", { weekday: "short" }).format(new Date(`${date}T12:00:00`)),
+    count,
+  }));
+  return {
+    todayAttempts: dailyMap.get(today) ?? 0,
+    streakDays,
+    daily,
+  };
+}
+
+export function projectEvents(
+  events: readonly SyncEvent[],
+  bankId?: string,
+  examHistorySnapshots?: Record<string, ActiveSession>,
+): AppProjection {
+  const eventToSessionId = new Map<string, string>();
+  if (examHistorySnapshots) {
+    for (const [sessionId, snapshot] of Object.entries(examHistorySnapshots)) {
+      if (snapshot?.examEventId) {
+        eventToSessionId.set(snapshot.examEventId, snapshot.id || sessionId);
+      }
+    }
+  }
   const statsByQuestion = new Map<string, QuestionStat>();
   const favorites = new Map<string, boolean>();
   const cardStates = new Map<string, CardProjection>();
@@ -94,8 +144,11 @@ export function projectEvents(events: readonly SyncEvent[], bankId?: string): Ap
         const question = getQuestion(answer.questionId);
         if (question && isCorrect(question, answer.selected)) correct += 1;
       }
+      const sessionId = eventToSessionId.get(event.id);
       examHistory.push({
+        id: sessionId ?? event.id,
         eventId: event.id,
+        ...(sessionId ? { sessionId } : {}),
         at: event.at,
         bankId: payload.bankId,
         totalQuestions: payload.totalQuestions,

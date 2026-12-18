@@ -73,3 +73,28 @@ body {
 .tabular {
   font-variant-numeric: tabular-nums;
 }
+
+/* Keep inputs and selects visually distinct from disabled grey fills in both themes. */
+[data-input-size] [role="group"]:not([data-disabled="true"]):not([data-hovered="true"]):not([data-focus-within="true"]):not([data-invalid="true"]) {
+  box-shadow: inset 0 0 0 1px var(--color-border-input-default);
+}
+
+button[aria-haspopup="listbox"]:not(:disabled):not([data-hovered="true"]):not([data-focus-visible="true"]) {
+  border-color: var(--color-border-input-default);
+}
+
+/* Converge modal and drawer overlay/panel transitions to 180-220ms ease-out. */
+.group\/modal .duration-300,
+.group\/drawer .duration-300 {
+  transition-duration: 200ms;
+  transition-timing-function: ease-out;
+}
+
+/* Hide scrollbars cleanly for horizontal pill bars while preserving scroll. */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

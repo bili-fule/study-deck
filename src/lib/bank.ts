@@ -110,6 +110,7 @@ export function buildQuestionSet({
   bankId,
   mode,
   chapterId,
+  questionIds,
   count,
   seed,
   projection,
@@ -117,11 +118,25 @@ export function buildQuestionSet({
   bankId: string;
   mode: PracticeMode | "mock";
   chapterId?: string;
+  questionIds?: readonly string[];
   count: number;
   seed: string;
   projection: AppProjection;
 }): BankQuestion[] {
   const bank = getBank(bankId);
+  if (questionIds && questionIds.length > 0) {
+    const seen = new Set<string>();
+    const exact: BankQuestion[] = [];
+    for (const id of questionIds) {
+      if (seen.has(id)) continue;
+      seen.add(id);
+      const question = getQuestion(id);
+      if (question && question.bankId === bank.bankId) {
+        exact.push(question);
+      }
+    }
+    return count > 0 && exact.length > count ? exact.slice(0, count) : exact;
+  }
   let pool = bank.questions;
   if (chapterId) pool = pool.filter((question) => question.chapterId === chapterId);
   if (mode === "mistakes") {
@@ -136,7 +151,12 @@ export function buildQuestionSet({
     const ordered = mode === "unanswered"
       ? pool.filter(({ questionId }) => !projection.statsByQuestion.get(questionId)?.attempts)
       : [...pool];
-    ordered.sort((a, b) => a.chapterId.localeCompare(b.chapterId) || a.order - b.order);
+    const chapterIndex = new Map(bank.chapters.map((chapter, index) => [chapter.chapterId, index]));
+    ordered.sort((a, b) => {
+      const ia = chapterIndex.get(a.chapterId) ?? Number.MAX_SAFE_INTEGER;
+      const ib = chapterIndex.get(b.chapterId) ?? Number.MAX_SAFE_INTEGER;
+      return ia - ib || a.chapterId.localeCompare(b.chapterId) || a.order - b.order;
+    });
     return ordered.length > count ? ordered.slice(0, count) : ordered;
   }
   if (mode === "random" || mode === "mock" || mode === "mistakes" || mode === "favorites") {

@@ -16,6 +16,7 @@ export function createSession(config: SessionConfig, projection: AppProjection):
     bankId: config.bankId,
     mode: config.mode,
     chapterId: config.chapterId,
+    questionIds: config.questionIds,
     count: config.count,
     seed,
     projection,

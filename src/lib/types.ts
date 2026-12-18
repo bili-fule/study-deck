@@ -53,6 +53,8 @@ export interface Bank {
   stats: BankStats;
   chapters: BankChapter[];
   questions: BankQuestion[];
+  /** 题干是否保留原始换行（如代码题库）。 */
+  preserveLineBreaks?: boolean;
 }
 
 export interface BankBundle {
@@ -80,6 +82,8 @@ export interface KnowledgeCardsFile {
   cards: KnowledgeCard[];
 }
 
+export type Question = BankQuestion;
+
 export type PracticeMode = "chapter" | "unanswered" | "random" | "adaptive" | "mistakes" | "favorites";
 
 export interface SessionConfig {
@@ -87,6 +91,8 @@ export interface SessionConfig {
   mode: PracticeMode | "mock";
   bankId: string;
   chapterId?: string;
+  /** 若提供非空列表，按该 ID 列表精确过滤题库题目（保留去重与 bankId 校验）。 */
+  questionIds?: string[];
   count: number;
   seed?: string;
   durationMinutes?: number;
@@ -132,9 +138,13 @@ export interface Settings {
   autoNextOnCorrect: boolean;
   /** 练习页直接显示答案与解析（背题模式）。 */
   studyMode: boolean;
+  /** 是否允许匿名上报题目作答统计以改进体验，默认 true。 */
+  telemetryEnabled?: boolean;
   /** Empty means the primary bank; resolved through getBank() so unknown ids never break the app. */
   activeBankId: string;
 }
+
+export type UserSettings = Settings;
 
 export interface LocalState {
   schemaVersion: 1;
@@ -144,6 +154,12 @@ export interface LocalState {
   /** Anonymous usage acknowledgments; never substitute for account synchronization. */
   telemetryAckedEventIds: string[];
   activeSession: ActiveSession | null;
+  /** Per-bank isolated active sessions, keyed by bankId. */
+  activeSessionsByBank?: Record<string, ActiveSession>;
+  /** 按 session.id 存储最近最多 20 场已交卷模考快照，超出裁剪最旧。 */
+  examHistory?: Record<string, ActiveSession>;
+  /** 已合并过当前访客数据的 userId 列表，避免退出再登重复弹窗。 */
+  guestImportedForUsers?: string[];
   settings: Settings;
   displayName: string;
   syncCursor: number;
@@ -162,7 +178,11 @@ export interface QuestionStat {
 }
 
 export interface ExamHistoryItem {
+  /** 优先对应 examHistory 快照的 session.id，未匹配时回退到 eventId。 */
+  id: string;
   eventId: string;
+  /** 对应 LocalState.examHistory 中的 key（若本机存在快照）。 */
+  sessionId?: string;
   at: string;
   bankId: string;
   totalQuestions: number;
@@ -170,6 +190,14 @@ export interface ExamHistoryItem {
   correct: number;
   accuracy: number;
   durationMs: number;
+}
+
+export type ExamRecord = ExamHistoryItem;
+
+export interface GlobalStats {
+  todayAttempts: number;
+  streakDays: number;
+  daily: Array<{ date: string; label: string; count: number }>;
 }
 
 export interface CardProjection {
@@ -208,4 +236,11 @@ export interface SyncState {
   lastError: string | null;
   pending: number;
   lastPulledAt: string | null;
+}
+
+export interface SyncResult {
+  ok: boolean;
+  error?: string;
+  pending: number;
+  status: SyncState["status"];
 }

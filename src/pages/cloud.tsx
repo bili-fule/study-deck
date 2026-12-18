@@ -2,6 +2,8 @@ import { useState, type FormEvent } from "react";
 import {
   RiCloudLine,
   RiErrorWarningLine,
+  RiEyeLine,
+  RiEyeOffLine,
   RiLoginBoxLine,
   RiLogoutBoxLine,
   RiRefreshLine,
@@ -23,10 +25,11 @@ import { PageHeader, Panel, SectionHeading } from "@/ui/common";
  * account; this page never fakes a session or a successful sync.
  */
 export function CloudPage() {
-  const { auth, sync, adoption, actions } = useStore();
+  const { state, scope, auth, sync, isOnline, adoption, actions } = useStore();
   const [mode, setMode] = useState<"login" | "register">("login");
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const [busy, setBusy] = useState(false);
   const [localError, setLocalError] = useState<string | null>(null);
 
@@ -34,13 +37,20 @@ export function CloudPage() {
     event.preventDefault();
     setBusy(true);
     setLocalError(null);
+    const hasGuestRecords = scope === "guest" && state.events.length > 0;
     try {
       if (mode === "login") {
         await actions.login(username.trim(), password);
-        toast.success("登录成功", { description: "本机匿名练习会先询问是否导入当前账号。" });
+        toast.success(
+          "登录成功",
+          hasGuestRecords ? { description: "如本机有未合并的练习记录，将弹窗询问是否导入。" } : undefined,
+        );
       } else {
         await actions.register(username.trim(), password);
-        toast.success("注册成功", { description: "账号已创建；本机匿名练习会先询问是否导入。" });
+        toast.success(
+          "注册成功",
+          hasGuestRecords ? { description: "账号已创建；如本机有练习记录，将弹窗询问是否导入。" } : undefined,
+        );
       }
       setPassword("");
     } catch (error) {
@@ -53,8 +63,22 @@ export function CloudPage() {
   async function syncNow() {
     setBusy(true);
     try {
-      await actions.syncNow();
-      toast.success("已触发同步", { description: "结果以页面上的同步状态为准。" });
+      const result = await actions.syncNow();
+      if (result.ok) {
+        toast.success("同步完成", {
+          description: result.pending ? `仍有 ${result.pending} 条待上传。` : "本地与云端已对齐。",
+        });
+      } else {
+        toast.error(result.status === "offline" ? "当前离线" : "同步失败", {
+          description: result.error ?? "云端暂不可用，本机数据不受影响。",
+          actions: [{ label: "重试", onClick: () => void syncNow() }],
+        });
+      }
+    } catch (error) {
+      toast.error("同步失败", {
+        description: error instanceof Error ? error.message : "云端暂不可用，本机数据不受影响。",
+        actions: [{ label: "重试", onClick: () => void syncNow() }],
+      });
     } finally {
       setBusy(false);
     }
@@ -75,13 +99,30 @@ export function CloudPage() {
     }
   }
 
+  if (auth.loading && !auth.user && !busy) {
+    return (
+      <div className="mx-auto flex w-full max-w-lg flex-col gap-6">
+        <Panel className="p-6 sm:p-8">
+          <div className="flex flex-col gap-4 animate-pulse">
+            <div className="h-5 w-28 rounded bg-background-secondary-default" />
+            <div className="h-4 w-64 rounded bg-background-secondary-default" />
+            <div className="mt-2 h-9 w-full rounded-full bg-background-secondary-default" />
+            <div className="h-10 w-full rounded-xl bg-background-secondary-default" />
+            <div className="h-10 w-full rounded-xl bg-background-secondary-default" />
+            <div className="h-10 w-full rounded-xl bg-background-secondary-default" />
+          </div>
+        </Panel>
+      </div>
+    );
+  }
+
   if (auth.user) {
     return (
       <div className="animate-rise flex flex-col gap-6">
         <PageHeader
           eyebrow="Cloud"
           title="云端账号"
-          description="API 使用 HttpOnly Cookie 与指定前端域名的跨域授权。登录用于跨设备同步，本地离线功能始终可用。"
+          description="登录后可在多设备间安全同步学习进度；不登录或离线时，所有练习功能依然可用。"
           actions={
             auth.user.role === "admin" ? (
               <Button variant="secondary" leadingIcon={RiShieldCheckLine} onClick={() => navigate("/admin")}>
@@ -95,7 +136,7 @@ export function CloudPage() {
           <Panel className="p-5 sm:p-6">
             <SectionHeading
               title="账号"
-              description="退出登录会尝试撤销服务端会话；失败时会明确提示，不会伪装成功。"
+              description="退出登录会同步清理云端登录状态；若网络异常会明确提示。"
               action={<Chip color="lime" variant="caption">已登录</Chip>}
             />
             <div className="flex items-center gap-3 rounded-2xl bg-background-secondary-default p-4">
@@ -111,7 +152,7 @@ export function CloudPage() {
               </div>
             </div>
             <div className="mt-4 flex flex-wrap gap-2">
-              <Button size="small" leadingIcon={RiRefreshLine} isDisabled={busy} onClick={() => void syncNow()}>
+              <Button size="small" leadingIcon={RiRefreshLine} isDisabled={busy || sync.status === "syncing"} onClick={() => void syncNow()}>
                 立即同步
               </Button>
               <Button
@@ -141,17 +182,17 @@ export function CloudPage() {
                     ? "同步中…"
                     : sync.status === "error"
                       ? "同步失败"
-                      : sync.status === "idle"
-                        ? "已连接"
-                        : "未连接"}
+                      : sync.status === "offline" || !isOnline
+                        ? "离线"
+                        : "已同步"}
                 </dd>
               </div>
               <div className="flex items-center justify-between gap-4 border-b border-separator-border py-2.5">
-                <dt className="text-body-2-regular text-text-secondary">待上传事件</dt>
+                <dt className="text-body-2-regular text-text-secondary">待上传记录</dt>
                 <dd className="text-body-2-semibold text-text-primary tabular">{sync.pending}</dd>
               </div>
               <div className="flex items-center justify-between gap-4 border-b border-separator-border py-2.5">
-                <dt className="text-body-2-regular text-text-secondary">最近拉取</dt>
+                <dt className="text-body-2-regular text-text-secondary">最近同步</dt>
                 <dd className="text-body-2-semibold text-text-primary">
                   {sync.lastPulledAt ? formatDateTime(sync.lastPulledAt) : "尚未同步"}
                 </dd>
@@ -165,14 +206,14 @@ export function CloudPage() {
             ) : null}
             {adoption ? (
               <p className="mt-3 rounded-xl bg-background-secondary-default p-3 text-caption-1-medium text-text-secondary">
-                本机匿名练习正在等待导入选择（全局弹窗）：{adoption.guestEventCount} 条事件。
+                本机未登录期间有 {adoption.guestEventCount} 条学习记录，请在弹窗中选择是否导入当前账号。
               </p>
             ) : null}
             <Divider className="my-4" />
             <div className="flex items-start gap-2 text-caption-1-medium text-text-tertiary">
               <RiCloudLine className="mt-0.5 size-4 shrink-0" aria-hidden />
               <p>
-                云端只保存账号与学习事件（答题、收藏、模考、卡片进度），题库在构建时打包，不提供在线编辑。
+                云端只保存账号与学习记录（答题、收藏、模考、知识卡进度），题库内置在应用中。
               </p>
             </div>
           </Panel>
@@ -181,9 +222,9 @@ export function CloudPage() {
         <Panel className="p-5 sm:p-6">
           <SectionHeading title="隐私与本地数据" description="数据最小化并保持本地优先。" />
           <ul className="flex list-disc flex-col gap-2 ps-5 text-body-2-regular text-text-secondary">
-            <li>管理员只能看到用户总量与题目/章节聚合，没有逐用户作答历史接口或视图。</li>
-            <li>退出登录后，本账号的本地范围与匿名范围相互独立；同步失败时本地事件保留。</li>
-            <li>备份、清除本机数据与会话管理在设置页；导出文件不包含 Cookie 或同步游标。</li>
+            <li>管理员只能看到用户总量与题目/章节汇总统计，无法查看任何个人的作答记录。</li>
+            <li>退出登录后，本账号的数据与未登录状态相互独立；同步失败时本机记录不会丢失。</li>
+            <li>备份与清除本机数据请在设置页操作；导出的备份文件不包含账号登录凭证。</li>
           </ul>
           <div className="mt-4">
             <Button size="small" variant="secondary" onClick={() => navigate("/settings")}>
@@ -236,17 +277,28 @@ export function CloudPage() {
             maxLength={32}
             isRequired
           />
-          <Input
-            label="密码"
-            type="password"
-            value={password}
-            onChange={(value) => setPassword(value)}
-            autoComplete={mode === "login" ? "current-password" : "new-password"}
-            placeholder="至少 10 位"
-            minLength={10}
-            maxLength={200}
-            isRequired
-          />
+          <div className="relative">
+            <Input
+              label="密码"
+              type={showPassword ? "text" : "password"}
+              value={password}
+              onChange={(value) => setPassword(value)}
+              autoComplete={mode === "login" ? "current-password" : "new-password"}
+              placeholder="至少 10 位"
+              minLength={10}
+              maxLength={200}
+              inputClassName="pe-8"
+              isRequired
+            />
+            <button
+              type="button"
+              onClick={() => setShowPassword((prev) => !prev)}
+              aria-label={showPassword ? "隐藏密码" : "显示密码"}
+              className="absolute right-1.5 bottom-1 flex size-7 cursor-pointer items-center justify-center rounded-md text-text-tertiary transition-colors hover:bg-background-secondary-default hover:text-text-primary"
+            >
+              {showPassword ? <RiEyeOffLine className="size-4" aria-hidden /> : <RiEyeLine className="size-4" aria-hidden />}
+            </button>
+          </div>
           {localError || auth.error ? (
             <p role="alert" className="rounded-xl bg-status-rose-background p-3 text-caption-1-medium text-status-rose-text">
               {localError ?? auth.error}
@@ -261,7 +313,7 @@ export function CloudPage() {
             {busy ? "请稍候…" : mode === "login" ? "登录并同步" : "创建账号"}
           </Button>
           <p className="text-caption-1-medium text-text-tertiary">
-            未启动本地 Worker 或云端不可用时，这里会显示真实错误；匿名练习、模考与备份仍然可用。
+            云端服务暂不可用时会直接提示错误；不登录也能正常练习、模考与导出备份。
           </p>
         </form>
       </Panel>

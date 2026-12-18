@@ -11,6 +11,7 @@ export const DEFAULT_SETTINGS: Settings = {
   showSourceInPractice: true,
   autoNextOnCorrect: true,
   studyMode: false,
+  telemetryEnabled: true,
   activeBankId: "",
 };
 
@@ -21,6 +22,9 @@ export function defaultState(): LocalState {
     ackedEventIds: [],
     telemetryAckedEventIds: [],
     activeSession: null,
+    activeSessionsByBank: {},
+    examHistory: {},
+    guestImportedForUsers: [],
     settings: { ...DEFAULT_SETTINGS },
     displayName: "",
     syncCursor: 0,
@@ -140,8 +144,28 @@ export function mergeEvents(base: readonly SyncEvent[], incoming: readonly SyncE
   return merged;
 }
 
-function migrateActiveSession(session: ActiveSession | null | undefined): ActiveSession | null {
-  if (!session) return null;
+export const MAX_EXAM_HISTORY = 20;
+
+export function pruneExamHistory(
+  history: Record<string, ActiveSession>,
+  limit = MAX_EXAM_HISTORY,
+): Record<string, ActiveSession> {
+  const entries = Object.entries(history);
+  if (entries.length <= limit) return history;
+  entries.sort(([, a], [, b]) => {
+    const timeA = Date.parse(a.submittedAt ?? a.createdAt ?? a.startedAt ?? "") || 0;
+    const timeB = Date.parse(b.submittedAt ?? b.createdAt ?? b.startedAt ?? "") || 0;
+    return timeB - timeA || b.id.localeCompare(a.id);
+  });
+  return Object.fromEntries(entries.slice(0, limit));
+}
+
+function migrateActiveSession(raw: unknown): ActiveSession | null {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+  const session = raw as ActiveSession;
+  if (typeof session.id !== "string" || !session.id || typeof session.bankId !== "string" || !session.bankId) {
+    return null;
+  }
   if (
     session.kind === "practice" &&
     session.status === "active" &&
@@ -165,6 +189,40 @@ export function normalizeState(raw: unknown): LocalState {
   if (invalid) throw new Error("本地数据包含无法识别的事件，已停止写入以保留原始数据");
   const events = rawEvents as SyncEvent[];
   const settings = { ...DEFAULT_SETTINGS, ...(value.settings ?? {}) };
+  const activeBankId = typeof settings.activeBankId === "string" ? settings.activeBankId : "";
+  const activeSessionsByBank: Record<string, ActiveSession> = {};
+  if (
+    value.activeSessionsByBank &&
+    typeof value.activeSessionsByBank === "object" &&
+    !Array.isArray(value.activeSessionsByBank)
+  ) {
+    for (const [bankId, rawSession] of Object.entries(value.activeSessionsByBank)) {
+      const migrated = migrateActiveSession(rawSession);
+      if (migrated) {
+        const key = migrated.bankId || bankId;
+        if (key) activeSessionsByBank[key] = migrated;
+      }
+    }
+  }
+  const legacySession = migrateActiveSession(value.activeSession);
+  if (legacySession && legacySession.bankId && !activeSessionsByBank[legacySession.bankId]) {
+    activeSessionsByBank[legacySession.bankId] = legacySession;
+  }
+  const activeSession = activeBankId ? (activeSessionsByBank[activeBankId] ?? null) : (legacySession ?? null);
+  const rawExamHistory: Record<string, ActiveSession> = {};
+  if (value.examHistory && typeof value.examHistory === "object" && !Array.isArray(value.examHistory)) {
+    for (const [sessionId, rawSnapshot] of Object.entries(value.examHistory)) {
+      const migrated = migrateActiveSession(rawSnapshot);
+      if (migrated) {
+        const key = migrated.id || sessionId;
+        if (key) rawExamHistory[key] = migrated;
+      }
+    }
+  }
+  const examHistory = pruneExamHistory(rawExamHistory, MAX_EXAM_HISTORY);
+  const guestImportedForUsers = Array.isArray(value.guestImportedForUsers)
+    ? [...new Set(value.guestImportedForUsers.filter((id): id is string => typeof id === "string" && id.length > 0))]
+    : [];
   return {
     schemaVersion: 1,
     events: mergeEvents([], events),
@@ -174,7 +232,10 @@ export function normalizeState(raw: unknown): LocalState {
     telemetryAckedEventIds: Array.isArray(value.telemetryAckedEventIds)
       ? value.telemetryAckedEventIds.filter((id): id is string => typeof id === "string")
       : [],
-    activeSession: migrateActiveSession(value.activeSession),
+    activeSession,
+    activeSessionsByBank,
+    examHistory,
+    guestImportedForUsers,
     settings: {
       dailyGoal: clampNumber(settings.dailyGoal, 1, 300, DEFAULT_SETTINGS.dailyGoal),
       defaultMockCount: clampNumber(settings.defaultMockCount, 1, 10_000, DEFAULT_SETTINGS.defaultMockCount),
@@ -183,7 +244,9 @@ export function normalizeState(raw: unknown): LocalState {
       autoNextOnCorrect:
         typeof settings.autoNextOnCorrect === "boolean" ? settings.autoNextOnCorrect : DEFAULT_SETTINGS.autoNextOnCorrect,
       studyMode: typeof settings.studyMode === "boolean" ? settings.studyMode : DEFAULT_SETTINGS.studyMode,
-      activeBankId: typeof settings.activeBankId === "string" ? settings.activeBankId : "",
+      telemetryEnabled:
+        typeof settings.telemetryEnabled === "boolean" ? settings.telemetryEnabled : DEFAULT_SETTINGS.telemetryEnabled,
+      activeBankId,
     },
     displayName: typeof value.displayName === "string" ? value.displayName.slice(0, 32) : "",
     syncCursor: typeof value.syncCursor === "number" && value.syncCursor >= 0 ? Math.floor(value.syncCursor) : 0,
@@ -199,6 +262,7 @@ function clampNumber(value: unknown, min: number, max: number, fallback: number)
 
 let lastStorageError: string | null = null;
 const blockedScopes = new Set<string>();
+const corruptedRawByScope = new Map<string, string>();
 
 export function takeStorageError(): string | null {
   const error = lastStorageError;
@@ -206,17 +270,33 @@ export function takeStorageError(): string | null {
   return error;
 }
 
-export function loadState(scope: string): LocalState {
+export function getRawCorruptedState(scope: string): string | null {
+  if (!blockedScopes.has(scope)) return null;
+  const cached = corruptedRawByScope.get(scope);
+  if (cached !== undefined) return cached;
   try {
-    const raw = localStorage.getItem(keyFor(scope));
+    return localStorage.getItem(keyFor(scope));
+  } catch {
+    return null;
+  }
+}
+
+export function loadState(scope: string): LocalState {
+  let raw: string | null = null;
+  try {
+    raw = localStorage.getItem(keyFor(scope));
     if (!raw) return defaultState();
-    return normalizeState(JSON.parse(raw));
+    const normalized = normalizeState(JSON.parse(raw));
+    blockedScopes.delete(scope);
+    corruptedRawByScope.delete(scope);
+    return normalized;
   } catch (error) {
     lastStorageError =
       error instanceof Error
         ? `本地数据读取失败：${error.message}。原始数据未被覆盖；当前进度仅保存在内存中，请先导出或清除。`
         : "本地数据读取失败；原始数据未被覆盖。";
     blockedScopes.add(scope);
+    if (raw !== null) corruptedRawByScope.set(scope, raw);
     return defaultState();
   }
 }
@@ -239,6 +319,7 @@ export function clearState(scope: string): void {
   try {
     localStorage.removeItem(keyFor(scope));
     blockedScopes.delete(scope);
+    corruptedRawByScope.delete(scope);
     lastStorageError = null;
   } catch {
     lastStorageError = "无法清除本地数据，请检查浏览器存储权限。";
@@ -285,7 +366,8 @@ export function parseBackup(text: string): BackupFile {
   }
   if (!backup.state) throw new Error("备份缺少 state");
   const state = normalizeState(backup.state);
-  if (state.events.length === 0 && !state.activeSession) {
+  const hasSessions = Boolean(state.activeSession) || Object.keys(state.activeSessionsByBank ?? {}).length > 0;
+  if (state.events.length === 0 && !hasSessions) {
     throw new Error("备份中没有可恢复的学习数据");
   }
   return {
