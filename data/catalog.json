@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:14:07.340Z",
+  "generatedAt": "2026-12-18T09:59:45.634Z",
   "banks": [
     {
       "bankId": "bank_yooc_610277",
@@ -21,6 +21,11 @@
       "bankId": "bank_python123_c_choice",
       "title": "C 语言选择题题库 · python123",
       "questionCount": 375
+    },
+    {
+      "bankId": "bank_chaoxing_jds_433",
+      "title": "中国近现代史纲要 · 学习通题库",
+      "questionCount": 433
     }
   ],
   "chapters": [
@@ -299,6 +304,18 @@
       "chapterId": "c-lang-single",
       "title": "C 语言程序设计 · 单选题",
       "category": "C语言"
+    },
+    {
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "title": "近代史纲要 · 多选题",
+      "category": "中国近现代史纲要"
+    },
+    {
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "title": "近代史纲要 · 判断题",
+      "category": "中国近现代史纲要"
     }
   ],
   "questions": [
@@ -22578,6 +22595,6643 @@
       ],
       "answerKey": [
         "o_8cb2237d06"
+      ]
+    },
+    {
+      "questionId": "q_58bf30161156",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_64867cbdf0",
+        "o_8d34f78968",
+        "o_4bd75c72c6",
+        "o_7b683820ce"
+      ],
+      "answerKey": [
+        "o_64867cbdf0",
+        "o_8d34f78968",
+        "o_4bd75c72c6",
+        "o_7b683820ce"
+      ]
+    },
+    {
+      "questionId": "q_275faff18c6b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2029fcf070",
+        "o_1a20580448",
+        "o_eb90a0159f",
+        "o_c000e72e85"
+      ],
+      "answerKey": [
+        "o_2029fcf070",
+        "o_1a20580448",
+        "o_eb90a0159f"
+      ]
+    },
+    {
+      "questionId": "q_7f5c9fd7a281",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_154f426f91",
+        "o_44bfb08555",
+        "o_0e4fbc72dd",
+        "o_f065ea7b9d",
+        "o_e014a50adf"
+      ],
+      "answerKey": [
+        "o_154f426f91",
+        "o_44bfb08555",
+        "o_0e4fbc72dd",
+        "o_f065ea7b9d",
+        "o_e014a50adf"
+      ]
+    },
+    {
+      "questionId": "q_277f3f5939d9",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_4fee6ad544",
+        "o_6e0712deb4",
+        "o_6f9fe33896",
+        "o_c56ecf2167"
+      ],
+      "answerKey": [
+        "o_4fee6ad544",
+        "o_6e0712deb4",
+        "o_6f9fe33896",
+        "o_c56ecf2167"
+      ]
+    },
+    {
+      "questionId": "q_4f6eb1f4da0a",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_0eceea4ba5",
+        "o_f805a01067",
+        "o_fbc870bd3a",
+        "o_0cd2cb4bf9"
+      ],
+      "answerKey": [
+        "o_0eceea4ba5",
+        "o_fbc870bd3a"
+      ]
+    },
+    {
+      "questionId": "q_7a0abd1db720",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_5bee6f519a",
+        "o_90d813faee",
+        "o_89350bf646",
+        "o_16a3e1c325"
+      ],
+      "answerKey": [
+        "o_5bee6f519a",
+        "o_89350bf646",
+        "o_16a3e1c325"
+      ]
+    },
+    {
+      "questionId": "q_c236bf90036a",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2a90b1986f",
+        "o_954387b91c",
+        "o_9bcd7b78dd",
+        "o_cf715fb479"
+      ],
+      "answerKey": [
+        "o_2a90b1986f",
+        "o_954387b91c",
+        "o_9bcd7b78dd"
+      ]
+    },
+    {
+      "questionId": "q_22da9df707c0",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_9b19a5eba3",
+        "o_c9026b8a97",
+        "o_2c4a15237d",
+        "o_90a8b6816c"
+      ],
+      "answerKey": [
+        "o_9b19a5eba3",
+        "o_c9026b8a97",
+        "o_2c4a15237d",
+        "o_90a8b6816c"
+      ]
+    },
+    {
+      "questionId": "q_aaec9cf67295",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_7770d8efac",
+        "o_c3ad4dd5fe",
+        "o_ee0e5b9113",
+        "o_5f7920b183"
+      ],
+      "answerKey": [
+        "o_7770d8efac",
+        "o_c3ad4dd5fe",
+        "o_ee0e5b9113",
+        "o_5f7920b183"
+      ]
+    },
+    {
+      "questionId": "q_894b3e9cde3e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_6f9ece50f4",
+        "o_581dc32847",
+        "o_4a00751529",
+        "o_372fac4498"
+      ],
+      "answerKey": [
+        "o_581dc32847",
+        "o_4a00751529",
+        "o_372fac4498"
+      ]
+    },
+    {
+      "questionId": "q_5964d427e896",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b8087419c2",
+        "o_f02d11c278",
+        "o_ab10abbd0c",
+        "o_efdd251c89"
+      ],
+      "answerKey": [
+        "o_b8087419c2",
+        "o_f02d11c278",
+        "o_efdd251c89"
+      ]
+    },
+    {
+      "questionId": "q_aff0ab6e3412",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_49cbed8fe9",
+        "o_5d7de444a5",
+        "o_7ea6c639db",
+        "o_e2fd6709f8"
+      ],
+      "answerKey": [
+        "o_49cbed8fe9",
+        "o_7ea6c639db",
+        "o_e2fd6709f8"
+      ]
+    },
+    {
+      "questionId": "q_a50fc5836f63",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_5899d2da9b",
+        "o_c9ce4a7dd0",
+        "o_6b6982d852",
+        "o_3ef7c8b59e"
+      ],
+      "answerKey": [
+        "o_5899d2da9b",
+        "o_c9ce4a7dd0",
+        "o_3ef7c8b59e"
+      ]
+    },
+    {
+      "questionId": "q_258cba7acf9f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_132d1378ca",
+        "o_8f877421ee",
+        "o_8b5ffd0590",
+        "o_64867cbdf0"
+      ],
+      "answerKey": [
+        "o_132d1378ca",
+        "o_8f877421ee",
+        "o_8b5ffd0590"
+      ]
+    },
+    {
+      "questionId": "q_c6a0e2e146a6",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_4adadc7f31",
+        "o_14acf2bb49",
+        "o_ce5ff7525a",
+        "o_4c0a645941"
+      ],
+      "answerKey": [
+        "o_ce5ff7525a",
+        "o_4c0a645941"
+      ]
+    },
+    {
+      "questionId": "q_6694995e0c66",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_93c42f83f2",
+        "o_e10191eb23",
+        "o_1996f3fabb",
+        "o_4f41b5f162"
+      ],
+      "answerKey": [
+        "o_93c42f83f2",
+        "o_e10191eb23",
+        "o_1996f3fabb",
+        "o_4f41b5f162"
+      ]
+    },
+    {
+      "questionId": "q_62ad622b7f0c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_501aaa05d0",
+        "o_c1af9bd783",
+        "o_9cbd5aa6e9",
+        "o_9db26eaacd"
+      ],
+      "answerKey": [
+        "o_c1af9bd783",
+        "o_9cbd5aa6e9",
+        "o_9db26eaacd"
+      ]
+    },
+    {
+      "questionId": "q_1db2adee07e8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_3fa7b70aab",
+        "o_9e43a738cf",
+        "o_7870bb3030",
+        "o_56353192dd"
+      ],
+      "answerKey": [
+        "o_3fa7b70aab",
+        "o_9e43a738cf",
+        "o_7870bb3030"
+      ]
+    },
+    {
+      "questionId": "q_57390fed2d4b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8c3a5e6ee7",
+        "o_7e24637284",
+        "o_cc4eff22d0",
+        "o_f5487e4deb"
+      ],
+      "answerKey": [
+        "o_7e24637284",
+        "o_cc4eff22d0"
+      ]
+    },
+    {
+      "questionId": "q_eb18faeafd6f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8d3098f067",
+        "o_bf07289aef",
+        "o_a9f86df125",
+        "o_9cc6ea0e2f"
+      ],
+      "answerKey": [
+        "o_8d3098f067",
+        "o_bf07289aef",
+        "o_a9f86df125",
+        "o_9cc6ea0e2f"
+      ]
+    },
+    {
+      "questionId": "q_78ef736fbfd3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8baeddf8a4",
+        "o_c5c175e0f5",
+        "o_75bbe9b805",
+        "o_392dd343b6"
+      ],
+      "answerKey": [
+        "o_8baeddf8a4",
+        "o_c5c175e0f5",
+        "o_75bbe9b805",
+        "o_392dd343b6"
+      ]
+    },
+    {
+      "questionId": "q_640c75f65f22",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_cfb059cf35",
+        "o_8fa77e48ca",
+        "o_c8f76579a1",
+        "o_abaddba908"
+      ],
+      "answerKey": [
+        "o_cfb059cf35",
+        "o_8fa77e48ca",
+        "o_c8f76579a1"
+      ]
+    },
+    {
+      "questionId": "q_48abae448a97",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_9f3fc254f2",
+        "o_8ae5e8a89e",
+        "o_d893938a14",
+        "o_c86b1d8865"
+      ],
+      "answerKey": [
+        "o_8ae5e8a89e",
+        "o_c86b1d8865"
+      ]
+    },
+    {
+      "questionId": "q_c6f09b870370",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_48508558f9",
+        "o_1f748482fc",
+        "o_35ec32c2fe",
+        "o_37b84e132c"
+      ],
+      "answerKey": [
+        "o_48508558f9",
+        "o_1f748482fc",
+        "o_35ec32c2fe"
+      ]
+    },
+    {
+      "questionId": "q_4b5fb8aa2ae8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_eb5b1a28c4",
+        "o_4b1bafe19d",
+        "o_84a685b2a3",
+        "o_7354bdb8f2"
+      ],
+      "answerKey": [
+        "o_eb5b1a28c4",
+        "o_4b1bafe19d",
+        "o_84a685b2a3",
+        "o_7354bdb8f2"
+      ]
+    },
+    {
+      "questionId": "q_5d95a34f90f3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ecaedb5411",
+        "o_9344c83ed4",
+        "o_cd5d1f5197",
+        "o_512fed65dd"
+      ],
+      "answerKey": [
+        "o_ecaedb5411",
+        "o_cd5d1f5197",
+        "o_512fed65dd"
+      ]
+    },
+    {
+      "questionId": "q_90656ae2b8b4",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_f63a76c57e",
+        "o_ab3f17297e",
+        "o_f01c63c75c",
+        "o_f1b0a25842"
+      ],
+      "answerKey": [
+        "o_f63a76c57e",
+        "o_ab3f17297e",
+        "o_f01c63c75c",
+        "o_f1b0a25842"
+      ]
+    },
+    {
+      "questionId": "q_5476105dfcce",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_3580d15a75",
+        "o_22f432e6e8",
+        "o_b86a3d7fca",
+        "o_9324f1dc54"
+      ],
+      "answerKey": [
+        "o_22f432e6e8",
+        "o_b86a3d7fca",
+        "o_9324f1dc54"
+      ]
+    },
+    {
+      "questionId": "q_0099d50ffdc2",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_52b226ebab",
+        "o_25bbaaa2ec",
+        "o_28683ed6c5",
+        "o_ffccc08e4c"
+      ],
+      "answerKey": [
+        "o_52b226ebab",
+        "o_25bbaaa2ec"
+      ]
+    },
+    {
+      "questionId": "q_8e9450dd9a71",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2d5df975b9",
+        "o_04e5a02d4f",
+        "o_febe3e7d35",
+        "o_372fac4498"
+      ],
+      "answerKey": [
+        "o_2d5df975b9",
+        "o_febe3e7d35",
+        "o_372fac4498"
+      ]
+    },
+    {
+      "questionId": "q_cbf2156dd163",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_3a2a3106c2",
+        "o_b8894a4555",
+        "o_24aa907f92",
+        "o_045602b99b"
+      ],
+      "answerKey": [
+        "o_3a2a3106c2",
+        "o_24aa907f92",
+        "o_045602b99b"
+      ]
+    },
+    {
+      "questionId": "q_3a0d8ee8149a",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a296ed7a91",
+        "o_5e9b86da8b",
+        "o_d6c79043fa",
+        "o_2ff4318c82"
+      ],
+      "answerKey": [
+        "o_a296ed7a91",
+        "o_5e9b86da8b"
+      ]
+    },
+    {
+      "questionId": "q_0963a73796bd",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_0dab09a14c",
+        "o_3c1c6b4e5a",
+        "o_c9c2db11ee",
+        "o_eda869a49c"
+      ],
+      "answerKey": [
+        "o_0dab09a14c",
+        "o_eda869a49c"
+      ]
+    },
+    {
+      "questionId": "q_e7a56a46b5d8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_260826b138",
+        "o_25cde6b4bf",
+        "o_ddb110bfdc",
+        "o_a069a79110"
+      ],
+      "answerKey": [
+        "o_260826b138",
+        "o_25cde6b4bf",
+        "o_ddb110bfdc"
+      ]
+    },
+    {
+      "questionId": "q_9543ea2ded99",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b58dc02118",
+        "o_91090a6b67",
+        "o_33514322f2",
+        "o_79e0ede8cc"
+      ],
+      "answerKey": [
+        "o_b58dc02118",
+        "o_91090a6b67"
+      ]
+    },
+    {
+      "questionId": "q_2f715cc568a6",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_04177fa4ab",
+        "o_479834da37",
+        "o_4d2e4c17cf",
+        "o_98f4cdb517",
+        "o_9ceb1f8a65"
+      ],
+      "answerKey": [
+        "o_04177fa4ab",
+        "o_479834da37",
+        "o_4d2e4c17cf",
+        "o_98f4cdb517",
+        "o_9ceb1f8a65"
+      ]
+    },
+    {
+      "questionId": "q_626ed1c27cbf",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_11247a8ca7",
+        "o_2228830087",
+        "o_726a08850b",
+        "o_ed95d843b2"
+      ],
+      "answerKey": [
+        "o_11247a8ca7",
+        "o_2228830087",
+        "o_726a08850b"
+      ]
+    },
+    {
+      "questionId": "q_c3f36828ef99",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8ad8450ae0",
+        "o_36410fab77",
+        "o_7fab954e1e",
+        "o_49ba9913b1"
+      ],
+      "answerKey": [
+        "o_8ad8450ae0",
+        "o_36410fab77"
+      ]
+    },
+    {
+      "questionId": "q_3e5cd4c504c0",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8750ab832e",
+        "o_5cb37a1b37",
+        "o_d27b5cb3af",
+        "o_1bc6027456"
+      ],
+      "answerKey": [
+        "o_8750ab832e",
+        "o_5cb37a1b37",
+        "o_d27b5cb3af"
+      ]
+    },
+    {
+      "questionId": "q_710ab19a1675",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8565c1ba24",
+        "o_0d704315c3",
+        "o_d8a316e35d",
+        "o_cafcbf816c"
+      ],
+      "answerKey": [
+        "o_0d704315c3",
+        "o_d8a316e35d",
+        "o_cafcbf816c"
+      ]
+    },
+    {
+      "questionId": "q_936981dccb09",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_65d89eddae",
+        "o_0eeddf15c9",
+        "o_880d0a0348",
+        "o_6d28a760b7"
+      ],
+      "answerKey": [
+        "o_65d89eddae",
+        "o_0eeddf15c9",
+        "o_880d0a0348"
+      ]
+    },
+    {
+      "questionId": "q_c66084898ec3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_080aba5655",
+        "o_127f1ef0ad",
+        "o_0d76d920aa",
+        "o_ba5019e646"
+      ],
+      "answerKey": [
+        "o_080aba5655",
+        "o_127f1ef0ad",
+        "o_0d76d920aa"
+      ]
+    },
+    {
+      "questionId": "q_9ca46a554136",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_1548d645f9",
+        "o_644d181239",
+        "o_01a56126de",
+        "o_1d21c08963"
+      ],
+      "answerKey": [
+        "o_1548d645f9",
+        "o_644d181239",
+        "o_01a56126de",
+        "o_1d21c08963"
+      ]
+    },
+    {
+      "questionId": "q_fb673dd15746",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_da5f4b88f4",
+        "o_5dd9c8fb65",
+        "o_cf07ba0b44",
+        "o_85c5b880d0"
+      ],
+      "answerKey": [
+        "o_da5f4b88f4",
+        "o_5dd9c8fb65",
+        "o_85c5b880d0"
+      ]
+    },
+    {
+      "questionId": "q_0e74dbc73abe",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_22f432e6e8",
+        "o_3580d15a75",
+        "o_b86a3d7fca",
+        "o_9324f1dc54"
+      ],
+      "answerKey": [
+        "o_22f432e6e8",
+        "o_b86a3d7fca",
+        "o_9324f1dc54"
+      ]
+    },
+    {
+      "questionId": "q_7357a4c1ab50",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_7edcfc34bb",
+        "o_cb661c739c",
+        "o_c61556e431",
+        "o_7791f433a7"
+      ],
+      "answerKey": [
+        "o_7edcfc34bb",
+        "o_c61556e431"
+      ]
+    },
+    {
+      "questionId": "q_fe72526a8855",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c7cb75ed1d",
+        "o_d03d2f65a5",
+        "o_b7fec1c0e1",
+        "o_cf9e032591"
+      ],
+      "answerKey": [
+        "o_d03d2f65a5",
+        "o_b7fec1c0e1",
+        "o_cf9e032591"
+      ]
+    },
+    {
+      "questionId": "q_14980677e857",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_026e49a534",
+        "o_ed95d843b2",
+        "o_ff9fde262a",
+        "o_8df18466d1"
+      ],
+      "answerKey": [
+        "o_026e49a534",
+        "o_ed95d843b2",
+        "o_8df18466d1"
+      ]
+    },
+    {
+      "questionId": "q_7d4ce47e6c42",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_eb9484dd02",
+        "o_70da76d693",
+        "o_1bd93db959",
+        "o_a4fc929d45"
+      ],
+      "answerKey": [
+        "o_eb9484dd02",
+        "o_70da76d693",
+        "o_1bd93db959"
+      ]
+    },
+    {
+      "questionId": "q_db92d6364c1f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b39b72535d",
+        "o_1548d645f9",
+        "o_2b7bd314f8",
+        "o_644d181239"
+      ],
+      "answerKey": [
+        "o_1548d645f9",
+        "o_2b7bd314f8",
+        "o_644d181239"
+      ]
+    },
+    {
+      "questionId": "q_6b9f0e558f88",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_4d5d4f3ba8",
+        "o_872110d46a",
+        "o_9ac65a087c",
+        "o_30500ce39a"
+      ],
+      "answerKey": [
+        "o_4d5d4f3ba8",
+        "o_9ac65a087c"
+      ]
+    },
+    {
+      "questionId": "q_07b9dccbd06f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_018ac8958d",
+        "o_8f877421ee",
+        "o_d986132c79",
+        "o_64867cbdf0"
+      ],
+      "answerKey": [
+        "o_018ac8958d",
+        "o_8f877421ee",
+        "o_d986132c79",
+        "o_64867cbdf0"
+      ]
+    },
+    {
+      "questionId": "q_59c8b9af4154",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d4bec17580",
+        "o_8cc918bdf3",
+        "o_016f74347b",
+        "o_a48580762f"
+      ],
+      "answerKey": [
+        "o_d4bec17580",
+        "o_8cc918bdf3",
+        "o_016f74347b",
+        "o_a48580762f"
+      ]
+    },
+    {
+      "questionId": "q_6aff0faae98b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_e978d6d0b5",
+        "o_6e80cf268a",
+        "o_105dd8a9df",
+        "o_15306e634e"
+      ],
+      "answerKey": [
+        "o_e978d6d0b5",
+        "o_6e80cf268a",
+        "o_105dd8a9df",
+        "o_15306e634e"
+      ]
+    },
+    {
+      "questionId": "q_a1234bf496da",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_36a906eafb",
+        "o_6a2e0aadb9",
+        "o_cb633294c7",
+        "o_8c5fc21a67",
+        "o_2657609f1b"
+      ],
+      "answerKey": [
+        "o_36a906eafb",
+        "o_6a2e0aadb9",
+        "o_cb633294c7",
+        "o_8c5fc21a67"
+      ]
+    },
+    {
+      "questionId": "q_43b4e4597920",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_832c1b2b6d",
+        "o_4f5d7fb456",
+        "o_a0472d74bc",
+        "o_4e73951109"
+      ],
+      "answerKey": [
+        "o_832c1b2b6d",
+        "o_4f5d7fb456",
+        "o_a0472d74bc"
+      ]
+    },
+    {
+      "questionId": "q_76aa77f286ab",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a897fd8a9e",
+        "o_295ef90320",
+        "o_a4640ba95a",
+        "o_1989bcdaa5"
+      ],
+      "answerKey": [
+        "o_a897fd8a9e",
+        "o_295ef90320",
+        "o_a4640ba95a"
+      ]
+    },
+    {
+      "questionId": "q_f26460fbc6a7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c688d45494",
+        "o_bb3c77c298",
+        "o_8579ff756c",
+        "o_bcafc792ca"
+      ],
+      "answerKey": [
+        "o_bb3c77c298",
+        "o_8579ff756c"
+      ]
+    },
+    {
+      "questionId": "q_c2822fd1bcd3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8cf833b3cc",
+        "o_7da868fa2d",
+        "o_cda5e41001",
+        "o_2379a9ddd1"
+      ],
+      "answerKey": [
+        "o_8cf833b3cc",
+        "o_7da868fa2d"
+      ]
+    },
+    {
+      "questionId": "q_01829b975c3b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_736e0d21c0",
+        "o_68e6aa12bc",
+        "o_c688d45494",
+        "o_04a06f1830"
+      ],
+      "answerKey": [
+        "o_736e0d21c0",
+        "o_68e6aa12bc",
+        "o_c688d45494",
+        "o_04a06f1830"
+      ]
+    },
+    {
+      "questionId": "q_201042d0cc08",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d22471d910",
+        "o_1378d090da",
+        "o_a0c6813fbe",
+        "o_8c5b37d3d3"
+      ],
+      "answerKey": [
+        "o_d22471d910",
+        "o_1378d090da",
+        "o_a0c6813fbe"
+      ]
+    },
+    {
+      "questionId": "q_a819d747e31c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_0da8063d8c",
+        "o_d3477fd4ac",
+        "o_44ccd4e2a3",
+        "o_500b85fdbc"
+      ],
+      "answerKey": [
+        "o_d3477fd4ac",
+        "o_44ccd4e2a3",
+        "o_500b85fdbc"
+      ]
+    },
+    {
+      "questionId": "q_4fa72d0f7a56",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a00c32b126",
+        "o_67daaf18e9",
+        "o_559d4e8e1d",
+        "o_69a8b6a0ec"
+      ],
+      "answerKey": [
+        "o_a00c32b126",
+        "o_67daaf18e9",
+        "o_559d4e8e1d",
+        "o_69a8b6a0ec"
+      ]
+    },
+    {
+      "questionId": "q_9669807ff692",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_77507d3e12",
+        "o_6f2da5fcd4",
+        "o_4dfb075894",
+        "o_8ae464fde2"
+      ],
+      "answerKey": [
+        "o_77507d3e12",
+        "o_6f2da5fcd4",
+        "o_4dfb075894"
+      ]
+    },
+    {
+      "questionId": "q_7fa7c9f64899",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_0991c708c9",
+        "o_b2890eae66",
+        "o_4cb29b7fc9",
+        "o_f462767e4e"
+      ],
+      "answerKey": [
+        "o_b2890eae66",
+        "o_4cb29b7fc9",
+        "o_f462767e4e"
+      ]
+    },
+    {
+      "questionId": "q_f996e6f660ec",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_e2463b8d2d",
+        "o_a544bd9cfc",
+        "o_79bc289e9a",
+        "o_efa2e93336"
+      ],
+      "answerKey": [
+        "o_e2463b8d2d",
+        "o_79bc289e9a"
+      ]
+    },
+    {
+      "questionId": "q_1bb90b454b9f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2a6439c170",
+        "o_d9d1c6dc8f",
+        "o_9e9f21e20a",
+        "o_66049ac5e4"
+      ],
+      "answerKey": [
+        "o_d9d1c6dc8f",
+        "o_66049ac5e4"
+      ]
+    },
+    {
+      "questionId": "q_48d7ed13517e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_58b938fa74",
+        "o_7370cc5d0e",
+        "o_83038b57b3",
+        "o_8da76c7652"
+      ],
+      "answerKey": [
+        "o_58b938fa74",
+        "o_7370cc5d0e",
+        "o_8da76c7652"
+      ]
+    },
+    {
+      "questionId": "q_871de67fb0a7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a24baa599b",
+        "o_7da55b6c86",
+        "o_31c1fbf872",
+        "o_208876e9fe",
+        "o_6ab66dcdc7"
+      ],
+      "answerKey": [
+        "o_a24baa599b",
+        "o_7da55b6c86",
+        "o_208876e9fe",
+        "o_6ab66dcdc7"
+      ]
+    },
+    {
+      "questionId": "q_f0c00fba6b20",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c70843e01c",
+        "o_ba228590cf",
+        "o_dd7cfdc167",
+        "o_3dfc1a770d"
+      ],
+      "answerKey": [
+        "o_c70843e01c",
+        "o_ba228590cf",
+        "o_dd7cfdc167",
+        "o_3dfc1a770d"
+      ]
+    },
+    {
+      "questionId": "q_7ae5397b2b2c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_051122b20d",
+        "o_40c806d79e",
+        "o_bdd3471f71",
+        "o_3f1183cd1c"
+      ],
+      "answerKey": [
+        "o_051122b20d",
+        "o_40c806d79e",
+        "o_bdd3471f71",
+        "o_3f1183cd1c"
+      ]
+    },
+    {
+      "questionId": "q_832fc017bdb9",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_cb661c739c",
+        "o_df4ec26576",
+        "o_7229ce553f",
+        "o_f8c32ba89d",
+        "o_87f0eb5466"
+      ],
+      "answerKey": [
+        "o_df4ec26576",
+        "o_7229ce553f",
+        "o_87f0eb5466"
+      ]
+    },
+    {
+      "questionId": "q_a8114fb97e5c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d9d1c6dc8f",
+        "o_0290c0a227",
+        "o_9e9f21e20a",
+        "o_a240b46ebc"
+      ],
+      "answerKey": [
+        "o_d9d1c6dc8f",
+        "o_a240b46ebc"
+      ]
+    },
+    {
+      "questionId": "q_7669298b0d34",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8af5ef1b89",
+        "o_8477879b16",
+        "o_c806795080",
+        "o_cd74f6a418"
+      ],
+      "answerKey": [
+        "o_c806795080",
+        "o_cd74f6a418"
+      ]
+    },
+    {
+      "questionId": "q_9228d8e819ba",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_e773281d5b",
+        "o_45fe4f7df7",
+        "o_05053de518",
+        "o_21c7313761"
+      ],
+      "answerKey": [
+        "o_e773281d5b",
+        "o_05053de518"
+      ]
+    },
+    {
+      "questionId": "q_094c1bb57477",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b236c0808d",
+        "o_c89d8e2a68",
+        "o_8ad8450ae0",
+        "o_52963defbc"
+      ],
+      "answerKey": [
+        "o_b236c0808d",
+        "o_c89d8e2a68",
+        "o_52963defbc"
+      ]
+    },
+    {
+      "questionId": "q_6768b291aa05",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2301624456",
+        "o_3808a6d8e2",
+        "o_e005a4e9be",
+        "o_8d2dfae1f7"
+      ],
+      "answerKey": [
+        "o_2301624456",
+        "o_3808a6d8e2",
+        "o_e005a4e9be",
+        "o_8d2dfae1f7"
+      ]
+    },
+    {
+      "questionId": "q_161b5c93737f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_03fe622b28",
+        "o_783987f3a7",
+        "o_286f1d1edd",
+        "o_b84ef40531"
+      ],
+      "answerKey": [
+        "o_783987f3a7",
+        "o_286f1d1edd",
+        "o_b84ef40531"
+      ]
+    },
+    {
+      "questionId": "q_3b90c199d80a",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_bec24f94f5",
+        "o_45bb774ce0",
+        "o_3a1f328e20",
+        "o_7ebb74986c"
+      ],
+      "answerKey": [
+        "o_bec24f94f5",
+        "o_3a1f328e20",
+        "o_7ebb74986c"
+      ]
+    },
+    {
+      "questionId": "q_9f14ba122f47",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_f719a7d55d",
+        "o_f84ea00b9a",
+        "o_c2dcf34eae",
+        "o_0e890f4155"
+      ],
+      "answerKey": [
+        "o_f719a7d55d",
+        "o_f84ea00b9a",
+        "o_c2dcf34eae",
+        "o_0e890f4155"
+      ]
+    },
+    {
+      "questionId": "q_a81ee4aee815",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ec886e0ab0",
+        "o_857905ba6d",
+        "o_5c2cefcaf6",
+        "o_bfbc0a80f0"
+      ],
+      "answerKey": [
+        "o_ec886e0ab0",
+        "o_857905ba6d",
+        "o_5c2cefcaf6",
+        "o_bfbc0a80f0"
+      ]
+    },
+    {
+      "questionId": "q_c8753e8ff8b0",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2e2e39a6e1",
+        "o_022a34d9ab",
+        "o_a535b240a6",
+        "o_f91493c69d"
+      ],
+      "answerKey": [
+        "o_2e2e39a6e1",
+        "o_a535b240a6",
+        "o_f91493c69d"
+      ]
+    },
+    {
+      "questionId": "q_1f42f87c5a13",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2a20e274b9",
+        "o_4bfbc63212",
+        "o_81d43065eb",
+        "o_e5737966f5"
+      ],
+      "answerKey": [
+        "o_81d43065eb",
+        "o_e5737966f5"
+      ]
+    },
+    {
+      "questionId": "q_3b22062c7198",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ea992cbf8d",
+        "o_399ceaa345",
+        "o_9ce8678959",
+        "o_e8cecb628d"
+      ],
+      "answerKey": [
+        "o_ea992cbf8d",
+        "o_9ce8678959",
+        "o_e8cecb628d"
+      ]
+    },
+    {
+      "questionId": "q_8829d5fb8b21",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c9610f0a32",
+        "o_605ea281b4",
+        "o_8893792a16",
+        "o_1655da0ae6"
+      ],
+      "answerKey": [
+        "o_c9610f0a32",
+        "o_605ea281b4",
+        "o_8893792a16"
+      ]
+    },
+    {
+      "questionId": "q_d4c16d46116b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_5ac5c13749",
+        "o_26099b1ede",
+        "o_2f666a12c8",
+        "o_5a8a493122"
+      ],
+      "answerKey": [
+        "o_26099b1ede",
+        "o_2f666a12c8"
+      ]
+    },
+    {
+      "questionId": "q_968a4129e623",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_800ca76b61",
+        "o_8da76c7652",
+        "o_98ac8369df",
+        "o_f03b49d37b"
+      ],
+      "answerKey": [
+        "o_800ca76b61",
+        "o_8da76c7652",
+        "o_98ac8369df",
+        "o_f03b49d37b"
+      ]
+    },
+    {
+      "questionId": "q_c2156836dd82",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_1cc3005d51",
+        "o_3a5a43d4ff",
+        "o_7346f67df9",
+        "o_b3af732e5f"
+      ],
+      "answerKey": [
+        "o_3a5a43d4ff",
+        "o_7346f67df9"
+      ]
+    },
+    {
+      "questionId": "q_30c3698e42c6",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b114fbf15e",
+        "o_668e88fedd",
+        "o_fb8257f162",
+        "o_1f57369235"
+      ],
+      "answerKey": [
+        "o_b114fbf15e",
+        "o_668e88fedd",
+        "o_fb8257f162"
+      ]
+    },
+    {
+      "questionId": "q_9b6b89a9664a",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b79afa5fcc",
+        "o_df70b93394",
+        "o_1393ebde89",
+        "o_c1468c4015"
+      ],
+      "answerKey": [
+        "o_df70b93394",
+        "o_1393ebde89",
+        "o_c1468c4015"
+      ]
+    },
+    {
+      "questionId": "q_dc78eafec574",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_357ea9319a",
+        "o_1d3d7717b4",
+        "o_d303ec02b1",
+        "o_feec681fc8"
+      ],
+      "answerKey": [
+        "o_357ea9319a",
+        "o_1d3d7717b4",
+        "o_d303ec02b1",
+        "o_feec681fc8"
+      ]
+    },
+    {
+      "questionId": "q_130a89fae485",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c60739b893",
+        "o_d785e7ba68",
+        "o_4ffa00c583",
+        "o_7cf3101940"
+      ],
+      "answerKey": [
+        "o_c60739b893",
+        "o_d785e7ba68",
+        "o_4ffa00c583"
+      ]
+    },
+    {
+      "questionId": "q_7b1bf1c6c838",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_644c58cdcc",
+        "o_f78b4b95dc",
+        "o_360de00f84",
+        "o_dbb7ffe376"
+      ],
+      "answerKey": [
+        "o_644c58cdcc",
+        "o_f78b4b95dc"
+      ]
+    },
+    {
+      "questionId": "q_2ccb91b9dc3e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ce83c07943",
+        "o_20a8e18847",
+        "o_aa228da8a6",
+        "o_fbaeaf1657"
+      ],
+      "answerKey": [
+        "o_ce83c07943",
+        "o_20a8e18847",
+        "o_aa228da8a6",
+        "o_fbaeaf1657"
+      ]
+    },
+    {
+      "questionId": "q_fc18a7237681",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_5c6ed834df",
+        "o_dd5956b97a",
+        "o_5812bb1dee",
+        "o_5dcce030c6",
+        "o_28e4bf8512"
+      ],
+      "answerKey": [
+        "o_5c6ed834df",
+        "o_5812bb1dee",
+        "o_28e4bf8512"
+      ]
+    },
+    {
+      "questionId": "q_2a4d4d319428",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_1e8b0cc39d",
+        "o_b114023f9b",
+        "o_1719c0dcff",
+        "o_5b79da5f10"
+      ],
+      "answerKey": [
+        "o_b114023f9b",
+        "o_1719c0dcff"
+      ]
+    },
+    {
+      "questionId": "q_a3ec2f61284c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d25a1f4216",
+        "o_f6b94daf47",
+        "o_912ff53b15",
+        "o_64617f31e1"
+      ],
+      "answerKey": [
+        "o_d25a1f4216",
+        "o_f6b94daf47",
+        "o_912ff53b15",
+        "o_64617f31e1"
+      ]
+    },
+    {
+      "questionId": "q_5c6d46b10bf7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c9af90f3a6",
+        "o_27966300e0",
+        "o_5cf69c83fe",
+        "o_1a774ec4b8"
+      ],
+      "answerKey": [
+        "o_c9af90f3a6",
+        "o_27966300e0",
+        "o_5cf69c83fe",
+        "o_1a774ec4b8"
+      ]
+    },
+    {
+      "questionId": "q_3a40d3e3d2be",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c57198678e",
+        "o_be6b1fa561",
+        "o_df44efcd31",
+        "o_4ceb04ccc5"
+      ],
+      "answerKey": [
+        "o_c57198678e",
+        "o_be6b1fa561"
+      ]
+    },
+    {
+      "questionId": "q_6de239983861",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2a6c347caf",
+        "o_0445db2645",
+        "o_40b5c6555b",
+        "o_5a14c6d16f"
+      ],
+      "answerKey": [
+        "o_2a6c347caf",
+        "o_0445db2645",
+        "o_40b5c6555b",
+        "o_5a14c6d16f"
+      ]
+    },
+    {
+      "questionId": "q_f1b5aa540c3c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_55407538ad",
+        "o_1a8334bd36",
+        "o_2b89637494",
+        "o_608d014ed5",
+        "o_d8bef49e20"
+      ],
+      "answerKey": [
+        "o_2b89637494",
+        "o_608d014ed5",
+        "o_d8bef49e20"
+      ]
+    },
+    {
+      "questionId": "q_c9fd28381cb3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_360e924f48",
+        "o_2dd9fb9a6c",
+        "o_64d733cad9",
+        "o_79d763d4b4"
+      ],
+      "answerKey": [
+        "o_360e924f48",
+        "o_2dd9fb9a6c",
+        "o_64d733cad9"
+      ]
+    },
+    {
+      "questionId": "q_a28a3aff9c31",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_08924bebcb",
+        "o_8d8e0510ee",
+        "o_80db62102f",
+        "o_f9e5429ef4"
+      ],
+      "answerKey": [
+        "o_08924bebcb",
+        "o_8d8e0510ee",
+        "o_80db62102f",
+        "o_f9e5429ef4"
+      ]
+    },
+    {
+      "questionId": "q_7e80a9f39910",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d7d755928f",
+        "o_8fe732ef2b",
+        "o_4873288a5b",
+        "o_8a12510881"
+      ],
+      "answerKey": [
+        "o_8fe732ef2b",
+        "o_8a12510881"
+      ]
+    },
+    {
+      "questionId": "q_cd8da677e7fc",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d67a3bf10e",
+        "o_b1be35c417",
+        "o_b9ab036e53",
+        "o_ff00277b00"
+      ],
+      "answerKey": [
+        "o_d67a3bf10e",
+        "o_b9ab036e53"
+      ]
+    },
+    {
+      "questionId": "q_8f40669622dd",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_3f82813dc9",
+        "o_bd29465d1e",
+        "o_af854db521",
+        "o_104fd60f34"
+      ],
+      "answerKey": [
+        "o_3f82813dc9",
+        "o_bd29465d1e",
+        "o_af854db521"
+      ]
+    },
+    {
+      "questionId": "q_46576a81e1bb",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_5ae7b1121f",
+        "o_0ff4081ec0",
+        "o_ba025b3f4e",
+        "o_f2fa10dae4"
+      ],
+      "answerKey": [
+        "o_0ff4081ec0",
+        "o_ba025b3f4e",
+        "o_f2fa10dae4"
+      ]
+    },
+    {
+      "questionId": "q_537b4b391e9f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b95fe44986",
+        "o_705fdeaffe",
+        "o_f1235e58c5",
+        "o_8fb95c10be"
+      ],
+      "answerKey": [
+        "o_b95fe44986",
+        "o_705fdeaffe",
+        "o_f1235e58c5",
+        "o_8fb95c10be"
+      ]
+    },
+    {
+      "questionId": "q_8fef9ea7c896",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_e50fe12722",
+        "o_52c4480a5a",
+        "o_c7fffb0d61",
+        "o_ad71c08378"
+      ],
+      "answerKey": [
+        "o_e50fe12722",
+        "o_52c4480a5a",
+        "o_c7fffb0d61"
+      ]
+    },
+    {
+      "questionId": "q_e97a1fc6455b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_7bda9809e5",
+        "o_5fb60e12f2",
+        "o_c777940df6",
+        "o_6c3a6ce90b"
+      ],
+      "answerKey": [
+        "o_7bda9809e5",
+        "o_5fb60e12f2",
+        "o_c777940df6"
+      ]
+    },
+    {
+      "questionId": "q_a1e4c1393f8c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c3ed81a2a1",
+        "o_53c410033a",
+        "o_7ff318abd8",
+        "o_1e776f0d22",
+        "o_ad2d36bcb2"
+      ],
+      "answerKey": [
+        "o_c3ed81a2a1",
+        "o_53c410033a"
+      ]
+    },
+    {
+      "questionId": "q_2759c02f27a3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d745d40689",
+        "o_8939724dc2",
+        "o_ed05a8a2c3",
+        "o_ee1756fe13"
+      ],
+      "answerKey": [
+        "o_ed05a8a2c3",
+        "o_ee1756fe13"
+      ]
+    },
+    {
+      "questionId": "q_dd2b94e19d2b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a7b0032ee1",
+        "o_ea08066481",
+        "o_6dea112dce",
+        "o_25c91c9231"
+      ],
+      "answerKey": [
+        "o_a7b0032ee1",
+        "o_ea08066481",
+        "o_6dea112dce"
+      ]
+    },
+    {
+      "questionId": "q_0b03fa8e871e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_faefc8d990",
+        "o_bac7c194fa",
+        "o_9e18fa022e",
+        "o_52ae7f660f"
+      ],
+      "answerKey": [
+        "o_faefc8d990",
+        "o_52ae7f660f"
+      ]
+    },
+    {
+      "questionId": "q_a7c6a79fdd31",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_7bdc6ae3b3",
+        "o_7f19392dcc",
+        "o_27b29fba5f",
+        "o_387464c0b3"
+      ],
+      "answerKey": [
+        "o_7bdc6ae3b3",
+        "o_7f19392dcc",
+        "o_387464c0b3"
+      ]
+    },
+    {
+      "questionId": "q_332dedcdaa8f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_4075f0dc96",
+        "o_f919ff7866",
+        "o_0c78fca0a7",
+        "o_deb3332b71"
+      ],
+      "answerKey": [
+        "o_4075f0dc96",
+        "o_f919ff7866",
+        "o_0c78fca0a7",
+        "o_deb3332b71"
+      ]
+    },
+    {
+      "questionId": "q_aa7d8acc5e29",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_bdfec2bc14",
+        "o_7b91d31791",
+        "o_847ce432cf",
+        "o_3b65b35767"
+      ],
+      "answerKey": [
+        "o_bdfec2bc14",
+        "o_7b91d31791",
+        "o_847ce432cf"
+      ]
+    },
+    {
+      "questionId": "q_a8d38b6bd3e0",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_f8c32ba89d",
+        "o_cb661c739c",
+        "o_7229ce553f",
+        "o_bb777c02e6"
+      ],
+      "answerKey": [
+        "o_f8c32ba89d",
+        "o_7229ce553f",
+        "o_bb777c02e6"
+      ]
+    },
+    {
+      "questionId": "q_148c1288a4ba",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_20beb802d0",
+        "o_44098fe340",
+        "o_085c138193",
+        "o_9bb8ede6e4"
+      ],
+      "answerKey": [
+        "o_44098fe340",
+        "o_085c138193",
+        "o_9bb8ede6e4"
+      ]
+    },
+    {
+      "questionId": "q_cc66163d1f6e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_63f491b46a",
+        "o_3eff2f560d",
+        "o_57bc2d6fb7",
+        "o_fa139784a4"
+      ],
+      "answerKey": [
+        "o_63f491b46a",
+        "o_3eff2f560d",
+        "o_57bc2d6fb7"
+      ]
+    },
+    {
+      "questionId": "q_733029da2092",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_eeef580127",
+        "o_fbe3afc9c5",
+        "o_7f8b063753",
+        "o_18ddf3b17b",
+        "o_0c9373a324"
+      ],
+      "answerKey": [
+        "o_eeef580127",
+        "o_fbe3afc9c5",
+        "o_0c9373a324"
+      ]
+    },
+    {
+      "questionId": "q_ac1ca44d4fb7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_94726b71fa",
+        "o_4bcfa3086a",
+        "o_fbc3634f19",
+        "o_d06c1b1301"
+      ],
+      "answerKey": [
+        "o_94726b71fa",
+        "o_4bcfa3086a",
+        "o_fbc3634f19",
+        "o_d06c1b1301"
+      ]
+    },
+    {
+      "questionId": "q_a29ee538095c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_be6edccde0",
+        "o_9aa6d46259",
+        "o_551b1ddd4c",
+        "o_3e21fa7b3e"
+      ],
+      "answerKey": [
+        "o_9aa6d46259",
+        "o_551b1ddd4c",
+        "o_3e21fa7b3e"
+      ]
+    },
+    {
+      "questionId": "q_05bd1372a0a4",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b97cc8090e",
+        "o_38683aaac9",
+        "o_3cc83b7b43",
+        "o_2caf653384"
+      ],
+      "answerKey": [
+        "o_b97cc8090e",
+        "o_38683aaac9"
+      ]
+    },
+    {
+      "questionId": "q_29ac864f0704",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_9402aaef1c",
+        "o_ef1e4ac0a6",
+        "o_d031758ad2",
+        "o_659d61f572"
+      ],
+      "answerKey": [
+        "o_ef1e4ac0a6",
+        "o_659d61f572"
+      ]
+    },
+    {
+      "questionId": "q_2cff2759c28c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_17b3d275a8",
+        "o_e5737966f5",
+        "o_61943548a7",
+        "o_0c99255d72"
+      ],
+      "answerKey": [
+        "o_e5737966f5",
+        "o_61943548a7"
+      ]
+    },
+    {
+      "questionId": "q_e327d3066b4e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8375f7c2e3",
+        "o_6bb184c83e",
+        "o_50a016177e",
+        "o_e0f9acd114"
+      ],
+      "answerKey": [
+        "o_8375f7c2e3",
+        "o_6bb184c83e",
+        "o_50a016177e"
+      ]
+    },
+    {
+      "questionId": "q_44dd7e7b5b2f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ea329a01fc",
+        "o_e5d504217b",
+        "o_dc80dd7caa",
+        "o_a424fdd8e5"
+      ],
+      "answerKey": [
+        "o_ea329a01fc",
+        "o_e5d504217b",
+        "o_a424fdd8e5"
+      ]
+    },
+    {
+      "questionId": "q_acfe55534dd8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_aa687abd46",
+        "o_6244e10d51",
+        "o_e8adabb27c",
+        "o_84dc204f1b"
+      ],
+      "answerKey": [
+        "o_6244e10d51",
+        "o_e8adabb27c"
+      ]
+    },
+    {
+      "questionId": "q_eb9a94a661b3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_e773281d5b",
+        "o_45fe4f7df7",
+        "o_05053de518",
+        "o_21c7313761"
+      ],
+      "answerKey": [
+        "o_e773281d5b",
+        "o_05053de518"
+      ]
+    },
+    {
+      "questionId": "q_0ddbaa3256ac",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a8eccbe8fd",
+        "o_43a8eade48",
+        "o_d4f2f6313d",
+        "o_ca396511b3"
+      ],
+      "answerKey": [
+        "o_a8eccbe8fd",
+        "o_43a8eade48",
+        "o_d4f2f6313d",
+        "o_ca396511b3"
+      ]
+    },
+    {
+      "questionId": "q_0e93383b6428",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8e66ee9193",
+        "o_4c62d15c44",
+        "o_3ed2b87709",
+        "o_41ce9047c2"
+      ],
+      "answerKey": [
+        "o_8e66ee9193",
+        "o_4c62d15c44",
+        "o_3ed2b87709"
+      ]
+    },
+    {
+      "questionId": "q_e1b4f9c8cffe",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_35fbe50f08",
+        "o_e6f468dc98",
+        "o_7e320efb07",
+        "o_3b17cf3096"
+      ],
+      "answerKey": [
+        "o_35fbe50f08",
+        "o_e6f468dc98",
+        "o_7e320efb07"
+      ]
+    },
+    {
+      "questionId": "q_3e29d27d379e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_33eb17d855",
+        "o_94026de91f",
+        "o_dfc1821f71",
+        "o_2f7a8ccadb"
+      ],
+      "answerKey": [
+        "o_33eb17d855",
+        "o_94026de91f",
+        "o_dfc1821f71"
+      ]
+    },
+    {
+      "questionId": "q_578605168947",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_9324f1dc54",
+        "o_b86a3d7fca",
+        "o_27fb26ae21",
+        "o_1b427a2a0e"
+      ],
+      "answerKey": [
+        "o_9324f1dc54",
+        "o_27fb26ae21",
+        "o_1b427a2a0e"
+      ]
+    },
+    {
+      "questionId": "q_5d0f08475a9f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_7770d8efac",
+        "o_c3ad4dd5fe",
+        "o_ee0e5b9113",
+        "o_5f7920b183"
+      ],
+      "answerKey": [
+        "o_ee0e5b9113",
+        "o_5f7920b183"
+      ]
+    },
+    {
+      "questionId": "q_33021604bff5",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2f59dd2480",
+        "o_d479583dff",
+        "o_b90f5d2f82",
+        "o_e50f1b4b8e"
+      ],
+      "answerKey": [
+        "o_2f59dd2480",
+        "o_b90f5d2f82"
+      ]
+    },
+    {
+      "questionId": "q_48de1af8495b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_9959f3e7b7",
+        "o_82ed5354ac",
+        "o_570cb5fa5a",
+        "o_825a2a8494"
+      ],
+      "answerKey": [
+        "o_9959f3e7b7",
+        "o_82ed5354ac",
+        "o_570cb5fa5a"
+      ]
+    },
+    {
+      "questionId": "q_f277d289a970",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_7d71c7dc35",
+        "o_deca68478d",
+        "o_753f5f5ab8",
+        "o_ad02940e63"
+      ],
+      "answerKey": [
+        "o_7d71c7dc35",
+        "o_deca68478d",
+        "o_ad02940e63"
+      ]
+    },
+    {
+      "questionId": "q_321a8f83e5aa",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_574f8e230f",
+        "o_6221c5fbd3",
+        "o_055b6c2672",
+        "o_7a3d73b311"
+      ],
+      "answerKey": [
+        "o_574f8e230f",
+        "o_6221c5fbd3"
+      ]
+    },
+    {
+      "questionId": "q_cdb7a36ab315",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_de76b8e96b",
+        "o_e1055250b2",
+        "o_0179799d2b",
+        "o_fabad45250"
+      ],
+      "answerKey": [
+        "o_e1055250b2",
+        "o_0179799d2b"
+      ]
+    },
+    {
+      "questionId": "q_2913d7ab79cb",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_12f4dcc71a",
+        "o_c6c5e16275",
+        "o_cf9a8eb1eb",
+        "o_7572a3627c"
+      ],
+      "answerKey": [
+        "o_12f4dcc71a",
+        "o_c6c5e16275",
+        "o_cf9a8eb1eb",
+        "o_7572a3627c"
+      ]
+    },
+    {
+      "questionId": "q_85fe53916bb1",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_1ae450539d",
+        "o_8d34f78968",
+        "o_8bce8a5628",
+        "o_82adad71fd"
+      ],
+      "answerKey": [
+        "o_1ae450539d",
+        "o_8bce8a5628",
+        "o_82adad71fd"
+      ]
+    },
+    {
+      "questionId": "q_f26d6c067201",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a0a190a8b3",
+        "o_6b0f08afdc",
+        "o_a4248847b2",
+        "o_b5a038fa29"
+      ],
+      "answerKey": [
+        "o_a0a190a8b3",
+        "o_6b0f08afdc",
+        "o_a4248847b2",
+        "o_b5a038fa29"
+      ]
+    },
+    {
+      "questionId": "q_fc1d32186982",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_3bcb1da6ad",
+        "o_0ff6b1fb2d",
+        "o_40fe028526",
+        "o_6d42b8a93e"
+      ],
+      "answerKey": [
+        "o_3bcb1da6ad",
+        "o_0ff6b1fb2d",
+        "o_40fe028526",
+        "o_6d42b8a93e"
+      ]
+    },
+    {
+      "questionId": "q_d87a22478052",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_871ccb928d",
+        "o_88c8387e4e",
+        "o_4935fa144d",
+        "o_2f65e98481"
+      ],
+      "answerKey": [
+        "o_871ccb928d",
+        "o_88c8387e4e",
+        "o_2f65e98481"
+      ]
+    },
+    {
+      "questionId": "q_2e298165b426",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d3ff43d7d3",
+        "o_d43f48147c",
+        "o_61d288663a",
+        "o_e5f92091d4"
+      ],
+      "answerKey": [
+        "o_d3ff43d7d3",
+        "o_d43f48147c",
+        "o_61d288663a",
+        "o_e5f92091d4"
+      ]
+    },
+    {
+      "questionId": "q_ed1000659ff3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_302341f16a",
+        "o_fe4ec7b974",
+        "o_1dd4da7c63",
+        "o_e85c2e428d"
+      ],
+      "answerKey": [
+        "o_302341f16a",
+        "o_1dd4da7c63",
+        "o_e85c2e428d"
+      ]
+    },
+    {
+      "questionId": "q_e1c8eb5d239f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8daa1e2f0e",
+        "o_30c0c073de",
+        "o_027029d2b9",
+        "o_54804ac2ee",
+        "o_1d6aecdce5"
+      ],
+      "answerKey": [
+        "o_8daa1e2f0e",
+        "o_30c0c073de",
+        "o_54804ac2ee",
+        "o_1d6aecdce5"
+      ]
+    },
+    {
+      "questionId": "q_56b9edb7a202",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_4e2b46ffe8",
+        "o_741fba96c1",
+        "o_14ecdac98b",
+        "o_20a60e3e8b",
+        "o_fb7c3a0ee7"
+      ],
+      "answerKey": [
+        "o_4e2b46ffe8",
+        "o_741fba96c1",
+        "o_14ecdac98b"
+      ]
+    },
+    {
+      "questionId": "q_29ab91be76cd",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_9d24bc9ee2",
+        "o_bd71453996",
+        "o_46d73d8dd9",
+        "o_eaed6fc87a"
+      ],
+      "answerKey": [
+        "o_9d24bc9ee2",
+        "o_bd71453996",
+        "o_46d73d8dd9",
+        "o_eaed6fc87a"
+      ]
+    },
+    {
+      "questionId": "q_22e70f41fffe",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c0ab7f5fbb",
+        "o_085755dbaf",
+        "o_c9b5d4c797",
+        "o_f29188e529"
+      ],
+      "answerKey": [
+        "o_c0ab7f5fbb",
+        "o_085755dbaf",
+        "o_c9b5d4c797"
+      ]
+    },
+    {
+      "questionId": "q_36a7a793b6ea",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ce76023693",
+        "o_cf751d115d",
+        "o_62e70c9a8a",
+        "o_9a5e96486c"
+      ],
+      "answerKey": [
+        "o_ce76023693",
+        "o_cf751d115d",
+        "o_9a5e96486c"
+      ]
+    },
+    {
+      "questionId": "q_3c915e7257d7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_bec24f94f5",
+        "o_68e6aa12bc",
+        "o_45bb774ce0",
+        "o_0207f2125d"
+      ],
+      "answerKey": [
+        "o_bec24f94f5",
+        "o_68e6aa12bc",
+        "o_0207f2125d"
+      ]
+    },
+    {
+      "questionId": "q_06ca4c20124e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_3f0370dc19",
+        "o_d4d6a0a11b",
+        "o_97957357df",
+        "o_0afdf02a02"
+      ],
+      "answerKey": [
+        "o_3f0370dc19",
+        "o_d4d6a0a11b",
+        "o_97957357df",
+        "o_0afdf02a02"
+      ]
+    },
+    {
+      "questionId": "q_ce14f125fe5c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_0dff066880",
+        "o_f5f78e911b",
+        "o_8565c1ba24",
+        "o_a4f0cf6a73"
+      ],
+      "answerKey": [
+        "o_0dff066880",
+        "o_8565c1ba24",
+        "o_a4f0cf6a73"
+      ]
+    },
+    {
+      "questionId": "q_d0102a1a1de3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a668d36693",
+        "o_ed164f34b3",
+        "o_1ead399a65",
+        "o_ecb80d59c8"
+      ],
+      "answerKey": [
+        "o_a668d36693",
+        "o_ed164f34b3",
+        "o_ecb80d59c8"
+      ]
+    },
+    {
+      "questionId": "q_48536797fe4b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_cf1b6d57e8",
+        "o_d6eebb9da5",
+        "o_17c1b46680",
+        "o_0230b46810",
+        "o_7c45eafdd5"
+      ],
+      "answerKey": [
+        "o_cf1b6d57e8",
+        "o_d6eebb9da5",
+        "o_17c1b46680"
+      ]
+    },
+    {
+      "questionId": "q_bdc2fd24abff",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_93bc5a8f06",
+        "o_fd522ed40d",
+        "o_a750e50a4d",
+        "o_e1b2fd16ce"
+      ],
+      "answerKey": [
+        "o_93bc5a8f06",
+        "o_fd522ed40d",
+        "o_e1b2fd16ce"
+      ]
+    },
+    {
+      "questionId": "q_0231954e3102",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_954c6b4c69",
+        "o_006abf18a9",
+        "o_0878b89a59",
+        "o_e02698d0f0"
+      ],
+      "answerKey": [
+        "o_954c6b4c69",
+        "o_006abf18a9",
+        "o_0878b89a59",
+        "o_e02698d0f0"
+      ]
+    },
+    {
+      "questionId": "q_d082dfdf960c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_634b438c58",
+        "o_6ed5e02a5a",
+        "o_3c830014f6",
+        "o_c22753927e"
+      ],
+      "answerKey": [
+        "o_634b438c58",
+        "o_6ed5e02a5a",
+        "o_3c830014f6",
+        "o_c22753927e"
+      ]
+    },
+    {
+      "questionId": "q_78e88975f22c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_17fd136f7c",
+        "o_cd1714b97a",
+        "o_5d917bc0b6",
+        "o_03019bb21e"
+      ],
+      "answerKey": [
+        "o_17fd136f7c",
+        "o_5d917bc0b6",
+        "o_03019bb21e"
+      ]
+    },
+    {
+      "questionId": "q_909c13c73170",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b4f63358af",
+        "o_ac4a357364",
+        "o_3c3de093d2",
+        "o_f7310df46f"
+      ],
+      "answerKey": [
+        "o_b4f63358af",
+        "o_ac4a357364",
+        "o_3c3de093d2",
+        "o_f7310df46f"
+      ]
+    },
+    {
+      "questionId": "q_bbca0078d3b7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_eec146dcff",
+        "o_760ce59ec2",
+        "o_962b288f48",
+        "o_ea73451e73"
+      ],
+      "answerKey": [
+        "o_eec146dcff",
+        "o_760ce59ec2",
+        "o_962b288f48",
+        "o_ea73451e73"
+      ]
+    },
+    {
+      "questionId": "q_83b3e73dea5d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b1be35c417",
+        "o_b9ab036e53",
+        "o_a05974c3d3",
+        "o_43dcc41f88",
+        "o_ff00277b00"
+      ],
+      "answerKey": [
+        "o_b1be35c417",
+        "o_b9ab036e53",
+        "o_a05974c3d3",
+        "o_ff00277b00"
+      ]
+    },
+    {
+      "questionId": "q_7db156648749",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_f829d8cfe9",
+        "o_f4511a46e0",
+        "o_f2c7ed6aad",
+        "o_61d2f51e43"
+      ],
+      "answerKey": [
+        "o_f829d8cfe9",
+        "o_61d2f51e43"
+      ]
+    },
+    {
+      "questionId": "q_8580232343ed",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c395c333bd",
+        "o_95dd24c6c3",
+        "o_941bf20611",
+        "o_2330ea6884",
+        "o_1d10e2bff7"
+      ],
+      "answerKey": [
+        "o_c395c333bd",
+        "o_95dd24c6c3",
+        "o_941bf20611",
+        "o_1d10e2bff7"
+      ]
+    },
+    {
+      "questionId": "q_5bc16ddfa94d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d03ed3db29",
+        "o_1f88be4261",
+        "o_4c974ea89d",
+        "o_f68707788d"
+      ],
+      "answerKey": [
+        "o_d03ed3db29",
+        "o_1f88be4261"
+      ]
+    },
+    {
+      "questionId": "q_3d19161a0574",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_318ec22d13",
+        "o_19dfdca658",
+        "o_b1d5472cf6",
+        "o_234655efa0"
+      ],
+      "answerKey": [
+        "o_318ec22d13",
+        "o_19dfdca658",
+        "o_234655efa0"
+      ]
+    },
+    {
+      "questionId": "q_82161ccd6c1b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_1849062b22",
+        "o_6761cb7c4d",
+        "o_f75fbd5516",
+        "o_529e88fd2a"
+      ],
+      "answerKey": [
+        "o_1849062b22",
+        "o_6761cb7c4d",
+        "o_f75fbd5516",
+        "o_529e88fd2a"
+      ]
+    },
+    {
+      "questionId": "q_559a4a020ddb",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a1a13cbe33",
+        "o_70aba5b756",
+        "o_f78cbf729c",
+        "o_3f98612579"
+      ],
+      "answerKey": [
+        "o_70aba5b756",
+        "o_f78cbf729c",
+        "o_3f98612579"
+      ]
+    },
+    {
+      "questionId": "q_f2120b2cf21e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ce76023693",
+        "o_cf751d115d",
+        "o_62e70c9a8a",
+        "o_9a5e96486c",
+        "o_a2b9ee9236"
+      ],
+      "answerKey": [
+        "o_ce76023693",
+        "o_cf751d115d",
+        "o_9a5e96486c",
+        "o_a2b9ee9236"
+      ]
+    },
+    {
+      "questionId": "q_77e45f9d4622",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_3bd72c4009",
+        "o_9352fc2bae",
+        "o_914244eaa9",
+        "o_018e35b336"
+      ],
+      "answerKey": [
+        "o_3bd72c4009",
+        "o_9352fc2bae",
+        "o_914244eaa9",
+        "o_018e35b336"
+      ]
+    },
+    {
+      "questionId": "q_184f2f76ce3b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_6f784129a2",
+        "o_2e803f5b58",
+        "o_9ea5b22ce7",
+        "o_f47395e25d"
+      ],
+      "answerKey": [
+        "o_6f784129a2",
+        "o_2e803f5b58",
+        "o_9ea5b22ce7"
+      ]
+    },
+    {
+      "questionId": "q_b65ca01a72a7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ccac7ebff5",
+        "o_6efe5c6ee0",
+        "o_0bc884740b",
+        "o_f5e1dbb149"
+      ],
+      "answerKey": [
+        "o_ccac7ebff5",
+        "o_6efe5c6ee0",
+        "o_f5e1dbb149"
+      ]
+    },
+    {
+      "questionId": "q_4e0d40facf22",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ce8d5915eb",
+        "o_b5d3e784f9",
+        "o_ba05770c86",
+        "o_4de0467be7"
+      ],
+      "answerKey": [
+        "o_ce8d5915eb",
+        "o_ba05770c86"
+      ]
+    },
+    {
+      "questionId": "q_3962cef64825",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_7e8ceda6f4",
+        "o_2eec2724c2",
+        "o_3ed0717ff6",
+        "o_f303958960"
+      ],
+      "answerKey": [
+        "o_7e8ceda6f4",
+        "o_2eec2724c2",
+        "o_3ed0717ff6",
+        "o_f303958960"
+      ]
+    },
+    {
+      "questionId": "q_3283f765ae99",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_45ad69b371",
+        "o_e5f9953611",
+        "o_0e3946efaa",
+        "o_54860fb8af"
+      ],
+      "answerKey": [
+        "o_45ad69b371",
+        "o_e5f9953611"
+      ]
+    },
+    {
+      "questionId": "q_26ec9529eac9",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_3bc7c7230b",
+        "o_b56259c170",
+        "o_8d2ba37d79",
+        "o_3481457621"
+      ],
+      "answerKey": [
+        "o_3bc7c7230b",
+        "o_b56259c170",
+        "o_8d2ba37d79",
+        "o_3481457621"
+      ]
+    },
+    {
+      "questionId": "q_80eec6d61590",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_1eeee3e9e2",
+        "o_fa6b55e9e9",
+        "o_ee9debd7a9",
+        "o_aeb4c374c2",
+        "o_b343d3bc2e"
+      ],
+      "answerKey": [
+        "o_ee9debd7a9",
+        "o_aeb4c374c2"
+      ]
+    },
+    {
+      "questionId": "q_e5d051123876",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_44341e9166",
+        "o_90637e5561",
+        "o_3ef5c76454",
+        "o_cf04d92d87"
+      ],
+      "answerKey": [
+        "o_44341e9166",
+        "o_90637e5561",
+        "o_3ef5c76454",
+        "o_cf04d92d87"
+      ]
+    },
+    {
+      "questionId": "q_a093070f9176",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_dbbc39d44c",
+        "o_ad2913a156",
+        "o_0eae5f0ab8",
+        "o_6c9e16b1a2"
+      ],
+      "answerKey": [
+        "o_dbbc39d44c",
+        "o_ad2913a156",
+        "o_0eae5f0ab8",
+        "o_6c9e16b1a2"
+      ]
+    },
+    {
+      "questionId": "q_d18ac29b8976",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_dace13f2d0",
+        "o_cc9ed9f749",
+        "o_fedb21307f",
+        "o_825c3f1d3a"
+      ],
+      "answerKey": [
+        "o_dace13f2d0",
+        "o_cc9ed9f749",
+        "o_fedb21307f"
+      ]
+    },
+    {
+      "questionId": "q_a6865d3629ee",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_14f0f3727e",
+        "o_a5e4ec56f6",
+        "o_627cdd0961",
+        "o_4ba2114c3b"
+      ],
+      "answerKey": [
+        "o_14f0f3727e",
+        "o_a5e4ec56f6",
+        "o_627cdd0961"
+      ]
+    },
+    {
+      "questionId": "q_ab2e4d8c2fb1",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ce8d5915eb",
+        "o_ba05770c86",
+        "o_465b5e71bc",
+        "o_491b1ee4f8"
+      ],
+      "answerKey": [
+        "o_ce8d5915eb",
+        "o_ba05770c86"
+      ]
+    },
+    {
+      "questionId": "q_aae09faa47c1",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_bfec882575",
+        "o_fdcdd6dc6b",
+        "o_622f33e022",
+        "o_da25724ea5"
+      ],
+      "answerKey": [
+        "o_bfec882575",
+        "o_fdcdd6dc6b",
+        "o_622f33e022",
+        "o_da25724ea5"
+      ]
+    },
+    {
+      "questionId": "q_07fd3ddba411",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_48ab749e0a",
+        "o_032bc3a26b",
+        "o_68fa93ac25",
+        "o_43e7c84b7e"
+      ],
+      "answerKey": [
+        "o_48ab749e0a",
+        "o_032bc3a26b",
+        "o_68fa93ac25",
+        "o_43e7c84b7e"
+      ]
+    },
+    {
+      "questionId": "q_e19839ad0fea",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_50df98e3ab",
+        "o_21713206cb",
+        "o_94c769bf70",
+        "o_79e77a8572"
+      ],
+      "answerKey": [
+        "o_94c769bf70",
+        "o_79e77a8572"
+      ]
+    },
+    {
+      "questionId": "q_285ba4d95a08",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_816145babd",
+        "o_1548d645f9",
+        "o_644d181239",
+        "o_2b7bd314f8"
+      ],
+      "answerKey": [
+        "o_1548d645f9",
+        "o_644d181239",
+        "o_2b7bd314f8"
+      ]
+    },
+    {
+      "questionId": "q_c8b11a58914e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8632a77b46",
+        "o_836af782d8",
+        "o_0890f55ba5",
+        "o_75ae12e5ab"
+      ],
+      "answerKey": [
+        "o_8632a77b46",
+        "o_836af782d8",
+        "o_0890f55ba5",
+        "o_75ae12e5ab"
+      ]
+    },
+    {
+      "questionId": "q_bb7fc74a37a3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_45ccd1f122",
+        "o_8ad8450ae0",
+        "o_c89d8e2a68",
+        "o_0a0a4173e2"
+      ],
+      "answerKey": [
+        "o_45ccd1f122",
+        "o_8ad8450ae0",
+        "o_c89d8e2a68",
+        "o_0a0a4173e2"
+      ]
+    },
+    {
+      "questionId": "q_3a471dee21ea",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_e1b6b48310",
+        "o_84c5a61e10",
+        "o_aa7cf6514b",
+        "o_62a8fa58dd"
+      ],
+      "answerKey": [
+        "o_e1b6b48310",
+        "o_aa7cf6514b",
+        "o_62a8fa58dd"
+      ]
+    },
+    {
+      "questionId": "q_f1834a0370a6",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_fb18d5cc62",
+        "o_36a6ff2716",
+        "o_6c23263224",
+        "o_a114df9e51"
+      ],
+      "answerKey": [
+        "o_fb18d5cc62",
+        "o_36a6ff2716",
+        "o_6c23263224",
+        "o_a114df9e51"
+      ]
+    },
+    {
+      "questionId": "q_491da7c31cdd",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_268977f3c7",
+        "o_900220a8d7",
+        "o_36ae3cedc5",
+        "o_76cc0f32ce"
+      ],
+      "answerKey": [
+        "o_268977f3c7",
+        "o_900220a8d7",
+        "o_36ae3cedc5"
+      ]
+    },
+    {
+      "questionId": "q_ee25a30f02eb",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_3a5f0bfd19",
+        "o_d464b406b7",
+        "o_0ed9dafd66",
+        "o_c15e1e0a88"
+      ],
+      "answerKey": [
+        "o_d464b406b7",
+        "o_c15e1e0a88"
+      ]
+    },
+    {
+      "questionId": "q_8faaca00b71c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_126ef4d2ee",
+        "o_9ac133f101",
+        "o_068ead4dc1",
+        "o_51da46237c"
+      ],
+      "answerKey": [
+        "o_126ef4d2ee",
+        "o_9ac133f101",
+        "o_068ead4dc1",
+        "o_51da46237c"
+      ]
+    },
+    {
+      "questionId": "q_505e4287c490",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_74eec7a3a2",
+        "o_5229edcc1d",
+        "o_0e3a1aaade",
+        "o_b1d4817a94"
+      ],
+      "answerKey": [
+        "o_74eec7a3a2",
+        "o_5229edcc1d",
+        "o_0e3a1aaade",
+        "o_b1d4817a94"
+      ]
+    },
+    {
+      "questionId": "q_8df99bfb160f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_8e285c7acc",
+        "o_96070e5d32",
+        "o_993b15b7b5",
+        "o_bcc8448b84"
+      ],
+      "answerKey": [
+        "o_8e285c7acc",
+        "o_96070e5d32",
+        "o_993b15b7b5"
+      ]
+    },
+    {
+      "questionId": "q_53997b06f8c3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b1aeabceb6",
+        "o_171ec36d3d",
+        "o_0eadf7353e",
+        "o_1c3daa59e9"
+      ],
+      "answerKey": [
+        "o_b1aeabceb6",
+        "o_171ec36d3d",
+        "o_0eadf7353e"
+      ]
+    },
+    {
+      "questionId": "q_dd59ae4abefd",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_494b31e4e3",
+        "o_ad7f2f7a0b",
+        "o_1e1e90b8f3",
+        "o_bbbe0998db"
+      ],
+      "answerKey": [
+        "o_494b31e4e3",
+        "o_ad7f2f7a0b",
+        "o_1e1e90b8f3",
+        "o_bbbe0998db"
+      ]
+    },
+    {
+      "questionId": "q_349595df5359",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ea4e36d3fb",
+        "o_b8d2773619",
+        "o_cbe878189d",
+        "o_ddb8c1d41a"
+      ],
+      "answerKey": [
+        "o_ea4e36d3fb",
+        "o_b8d2773619"
+      ]
+    },
+    {
+      "questionId": "q_4665586bb4d3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c433c60b3a",
+        "o_d0ae37d570",
+        "o_3f94c4a2d7",
+        "o_9826faf5b6"
+      ],
+      "answerKey": [
+        "o_c433c60b3a",
+        "o_d0ae37d570",
+        "o_3f94c4a2d7",
+        "o_9826faf5b6"
+      ]
+    },
+    {
+      "questionId": "q_42207520d9b8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_acb3bbfb5f",
+        "o_f495a3f72a",
+        "o_2048db30d7",
+        "o_c8f701136f"
+      ],
+      "answerKey": [
+        "o_acb3bbfb5f",
+        "o_f495a3f72a",
+        "o_2048db30d7"
+      ]
+    },
+    {
+      "questionId": "q_9af7c572675e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_e94e148396",
+        "o_961c0ccd9d",
+        "o_141dcec38e",
+        "o_8c49a98192"
+      ],
+      "answerKey": [
+        "o_e94e148396",
+        "o_961c0ccd9d",
+        "o_141dcec38e"
+      ]
+    },
+    {
+      "questionId": "q_5d25ecbf3eb5",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_5e7a79e56e",
+        "o_201917a748",
+        "o_a94460d978",
+        "o_5e6a9fdb5f"
+      ],
+      "answerKey": [
+        "o_5e7a79e56e",
+        "o_201917a748",
+        "o_a94460d978",
+        "o_5e6a9fdb5f"
+      ]
+    },
+    {
+      "questionId": "q_960f64174167",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_bac7c194fa",
+        "o_faefc8d990",
+        "o_ce7db42d96",
+        "o_a828decb6e"
+      ],
+      "answerKey": [
+        "o_bac7c194fa",
+        "o_ce7db42d96",
+        "o_a828decb6e"
+      ]
+    },
+    {
+      "questionId": "q_6dd87c476a35",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_83db00bd74",
+        "o_a8e1321499",
+        "o_9debdd7534",
+        "o_7f1cb120ce"
+      ],
+      "answerKey": [
+        "o_83db00bd74",
+        "o_a8e1321499",
+        "o_9debdd7534",
+        "o_7f1cb120ce"
+      ]
+    },
+    {
+      "questionId": "q_4c86172cf7ed",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_0983bf045f",
+        "o_16107bf57b",
+        "o_0f8c6c8fc3",
+        "o_724e327a2b"
+      ],
+      "answerKey": [
+        "o_0983bf045f",
+        "o_16107bf57b",
+        "o_724e327a2b"
+      ]
+    },
+    {
+      "questionId": "q_ff54750ef7cb",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_292c71f78c",
+        "o_a5e06d3e53",
+        "o_bb4298706f",
+        "o_28b199fce6"
+      ],
+      "answerKey": [
+        "o_a5e06d3e53",
+        "o_bb4298706f",
+        "o_28b199fce6"
+      ]
+    },
+    {
+      "questionId": "q_1dd3b0b6a66d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_83db00bd74",
+        "o_a8e1321499",
+        "o_9debdd7534",
+        "o_7f1cb120ce"
+      ],
+      "answerKey": [
+        "o_9debdd7534",
+        "o_7f1cb120ce"
+      ]
+    },
+    {
+      "questionId": "q_c3ad77be69ff",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_633cb874d0",
+        "o_65a8ee1518",
+        "o_32d1934037",
+        "o_51883c1b4b"
+      ],
+      "answerKey": [
+        "o_65a8ee1518",
+        "o_32d1934037",
+        "o_51883c1b4b"
+      ]
+    },
+    {
+      "questionId": "q_8559f20d59f0",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_de1206127d",
+        "o_68e8887192",
+        "o_aef7820c89",
+        "o_ad33f452d0"
+      ],
+      "answerKey": [
+        "o_de1206127d",
+        "o_68e8887192",
+        "o_aef7820c89",
+        "o_ad33f452d0"
+      ]
+    },
+    {
+      "questionId": "q_95a0256e6eae",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_1f776284b0",
+        "o_5301cb87d4",
+        "o_fec677e181",
+        "o_4791d1e8b9"
+      ],
+      "answerKey": [
+        "o_1f776284b0",
+        "o_5301cb87d4",
+        "o_fec677e181",
+        "o_4791d1e8b9"
+      ]
+    },
+    {
+      "questionId": "q_df28ab19cc8d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_9cbe581ca2",
+        "o_d16442c563",
+        "o_c6a372799c",
+        "o_a7b50cd2c6"
+      ],
+      "answerKey": [
+        "o_9cbe581ca2",
+        "o_d16442c563",
+        "o_c6a372799c",
+        "o_a7b50cd2c6"
+      ]
+    },
+    {
+      "questionId": "q_1b2093725d99",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_c60d889744",
+        "o_1f7b8c48d0",
+        "o_27a5292cb8",
+        "o_2f9941dc99"
+      ],
+      "answerKey": [
+        "o_c60d889744",
+        "o_1f7b8c48d0",
+        "o_2f9941dc99"
+      ]
+    },
+    {
+      "questionId": "q_a43de4b388d6",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_bfed558af2",
+        "o_c64f7bf027",
+        "o_634a2d61cb",
+        "o_93aad42862"
+      ],
+      "answerKey": [
+        "o_c64f7bf027",
+        "o_634a2d61cb",
+        "o_93aad42862"
+      ]
+    },
+    {
+      "questionId": "q_4ad7956d26a7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_75dab00de8",
+        "o_b057193258",
+        "o_68b3a6000c",
+        "o_61fb621d4b"
+      ],
+      "answerKey": [
+        "o_75dab00de8",
+        "o_b057193258",
+        "o_61fb621d4b"
+      ]
+    },
+    {
+      "questionId": "q_37bd9b93725c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_427ba7641d",
+        "o_a394b05778",
+        "o_d917e91350",
+        "o_37d44c4731"
+      ],
+      "answerKey": [
+        "o_427ba7641d",
+        "o_a394b05778",
+        "o_d917e91350",
+        "o_37d44c4731"
+      ]
+    },
+    {
+      "questionId": "q_e92473d952e3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_1fcdcb5870",
+        "o_dac9832d31",
+        "o_606da6b833",
+        "o_30e25f1556"
+      ],
+      "answerKey": [
+        "o_1fcdcb5870",
+        "o_dac9832d31",
+        "o_30e25f1556"
+      ]
+    },
+    {
+      "questionId": "q_58bf0cbac5ad",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_fe91c73fb1",
+        "o_bcca3fe1ab",
+        "o_f9df8fb18c",
+        "o_a0ac5a53e8"
+      ],
+      "answerKey": [
+        "o_bcca3fe1ab",
+        "o_f9df8fb18c",
+        "o_a0ac5a53e8"
+      ]
+    },
+    {
+      "questionId": "q_4362d4d3d5af",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_0741fe2bb1",
+        "o_414a0a5446",
+        "o_f7ded8a410",
+        "o_3d30580c26"
+      ],
+      "answerKey": [
+        "o_0741fe2bb1",
+        "o_414a0a5446",
+        "o_f7ded8a410",
+        "o_3d30580c26"
+      ]
+    },
+    {
+      "questionId": "q_46279861ed84",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a7caf37712",
+        "o_7ebb74986c",
+        "o_3a1f328e20",
+        "o_45bb774ce0"
+      ],
+      "answerKey": [
+        "o_7ebb74986c",
+        "o_3a1f328e20"
+      ]
+    },
+    {
+      "questionId": "q_453d7ee7044e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_81075c63f9",
+        "o_e338a75669",
+        "o_323bb1e073",
+        "o_191de1ee12"
+      ],
+      "answerKey": [
+        "o_81075c63f9",
+        "o_e338a75669"
+      ]
+    },
+    {
+      "questionId": "q_8b2f38f5734e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_83db00bd74",
+        "o_a8e1321499",
+        "o_8f647b225d",
+        "o_7f1cb120ce"
+      ],
+      "answerKey": [
+        "o_83db00bd74",
+        "o_8f647b225d"
+      ]
+    },
+    {
+      "questionId": "q_c41e5ae6d1b2",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_0d6dc2c988",
+        "o_87a5f7485e",
+        "o_507c024021",
+        "o_4231ffaa47"
+      ],
+      "answerKey": [
+        "o_0d6dc2c988",
+        "o_87a5f7485e",
+        "o_507c024021"
+      ]
+    },
+    {
+      "questionId": "q_ddaed3f5adac",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d4ac60484d",
+        "o_101806f57c",
+        "o_2d10935506",
+        "o_ec90e84c8f",
+        "o_503a462f0c"
+      ],
+      "answerKey": [
+        "o_101806f57c",
+        "o_2d10935506",
+        "o_ec90e84c8f"
+      ]
+    },
+    {
+      "questionId": "q_1294e15ff6be",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d876134322",
+        "o_ed66e76457",
+        "o_8891fe6294",
+        "o_11d148565c"
+      ],
+      "answerKey": [
+        "o_ed66e76457",
+        "o_8891fe6294"
+      ]
+    },
+    {
+      "questionId": "q_c7735658bc37",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2d4d9c1189",
+        "o_7793bc90c6",
+        "o_b8d32a03d6",
+        "o_15f781d1f5"
+      ],
+      "answerKey": [
+        "o_2d4d9c1189",
+        "o_7793bc90c6",
+        "o_b8d32a03d6"
+      ]
+    },
+    {
+      "questionId": "q_9569d484ed15",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_f73edc3b10",
+        "o_cf25fdf6b6",
+        "o_7f6a60b395",
+        "o_a38b1e97f3"
+      ],
+      "answerKey": [
+        "o_f73edc3b10",
+        "o_7f6a60b395",
+        "o_a38b1e97f3"
+      ]
+    },
+    {
+      "questionId": "q_2310d6e83ff7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_afaebfeb9e",
+        "o_31c3d262ff",
+        "o_940b21e08f",
+        "o_5c49941c07"
+      ],
+      "answerKey": [
+        "o_afaebfeb9e",
+        "o_940b21e08f"
+      ]
+    },
+    {
+      "questionId": "q_c985bdc39c8e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ae9d7f5b46",
+        "o_6636e50cf3",
+        "o_f90c379134",
+        "o_78929e9fa9"
+      ],
+      "answerKey": [
+        "o_6636e50cf3",
+        "o_f90c379134"
+      ]
+    },
+    {
+      "questionId": "q_10038c17e6d3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_3351cab4da",
+        "o_83c027fcc6",
+        "o_9eb209e87f",
+        "o_b1b478f833"
+      ],
+      "answerKey": [
+        "o_3351cab4da",
+        "o_83c027fcc6",
+        "o_9eb209e87f",
+        "o_b1b478f833"
+      ]
+    },
+    {
+      "questionId": "q_4dd64e515ebe",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_b707a204e2",
+        "o_c82b590346",
+        "o_fa634c63cf",
+        "o_b93f6f1d56"
+      ],
+      "answerKey": [
+        "o_b707a204e2",
+        "o_fa634c63cf",
+        "o_b93f6f1d56"
+      ]
+    },
+    {
+      "questionId": "q_a88dc0cb2091",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_a13f32a3a4",
+        "o_ca237d71c4",
+        "o_79ca86a8bf",
+        "o_73ec93604b"
+      ],
+      "answerKey": [
+        "o_79ca86a8bf",
+        "o_73ec93604b"
+      ]
+    },
+    {
+      "questionId": "q_8e9ea0e37346",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_f03258bc18",
+        "o_6ffa8a4597",
+        "o_ca895f7023",
+        "o_38966826a5"
+      ],
+      "answerKey": [
+        "o_f03258bc18",
+        "o_6ffa8a4597",
+        "o_ca895f7023"
+      ]
+    },
+    {
+      "questionId": "q_1eefb4f86673",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_557911d76d",
+        "o_0c4c3b0e8e",
+        "o_d03ed3db29",
+        "o_7943cbc4ee"
+      ],
+      "answerKey": [
+        "o_0c4c3b0e8e",
+        "o_d03ed3db29",
+        "o_7943cbc4ee"
+      ]
+    },
+    {
+      "questionId": "q_88541194a507",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_2538efa5c9",
+        "o_6bfe6502c5",
+        "o_046690f460",
+        "o_ee05d8ed74"
+      ],
+      "answerKey": [
+        "o_2538efa5c9",
+        "o_046690f460",
+        "o_ee05d8ed74"
+      ]
+    },
+    {
+      "questionId": "q_8c9e9798fbaa",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_ec90e84c8f",
+        "o_d4ac60484d",
+        "o_44da6bbcf2",
+        "o_57df9490b2"
+      ],
+      "answerKey": [
+        "o_44da6bbcf2",
+        "o_57df9490b2"
+      ]
+    },
+    {
+      "questionId": "q_90fc921463f8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_e6010826d5",
+        "o_0c008f0a33",
+        "o_5e11feb849",
+        "o_f728792dbb"
+      ],
+      "answerKey": [
+        "o_5e11feb849",
+        "o_f728792dbb"
+      ]
+    },
+    {
+      "questionId": "q_4cab21b68048",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_d4de460d37",
+        "o_a53c7a19a2",
+        "o_d0bf14f731",
+        "o_c71a9bb800"
+      ],
+      "answerKey": [
+        "o_d4de460d37",
+        "o_a53c7a19a2",
+        "o_d0bf14f731",
+        "o_c71a9bb800"
+      ]
+    },
+    {
+      "questionId": "q_95470b3e63a2",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_5657aaa24d",
+        "o_fdc5fb05f6",
+        "o_62ee28ca48",
+        "o_30deae6794"
+      ],
+      "answerKey": [
+        "o_5657aaa24d",
+        "o_fdc5fb05f6",
+        "o_62ee28ca48",
+        "o_30deae6794"
+      ]
+    },
+    {
+      "questionId": "q_80006b6c549e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_7fb033463a",
+        "o_ffccc08e4c",
+        "o_a242cc6cdc",
+        "o_2b97733f10"
+      ],
+      "answerKey": [
+        "o_7fb033463a",
+        "o_ffccc08e4c",
+        "o_a242cc6cdc",
+        "o_2b97733f10"
+      ]
+    },
+    {
+      "questionId": "q_54090c0cb1f6",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-multiple",
+      "type": "multiple",
+      "optionKeys": [
+        "o_6a324c0a40",
+        "o_680a67aded",
+        "o_95272b8fe5",
+        "o_cca4f60a02"
+      ],
+      "answerKey": [
+        "o_6a324c0a40",
+        "o_cca4f60a02"
+      ]
+    },
+    {
+      "questionId": "q_2f1f44201857",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_f61be13e6f0d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_b6e59836035f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_c0fda3db288c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_8f8ecbe3adde",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_ea16e94730ee",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_ac4a99b3f150",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_1af5a8259c55",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_6e67d81664b7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_8d25b118bb8e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_6db52e0f2178",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_de44368f9ed6",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_dc309d54768f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_63670db0337d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_2d19b4cd536c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_b3a8d5075e5c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_e52d076e3d5a",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_6e0dfd5631db",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_e3197f80f878",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_d8b2418e5540",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_f9834e188ec1",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_e1aaf3cb03d7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_4d7f7e199acd",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_691c4a0a8495",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_75533f8d04e0",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_a601ba8ccb0f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_112388a2099d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_7b7b5dc1169f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_b28b629603de",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_05ff2bf32a9b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_f5cb5b790516",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_0ff2c43ed774",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_0a7930976f06",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_988d39e142b9",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_25a26e7af563",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_5b9949199c0b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_f33d7e854b6b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_3a776888426a",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_8342503895ce",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_558a9e10ad18",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_ab6c959ac7b7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_060c5d600265",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_122140aa94ae",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_c82d27da63ab",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_96d9028cea4e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_6629ea236423",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_eae2002da057",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_9591a88d9d31",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_65c099ed0e5c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_9b27cafb7a37",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_a881cb7cbcd2",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_5cb5eeea15ab",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_10fbbb87f6f0",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_e5093a478329",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_9be5292a3da7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_d9ed226b96b2",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_bd47b5729a75",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_7c2ac555e67c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_b768b17534b2",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_179d91d3c8f5",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_bc284648d858",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_590d9797c31d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_49d166bd3caf",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_8e61c5700bab",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_c159fd12be50",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_a8a8b83255a3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_e9f450e79555",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_c0d802670c6d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_f9c42e616eba",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_e693a7f9975b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_3e8136f97dfd",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_48626209ca10",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_d9bc8fa0b3c2",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_1b94c8467e71",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_88a6e0e898bc",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_6e6f659533cb",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_ce95bb15edfe",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_7aec17c538a6",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_4f55f772ece8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_a3679efb695f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_fef97b2eee7e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_a8561b2bed22",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_06edc77bb748",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_eaa0c3fc65bc",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_a101a542e749",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_5fd8a381a948",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_92b836d84781",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_f72676486944",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_67dbf7a85d76",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_849df90e76df",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_2a4d83d75a8d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_fdf02330d49f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_89acf1ca831c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_288256a3f6a8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_0d97c41e4b5b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_4633d25eb08e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_c32ccf173398",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_b2e24471b043",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_fb7842950e40",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_dde59463f3bf",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_abe62930f84c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_98c4c5753151",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_d4f96ad2cc22",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_b24a68210816",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_16a794819aee",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_3497522d292e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_c223bdbc2193",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_88ea995b7192",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_a4f10f3360fe",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_20241348fc43",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_6736ffae5709",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_9b82849196cb",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_d90f05a3f33c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_60ef4276addf",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_b8a3fe21c876",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_70e412c6e926",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_9220d9ec6977",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_bff3ddec955f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_71fb3a817605",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_a14ad45982d8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_407ee7d1b8e9",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_018d097aa957",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_4642a73eee5a",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_694c115d7337",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_ccdd503f0c2f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_306bb6b2eea0",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_d8e334dcd173",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_481790e3a6c4",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_3c1a1083fbd5",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_bc740be65d36",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_f6444aa4e575",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_de9ad59b9ca8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_78f0633e5372",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_98d3119c88d9",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_961fc5809f6c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_bb8b145f6537",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_070f6c401553",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_860a77849eab",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_8aa8faf9567b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_94e66a2e2395",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_ecc2e1526005",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_c69507ff0941",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_9646f36e009b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_c2812f22045e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_97cde5d0c941",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_0b10791a8ace",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_afec84d48f23",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_084ae5cb205d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_e520a70df8bc",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_1f092313d92a",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_521344493d55",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_9ce2c49e9daf",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_74cb4748767b",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_b824a3db7e14",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_e8bc5b5657b5",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_dbb484bed196",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_287e041cf3eb",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_438495a12ade",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_b1e2ae793688",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_979155d3fcf7",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_014a22d3de6c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_f5e9b968ff8e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_9f846600169d",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_3cef3e1db0dc",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_10f49792fe8f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_7ba4a9a1c246",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_8b6f7637dade",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_fa6688377e7f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_89f37424f681",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_be068afec6d8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_be8c77cc322e",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_c46b72fc6ba8",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_f937381a2579",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_61200189a780",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_f61d697d1cf1",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_983edbae3962",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_c2374a7e6617",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_592d3da0676f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_df73fd3f7692",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_bf9047cfe4d3",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_860f5a4ad84a",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_84c85983f4b4",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_b6a81a897f96",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_6630d9b443f2",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_867c3ec1b042",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_8d8301b3c11c",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_ef479b152c61",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_7eb0ca718c5f",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_02b83ec7cc"
+      ]
+    },
+    {
+      "questionId": "q_32b694c455ce",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
+      ]
+    },
+    {
+      "questionId": "q_28c97f6dd137",
+      "bankId": "bank_chaoxing_jds_433",
+      "chapterId": "chaoxing-jds-judgment",
+      "type": "judgment",
+      "optionKeys": [
+        "o_02b83ec7cc",
+        "o_cc73bb0b7e"
+      ],
+      "answerKey": [
+        "o_cc73bb0b7e"
       ]
     }
   ]
