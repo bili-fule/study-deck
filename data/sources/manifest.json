@@ -45,10 +45,10 @@
       "bankId": "bank_chaoxing_jds_433",
       "title": "中国近现代史纲要 · 学习通题库",
       "shortTitle": "近现代史",
-      "description": "学习通中国近现代史纲要考试详情题库，共 433 题（243 多选题 / 190 判断题）。",
+      "description": "学习通中国近现代史纲要考试详情题库，共 901 题（468 单选题 / 243 多选题 / 190 判断题）。",
       "sourceUrl": "https://www.chaoxing.com/",
-      "expectedTotal": 433,
-      "coverageNote": "学习通考试详情共 433 题（多选 243 / 判断 190），已全部采集。"
+      "expectedTotal": 901,
+      "coverageNote": "学习通考试详情共 901 题（单选 468 / 多选 243 / 判断 190），已全部采集。"
     }
   ]
 }
